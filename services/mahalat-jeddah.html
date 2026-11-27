@@ -20,7 +20,7 @@
   <meta name="geo.placename" content="جدة" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="../services.css" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
@@ -30,54 +30,68 @@
 </head>
 <body data-lang="ar">
 
-  <header class="site-header" id="siteHeader">
-    <a href="../index.html" class="brand"><img class="brand-img" src="../assets/logo.svg" alt="Liwa Concept Design" /></a>
-    <nav class="nav" id="nav">
-      <a href="../index.html#about">من نحن</a>
-      <a href="../index.html#expertise">تخصصنا</a>
-      <a href="areas.html">مناطق الخدمة</a>
-      <a href="../blog.html">المدونة</a>
-      <a href="../index.html#contact">تواصل</a>
-    </nav>
-    <div class="header-actions"><button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span></button></div>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="masthead" id="siteHeader">
+    <div class="container mast-top">
+      <a href="../index.html" class="wordmark" aria-label="لواء كونسبت، الصفحة الرئيسية">
+        <img class="wordmark-img" src="../assets/logo.svg" alt="" width="104" height="34" />
+      </a>
+      <p class="mast-sub ltr" aria-hidden="true">Interior design, build and site supervision</p>
+    </div>
+
+    <div class="mast-bar" id="mastBar">
+      <div class="container mast-bar-inner">
+        <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+        <a href="../index.html#about">من نحن</a>
+        <a href="../index.html#expertise">تخصصنا</a>
+        <a href="../services/areas.html">مناطق الخدمة</a>
+        <a href="../index.html#method">منهجيتنا</a>
+        <a href="../blog.html">المدونة</a>
+      </nav>
+
+        <div class="mast-actions">
+          <a href="../index.html#contact" class="btn btn-primary btn-nav">تحدَّث إلينا</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <main class="svc-page">
+  <main id="main" class="svc-page">
     <section class="svc-hero">
-      <div class="svc-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1600&q=85')"></div>
       <div class="svc-hero-inner">
         <nav class="svc-breadcrumb" aria-label="مسار التنقل">
           <a href="../index.html">الرئيسية</a><span class="sep">/</span>
           <a href="areas.html">مناطق الخدمة</a><span class="sep">/</span>
           <span>ديكور محلات تجارية في جدة</span>
         </nav>
-        <span class="svc-kicker">المحلات والمعارض · جدة</span>
-        <h1>ديكور محلات تجارية في <span class="italic">جدة</span></h1>
-        <p class="svc-hero-lead">تصميم وتنفيذ المحلات التجارية والمعارض بتجربة تسوّق تدفع للشراء — في جدة، عروس البحر الأحمر ووجهة الضيافة والرفاهية، بسوق واسع للمنتجعات الصحية والمطاعم والصالونات الفاخرة. خبرة لواء كونسبت منذ 2017 بإشراف هندسي مباشر وضمانات حقيقية.</p>
-        <a href="https://wa.me/966544668836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AF%D9%8A%D9%83%D9%88%D8%B1%20%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" class="svc-order-btn" target="_blank" rel="noopener" style="margin-top:24px"><svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.5 8.5 3.5 15.4c0 2.5.7 4.8 1.9 6.8L3 29l7-1.8a13 13 0 0 0 6 1.5c7 0 12.5-5.5 12.5-12.4S23 3 16 3z"/></svg><span>اطلب الآن</span></a>
+        <h1>ديكور محلات تجارية في جدة</h1>
+        <p class="svc-hero-lead">تصميم وتنفيذ المحلات التجارية والمعارض بتجربة تسوّق تدفع للشراء، في جدة، عروس البحر الأحمر ووجهة الضيافة والرفاهية، بسوق واسع للمنتجعات الصحية والمطاعم والصالونات الفاخرة. خبرة لواء كونسبت منذ 2017 بإشراف هندسي مباشر وضمانات حقيقية.</p>
+        <a href="https://wa.me/966544668836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AF%D9%8A%D9%83%D9%88%D8%B1%20%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" class="svc-order-btn" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.5 8.5 3.5 15.4c0 2.5.7 4.8 1.9 6.8L3 29l7-1.8a13 13 0 0 0 6 1.5c7 0 12.5-5.5 12.5-12.4S23 3 16 3z"/></svg><span>اطلب الآن</span></a>
       </div>
     </section>
 
     <section class="svc-intro">
-      <p><strong>ديكور محلات تجارية في جدة</strong> — تقدّم <strong>شركة لواء كونسبت</strong> خدمات تصميم وتنفيذ المحلات التجارية والمعارض بتجربة تسوّق تدفع للشراء في جدة ومنطقة مكة المكرمة. نرافق مشروعك من الفكرة الأولى حتى تسليم المفتاح بإشراف ميداني مباشر يومي.</p>
+      <p><strong>ديكور محلات تجارية في جدة</strong>، تقدّم <strong>شركة لواء كونسبت</strong> خدمات تصميم وتنفيذ المحلات التجارية والمعارض بتجربة تسوّق تدفع للشراء في جدة ومنطقة مكة المكرمة. نرافق مشروعك من الفكرة الأولى حتى تسليم المفتاح بإشراف ميداني مباشر يومي.</p>
     </section>
 
     <section class="svc-list">
       <article class="svc-item">
         <div class="svc-item-head">
-          <span class="svc-index">01</span>
           <div class="svc-item-titles">
-            <span class="svc-eyebrow">المحلات والمعارض في جدة</span>
             <h2>ماذا نقدّم في ديكور محلات تجارية بـجدة</h2>
           </div>
         </div>
         <div class="svc-item-body">
           <ul class="svc-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تصميم محلات التجزئة والمعارض</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة العرض والرفوف</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>إضاءة إبراز المنتجات</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تنظيم مسارات الحركة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>واجهات عرض جاذبة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تصميم محلات التجزئة والمعارض</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة العرض والرفوف</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>إضاءة إبراز المنتجات</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تنظيم مسارات الحركة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>واجهات عرض جاذبة</li>
           </ul>
           <p class="svc-closer">نجمع بين الجودة التشغيلية والتصميم الراقي لتحقيق نتيجة تليق بمشروعك في جدة.</p>
         </div>
@@ -85,14 +99,12 @@
 
       <article class="svc-item">
         <div class="svc-item-head">
-          <span class="svc-index">02</span>
           <div class="svc-item-titles">
-            <span class="svc-eyebrow">تغطية جدة</span>
             <h2>نخدم جميع أحياء جدة</h2>
           </div>
         </div>
         <div class="svc-item-body">
-          <p>ينفّذ فريق لواء كونسبت مشاريع المحلات التجارية في مختلف أحياء جدة، ومنها: الشاطئ، الروضة، الحمراء، أبحر الشمالية، السلامة، الزهراء، النعيم، الأندلس — وكامل نطاق منطقة مكة المكرمة.</p>
+          <p>ينفّذ فريق لواء كونسبت مشاريع المحلات التجارية في مختلف أحياء جدة، ومنها: الشاطئ، الروضة، الحمراء، أبحر الشمالية، السلامة، الزهراء، النعيم، الأندلس، وكامل نطاق منطقة مكة المكرمة.</p>
           <p class="svc-closer">أينما كان موقع مشروعك في جدة، نصل إليك بنفس معايير الجودة والإشراف.</p>
         </div>
       </article>
@@ -100,7 +112,7 @@
 
     <section class="svc-why">
       <div class="svc-why-inner">
-        <h2>لماذا <span class="italic">لواء كونسبت</span> في جدة</h2>
+        <h2>لماذا لواء كونسبت في جدة</h2>
         <div class="svc-why-grid">
           <div class="svc-why-card"><h3>خبرة منذ 2017</h3><p>عشرات المشاريع المنفذة في جدة والمملكة بمعايير عالية.</p></div>
           <div class="svc-why-card"><h3>إشراف مباشر</h3><p>متابعة ميدانية يومية تضمن تطابق المُنفَّذ مع التصميم المعتمد.</p></div>
@@ -110,30 +122,29 @@
     </section>
 
     <section class="svc-faq">
-      <h2>أسئلة <span class="italic">شائعة</span> · جدة</h2>
+      <h2>أسئلة شائعة في جدة</h2>
       <div class="faq-item">
-        <button class="faq-q" type="button">كم تكلفة ديكور محلات تجارية في جدة؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">كم تكلفة ديكور محلات تجارية في جدة؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">تُحدَّد تكلفة المحلات التجارية بدقة بعد دراسة مساحة ومتطلبات مشروعك في جدة. تواصل معنا للحصول على عرض سعر مخصص ومجاني خلال 24 ساعة.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">هل تنفذون ديكور محلات تجارية في جميع أحياء جدة؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">هل تنفذون ديكور محلات تجارية في جميع أحياء جدة؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">نعم، نخدم جميع أحياء جدة ومنها الشاطئ، الروضة، الحمراء، أبحر الشمالية، السلامة، بإشراف ميداني مباشر.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">كم تستغرق مدة ديكور محلات تجارية؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">كم تستغرق مدة ديكور محلات تجارية؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">تعتمد المدة على نطاق العمل والمساحة؛ نضع جدولاً زمنياً واضحاً بعد اعتماد التصميم ونلتزم به حتى تسليم المفتاح.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button">هل تقدمون استشارة مجانية في جدة؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">هل تقدمون استشارة مجانية في جدة؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">نعم، نقدّم استشارة مجانية وعرض سعر تفصيلي لمشاريع المحلات التجارية في جدة عبر الواتساب أو نموذج الموقع.</div></div>
       </div>
     </section>
 
     <section class="svc-cta">
-      <span class="svc-kicker">ابدأ مشروعك في جدة</span>
-      <h2>جاهزون لـ<span class="italic">ديكور محلات تجارية</span> في جدة</h2>
+      <h2>جاهزون لـديكور محلات تجارية في جدة</h2>
       <p>شاركنا فكرتك وسيتولى فريق لواء كونسبت ترجمتها إلى واقع استثنائي في جدة.</p>
-      <a href="https://wa.me/966544668836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AF%D9%8A%D9%83%D9%88%D8%B1%20%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" class="btn btn-primary" target="_blank" rel="noopener">احصل على استشارة مجانية عبر واتساب <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="https://wa.me/966544668836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AF%D9%8A%D9%83%D9%88%D8%B1%20%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" class="btn btn-primary" target="_blank" rel="noopener">احصل على استشارة مجانية عبر واتساب <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </section>
 
     <section class="svc-related">
@@ -158,17 +169,39 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-grid">
-      <div class="foot-brand"><img src="../assets/logo.svg" alt="Liwa Concept Design" /><p>علامة تجارية ضمن مجموعة غرين زون · تأسست 2017</p></div>
-      <div class="foot-cols">
-        <div class="foot-col"><span class="foot-h">روابط</span><a href="../index.html#about">من نحن</a><a href="areas.html">مناطق الخدمة</a><a href="../blog.html">المدونة</a><a href="../index.html#contact">تواصل</a></div>
-        <div class="foot-col"><span class="foot-h">تواصل</span><a href="https://wa.me/966544668836" target="_blank" rel="noopener" dir="ltr">0544668836</a><a href="mailto:info@liwa1.com">info@liwa1.com</a><a href="https://www.instagram.com/liwa.ksa" target="_blank" rel="noopener" dir="ltr">@liwa.ksa</a></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="foot-brand">
+          <img class="wordmark-img" src="../assets/logo.svg" alt="لواء كونسبت" width="104" height="34" />
+          <p>علامة تجارية ضمن مجموعة غرين زون، تأسست <span class="num">2017</span>.</p>
+        </div>
+        <div class="foot-cols">
+          <div class="foot-col">
+            <span class="foot-h">روابط</span>
+            <a href="../index.html#about">من نحن</a>
+            <a href="../index.html#expertise">تخصصنا</a>
+            <a href="../services/areas.html">مناطق الخدمة</a>
+            <a href="../index.html#method">منهجيتنا</a>
+            <a href="../blog.html">المدونة</a>
+            <a href="../index.html#contact">تواصل</a>
+          </div>
+          <div class="foot-col">
+            <span class="foot-h">تواصل</span>
+            <a href="https://wa.me/966544668836" target="_blank" rel="noopener" class="num ltr">0544668836</a>
+            <a href="mailto:info@liwa1.com" class="ltr">info@liwa1.com</a>
+            <a href="https://www.instagram.com/liwa.ksa" target="_blank" rel="noopener" class="ltr">@liwa.ksa</a>
+            <span>الرياض، المملكة العربية السعودية</span>
+          </div>
+        </div>
+      </div>
+      <div class="foot-legal">
+        <span>&copy; <span id="year" class="num"></span> Liwa Concept Design</span>
+        <span>جميع الحقوق محفوظة.</span>
       </div>
     </div>
-    <div class="foot-bottom"><span>© <span id="year"></span> Liwa Concept Design — جميع الحقوق محفوظة</span></div>
   </footer>
 
-  <a href="https://wa.me/966544668836?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AD%D8%A7%D8%A8%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AF%D9%8A%D9%83%D9%88%D8%B1%20%D9%85%D8%AD%D9%84%D8%A7%D8%AA%20%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9%20%D9%81%D9%8A%20%D8%AC%D8%AF%D8%A9" target="_blank" rel="noopener" class="wa-float" aria-label="استشارة مجانية عبر واتساب"><svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.5 8.5 3.5 15.4c0 2.5.7 4.8 1.9 6.8L3 29l7-1.8a13 13 0 0 0 6 1.5c7 0 12.5-5.5 12.5-12.4S23 3 16 3z"/></svg><span class="wa-pulse"></span></a>
+  
 
   <script>
     document.getElementById("menuBtn")?.addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
@@ -176,5 +209,11 @@
     document.querySelectorAll(".faq-q").forEach(function(q){q.addEventListener("click",function(){var i=q.closest(".faq-item"),a=i.querySelector(".faq-a"),o=i.classList.toggle("open");a.style.maxHeight=o?a.scrollHeight+"px":null;});});
   </script>
   <script src="../services.js"></script>
+<a href="https://wa.me/966544668836?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9" target="_blank" rel="noopener" class="wa-float" aria-label="استشارة عبر واتساب">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.17c-.25.69-1.45 1.32-1.99 1.37-.53.05-1.03.24-3.46-.72-2.91-1.15-4.76-4.15-4.9-4.35-.14-.19-1.17-1.56-1.17-2.97s.74-2.11 1-2.4c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.65.49.24.58.81 2 .88 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.09 1.68.79 1.96.94.29.14.48.21.55.33.07.12.07.69-.18 1.38Z"/></svg>
+    <span>استشارة عبر واتساب</span>
+  </a>
+  <script src="../i18n.js"></script>
+  <script src="../script.js"></script>
 </body>
 </html>

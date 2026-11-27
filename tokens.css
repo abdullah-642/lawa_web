@@ -1,0 +1,107 @@
+/* Liwa Concept — design tokens. The only place a colour or a face is named.
+ *
+ * Theme: brand. Read from the company's own wordmark, not from memory:
+ * charcoal ink on off-white stock, one high-contrast Didone, an architectural
+ * mark of two slabs with a hairline slot of light between them, and a wide-
+ * tracked Latin micro-label. Travertine is the single material colour.
+ *
+ * Measured, not chosen by eye (sRGB, WCAG 2.1):
+ *   ink 17.51:1 on paper · ink-2 9.33:1 · muted 5.14:1 · travertine 5.19:1
+ *   paper on an ink fill 17.51:1 · on the travertine band: ink 16.01, muted 4.70
+ * The deep stone band (paper-3) carries ink and ink-2 only; muted falls to 4.09.
+ */
+
+:root {
+  /* ---------- space (4px scale) ---------- */
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px;
+  --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px;
+  --space-3xl: 96px; --space-4xl: 144px;
+
+  /* ---------- type scale ----------
+   * Arabic-corrected: body 17px, not 16. The display runs further than a
+   * Latin scale would, because the page's fullness is scale, never more words. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;      /* 17px — body */
+  --text-lg: 1.1875rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-display:   clamp(2.5rem, 4.4vw + 0.9rem, 5.25rem);
+  --text-display-s: clamp(2rem, 3vw + 0.9rem, 3.5rem);
+  --text-section:   clamp(1.875rem, 2.6vw + 0.8rem, 3.25rem);
+  --text-title:     clamp(1.25rem, 0.6vw + 1rem, 1.5rem);
+  --text-lead:      clamp(1.125rem, 0.45vw + 1rem, 1.375rem);
+  --text-numeral:   clamp(2.75rem, 4vw + 0.5rem, 5rem);  /* the stage numerals, set as a visual element */
+
+  /* ---------- leading & tracking ----------
+   * The Didone is set tight in Latin and never tracked in Arabic: positive or
+   * negative tracking severs the cursive joins. Arabic display needs more
+   * leading than Latin, not less, because Amiri's ascenders run tall. */
+  --tracking-display: 0;
+  --tracking-display-latin: -0.018em;
+  --tracking-label: 0;    /* every label, both scripts. Gate 67: never tracked */
+  --leading-display: 1.34;
+  --leading-display-latin: 1.04;
+  --leading-section: 1.28;
+  --leading-title: 1.45;
+  --leading-body: 1.8;
+  --leading-prose: 1.85;
+
+  /* ---------- the stock ---------- */
+  --color-paper:   oklch(97.5% 0.004 85);   /* #f8f7f4 — never pure white */
+  --color-paper-2: oklch(94.5% 0.009 75);   /* #f0ece6 — the travertine band */
+  --color-paper-3: oklch(90% 0.014 72);     /* #e4ddd4 — deep stone, ink only */
+
+  /* ---------- the ink ---------- */
+  --color-ink:   oklch(18% 0.008 60);       /* #14110e — never pure black */
+  --color-ink-2: oklch(38% 0.010 62);       /* #46413d */
+  --color-muted: oklch(52% 0.012 65);       /* #6e6862 */
+
+  /* ---------- the slot: the mark's hairline, the page's spine ---------- */
+  --color-rule:    oklch(80% 0.010 70);
+  --color-rule-2:  oklch(88% 0.008 72);
+  --color-slot:    oklch(18% 0.008 60 / 0.9);
+
+  /* ---------- travertine, the one material colour ---------- */
+  --color-accent:      oklch(52% 0.048 62);   /* #7d634c — 5.19:1, text-safe */
+  --color-accent-deep: oklch(43% 0.050 60);   /* #644933 — 7.65:1 */
+  --color-accent-ink:  oklch(97.5% 0.004 85); /* the stock, drawn on an ink fill */
+  --color-focus:       oklch(43% 0.050 60);
+
+  --color-error:   oklch(48% 0.16 27);
+  --color-success: oklch(43% 0.050 60);
+
+  /* ---------- faces ----------
+   * Playfair Display carries the Latin Didone the wordmark is set in and has no
+   * Arabic; Amiri carries every Arabic glyph with the same stroke modulation, so
+   * the two scripts share one voice instead of one being pasted onto the other.
+   * IBM Plex Sans Arabic sets the body and every label, in both scripts. */
+  --font-display: "Playfair Display", "Amiri", Georgia, serif;
+  --font-display-ar: "Amiri", "Playfair Display", Georgia, serif;
+  --font-body: "IBM Plex Sans Arabic", "IBM Plex Sans", ui-sans-serif, sans-serif;
+  --display-weight: 500;
+  --display-weight-ar: 700;
+
+  /* ---------- motion: one entrance, then stillness ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 240ms; --dur-long: 560ms;
+
+  /* ---------- canvas ---------- */
+  --container: 1440px; --gutter: 72px; --gap-columns: 40px;
+  --section-gap-s: 120px; --section-gap: 160px; --section-gap-l: 200px;
+
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200;
+  --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* ---------- surfaces: stock, hairlines and the slot. No cards. ---------- */
+  --radius-card: 0; --radius-pill: 0;
+  --rule-hair: 1px; --rule-heavy: 2px;
+  --shadow-card: none;
+  --slot-w: 1px;            /* the gap of light between the mark's two slabs */
+  --slab-skew: 4deg;        /* the chamfer the mark cuts off its slabs */
+
+  --measure-prose: 68ch;    /* Arabic words are shorter: 50–80ch, not 45–75 */
+  --measure-lead: 42ch;
+}
