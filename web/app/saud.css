@@ -1,0 +1,156 @@
+/* ══ شاشة «تحدّث مع سعود» ═══════════════════════════════════════
+   صفحة فاتحة كبقية الموقع: ورق لواء وحبره، لا لوحة داكنة.
+   كل لون من توكنز المشروع، ولا قيمة لونية حرفية هنا.
+   ═══════════════════════════════════════════════════════════════ */
+
+.section-saud { padding-block-start: clamp(1.25rem, 3vw, 2rem); }
+
+.saudx {
+  max-inline-size: 760px;
+  margin-inline: auto;
+  display: grid;
+  gap: 1rem;
+}
+
+/* ── سجلّ المحادثة ──────────────────────────────────────────── */
+.saudx-log {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(1rem, 3vw, 1.75rem);
+  /* ارتفاع يملأ الشاشة دون أن يدفع المؤلِّف خارجها على الهاتف */
+  block-size: clamp(320px, 52svh, 560px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: grid;
+  align-content: start;
+  gap: 0.85rem;
+}
+
+.saudx-msg {
+  margin: 0;
+  max-inline-size: 46ch;
+  padding: 0.7rem 1rem;
+  border-radius: 14px;
+  line-height: 1.8;          /* العربية تحتاج 1.7 فأكثر */
+  font-size: 1.02rem;
+}
+.saudx-msg.is-bot {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  justify-self: start;
+  border-start-start-radius: 4px;
+}
+.saudx-msg.is-me {
+  background: var(--accent);
+  color: var(--on-accent);
+  justify-self: end;
+  border-start-end-radius: 4px;
+}
+
+.saudx-note {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--accent-text);
+}
+
+/* ── مؤشّر الكتابة ──────────────────────────────────────────── */
+.saudx-typing {
+  margin: 0; justify-self: start;
+  display: flex; gap: 0.3rem;
+  padding: 0.85rem 1rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.saudx-typing i {
+  inline-size: 7px; block-size: 7px; border-radius: 50%;
+  background: var(--text-muted);
+  animation: saudx-blink 1.1s var(--ease) infinite;
+}
+.saudx-typing i:nth-child(2) { animation-delay: 0.18s; }
+.saudx-typing i:nth-child(3) { animation-delay: 0.36s; }
+@keyframes saudx-blink {
+  0%, 60%, 100% { opacity: 0.28; }
+  30%           { opacity: 1; }
+}
+
+/* ── شرائح البداية ─────────────────────────────────────────── */
+.saudx-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.saudx-chips button {
+  font: inherit; font-size: 0.93rem;
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease),
+              border-color var(--dur-fast) var(--ease);
+}
+.saudx-chips button:hover { background: var(--surface); border-color: var(--accent); }
+
+/* ── المؤلِّف داخل الشعاع ───────────────────────────────────── */
+/* الحزمة ترسم غلافاً حول الطفل؛ نعطيه عرض الشبكة كاملاً. */
+.saudx-beam { display: block; inline-size: 100%; }
+
+.saudx-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6rem;
+  padding: 0.55rem 0.6rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  /* نصف قطر واضح كي يلتقطه الشعاع تلقائياً من الطفل الأول */
+  border-radius: 18px;
+}
+
+.saudx-field {
+  flex: 1;
+  font: inherit;
+  font-size: 1.02rem;
+  line-height: 1.8;
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  resize: none;
+  padding: 0.5rem 0.6rem;
+  max-block-size: 7.5rem;
+  field-sizing: content;     /* يكبر بالمحتوى حيث يُدعم، وإلا بقي سطراً */
+}
+.saudx-field:focus { outline: none; }
+/* حلقة التركيز تنتقل إلى الغلاف كله، فلا يضيع أثر لوحة المفاتيح */
+.saudx-form:focus-within { outline: 2px solid var(--focus); outline-offset: 2px; }
+.saudx-field::placeholder { color: var(--text-muted); }
+
+.saudx-send {
+  flex-shrink: 0;
+  inline-size: 40px; block-size: 40px;
+  display: grid; place-items: center;
+  border: 0; border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  cursor: pointer;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+.saudx-send:disabled { opacity: 0.4; cursor: default; }
+
+.saudx-hint,
+.saudx-fine {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  max-inline-size: none;
+}
+
+.saudx-after { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-block-start: 0.5rem; }
+
+@media (max-width: 640px) {
+  .saudx-msg { max-inline-size: 100%; }
+  .saudx-after .btn { flex: 1 1 100%; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .saudx-typing i { animation: none; opacity: 0.6; }
+}

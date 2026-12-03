@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./study.css";   /* دراسة لواء الفورية — أنماطها وحدها، وطباعة A4 */
+@import "./saud.css";   /* شاشة «تحدّث مع سعود» */
 
 /* ──────────────────────────────────────────────────────────────
    Liwa Concept Design — semantic tokens.
@@ -1108,102 +1109,13 @@ img, svg, video { display: block; max-width: 100%; }
   }
 }
 
-.saud {
-  position: fixed; z-index: 85;
-  inset-block-end: 9.5rem; inset-inline-start: 1.25rem;
-  inline-size: 380px; max-block-size: 560px;
-  display: grid; grid-template-rows: auto 1fr auto auto auto;
-  background: var(--bg); border: 1px solid var(--line-strong);
-  border-radius: calc(var(--radius) + 10px); overflow: clip;
-  box-shadow: 0 24px 60px rgb(14 12 10 / 0.3);
-}
-
-.saud-head {
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  padding: 0.9rem 1.1rem; border-block-end: 1px solid var(--line);
-  background: var(--surface);
-}
-.saud-name { font-size: 1rem; margin: 0; }
-.saud-role { font-size: 0.8rem; color: var(--text-muted); margin: 0; }
-.saud-x {
-  inline-size: 34px; block-size: 34px; display: grid; place-items: center;
-  border: 0; background: transparent; color: var(--text);
-  border-radius: var(--radius-pill); cursor: pointer;
-}
-
-.saud-log {
-  overflow-y: auto; overscroll-behavior: contain;
-  padding: 1rem 1.1rem; display: grid; gap: 0.6rem; align-content: start;
-}
-.saud-msg {
-  margin: 0; font-size: 0.95rem; line-height: 1.75;
-  padding: 0.65rem 0.9rem; border-radius: calc(var(--radius) + 8px);
-  max-inline-size: 86%; white-space: pre-wrap;
-}
-.saud-msg.is-bot { background: var(--surface); justify-self: start; }
-.saud-msg.is-me {
-  background: var(--accent); color: var(--on-accent); justify-self: end;
-}
-.saud-note { margin: 0; font-size: 0.85rem; color: var(--text-muted); }
-
-.saud-typing { display: flex; gap: 4px; margin: 0; padding: 0.7rem 0.9rem; justify-self: start; }
-.saud-typing i {
-  inline-size: 6px; block-size: 6px; border-radius: 50%;
-  background: var(--text-muted); animation: saud-dot 1.1s var(--ease) infinite;
-}
-.saud-typing i:nth-child(2) { animation-delay: 0.14s; }
-.saud-typing i:nth-child(3) { animation-delay: 0.28s; }
-@keyframes saud-dot { 0%, 60%, 100% { opacity: 0.3; } 30% { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .saud-typing i { animation: none; opacity: 0.6; } }
-
-.saud-chips {
-  display: flex; flex-wrap: wrap; gap: 0.4rem;
-  padding: 0 1.1rem 0.75rem;
-}
-.saud-chips button {
-  font: inherit; font-size: 0.82rem; color: var(--accent-text);
-  background: transparent; border: 1px solid var(--line-strong);
-  border-radius: var(--radius-pill); padding: 0.35rem 0.75rem; cursor: pointer;
-}
-.saud-chips button:hover { border-color: var(--accent); }
-
-.saud-form {
-  display: flex; gap: 0.5rem; align-items: end;
-  padding: 0.75rem 1.1rem; border-block-start: 1px solid var(--line);
-}
-.saud-form textarea {
-  font: inherit; font-size: 0.95rem; color: var(--text);
-  background: var(--bg); border: 1px solid var(--line-strong);
-  border-radius: calc(var(--radius) + 8px);
-  padding: 0.6rem 0.8rem; inline-size: 100%; resize: none;
-  max-block-size: 7rem; line-height: 1.6;
-}
-.saud-form button {
-  inline-size: 40px; block-size: 40px; flex-shrink: 0;
-  display: grid; place-items: center; cursor: pointer;
-  border: 0; border-radius: var(--radius-pill);
-  background: var(--accent); color: var(--on-accent);
-}
-.saud-form button:disabled { opacity: 0.45; cursor: not-allowed; }
-[dir="rtl"] .saud-form button svg { transform: scaleX(-1); }
-
-.saud-foot {
-  display: grid; gap: 0.5rem; justify-items: stretch;
-  padding: 0.75rem 1.1rem 1rem; border-block-start: 1px solid var(--line);
-  background: var(--surface);
-}
-.saud-foot .btn { justify-content: center; }
-.saud-disc { margin: 0; font-size: 0.74rem; color: var(--text-muted); text-align: center; }
-
+/* الزر العائم وحده بقي هنا: لوحة سعود العائمة أُلغيت ومعها أنماطها،
+   وصار للمحادثة شاشة خاصّة أنماطها في app/saud.css. */
 @media (max-width: 30rem) {
-  .saud {
-    inset: 0; inline-size: auto; max-block-size: none;
-    border-radius: 0; border: 0;
-  }
   .fabs { inset-block-end: 1rem; inset-inline-start: 1rem; }
-  .fabs.is-open { display: none; }      /* the panel is full screen on a phone */
   .fab-tip { display: none; }
 }
+
 
 /* the rule drawn down the stage column as the methodology scrolls past */
 /* ── the four stages ──────────────────────────────────────── */
