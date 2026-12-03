@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "Ask Saud, Liwa Concept's assistant, about a spa, salon, restaurant or office project. Start the conversation straight away and leave with a clearer brief before you reach the team.",
   alternates: {
     canonical: "/en/saud",
-    languages: { ar: "/saud", en: "/en/saud" },
+    languages: { ar: "/saud", en: "/en/saud", "x-default": "/saud" },
   },
   openGraph: {
     type: "website",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title: "Chat with Saud — the Liwa Concept assistant",
     description: "A direct conversation that helps you shape your project brief.",
     url: "/en/saud",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
     locale: "en_US",
     alternateLocale: ["ar_SA"],
   },
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Chat with Saud — the Liwa Concept assistant",
     description: "A direct conversation that helps you shape your project brief.",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
   },
 };
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Image from "next/image";
+import { Wordmark } from "./wordmark";
 import { BRAND, SOCIAL } from "@/lib/site";
 import { ABOUT } from "@/lib/content";
 import { InstagramMark, WhatsAppMark, PinMark, PhoneMark, DocMark } from "./icons";
@@ -31,7 +31,7 @@ export function SiteFooter({
         <div className="foot-top">
           <div className="foot-id">
             <Link href={t.home} className="foot-logo" aria-label={en ? BRAND.nameEn : BRAND.nameAr}>
-              <Image src="/brand/logo.svg" alt={en ? BRAND.nameEn : BRAND.nameAr} width={160} height={48} />
+              <Wordmark title={en ? BRAND.nameEn : BRAND.nameAr} width={168} />
             </Link>
             <p className="foot-blurb">{blurb}</p>
             <p className="foot-cr">

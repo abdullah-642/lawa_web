@@ -1,3 +1,4 @@
+import { SITE } from "./site";
 import pagesJson from "@/content/pages.json";
 import bodiesJson from "@/content/bodies.json";
 import enServicePagesJson from "@/content/en-services.pages.json";
@@ -77,6 +78,50 @@ export function clean(href: string) {
   if (h.startsWith("../")) h = "/" + h.replace(/^(\.\.\/)+/, "");
   else if (!h.startsWith("/")) h = "/" + h;
   return h.replace(/\/index$/, "/") || "/";
+}
+
+/* ── الاقتران بين اللغتين ─────────────────────────────────────
+   الإنجليزية كانت تعلن توأمها العربي، والعربية لا تعلن شيئاً: ٢٠٣
+   صفحات من ٢٠٩ بلا hreflang. والإعلان من طرف واحد يتجاهله محرّك
+   البحث، فالعربية — وهي التي تُرتَّب — كانت خارج الاقتران كلّه.
+   والقليل الموجود كان بائتاً: الرئيسية تحيل الإنجليزية إلى
+   «/?lang=en»، وهو عنوان الموقع الساكن الذي استُبدل، وفهرس المدوّنة
+   لا يذكر توأمه أصلاً. فيُشتقّ الاقتران من المسار نفسه: لا يد تكتبه
+   ولا تسهو عنه، وأي صفحة جديدة تأخذه ساعة يولد توأمها. */
+const EN_OF = new Map<string, string>();
+for (const p of PAGES) {
+  if (!p.path.startsWith("en/")) continue;
+  const ar = p.path.slice(3);
+  if (BY_PATH.has(ar)) EN_OF.set(ar, p.path);
+}
+/* الرئيسية وفهرس المدوّنة لا صفحتَي بيانات لهما على الجانب الإنجليزي:
+   مساراهما مكتوبان بيد في app/(en)، فيُقرنان هنا صراحةً. */
+const ROOT_PAIR: Record<string, string> = { "index.html": "/en", "blog.html": "/en/blog" };
+
+export function hreflangOf(p: Page): [string, string][] {
+  const route = (path: string) => clean("/" + path);
+  let ar: string;
+  let en: string;
+  if (p.path.startsWith("en/")) {
+    const twin = p.path.slice(3);
+    if (!BY_PATH.has(twin)) return p.hreflang;
+    ar = route(twin);
+    en = route(p.path);
+  } else if (ROOT_PAIR[p.path]) {
+    ar = route(p.path);
+    en = ROOT_PAIR[p.path];
+  } else if (EN_OF.has(p.path)) {
+    ar = route(p.path);
+    en = route(EN_OF.get(p.path)!);
+  } else {
+    /* صفحة بلا توأم — «services/areas» مثلاً — لا تدّعي اقتراناً. */
+    return p.hreflang;
+  }
+  return [
+    ["ar", SITE + ar],
+    ["en", SITE + en],
+    ["x-default", SITE + ar],
+  ];
 }
 
 export const servicePaths = PAGES.filter((p) => p.path.startsWith("services/")).map((p) =>

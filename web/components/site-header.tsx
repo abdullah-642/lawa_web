@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ThemeToggle } from "./theme-toggle";
 import { LangToggle } from "./lang-toggle";
+import { Wordmark } from "./wordmark";
 
 type NavItem = { href: string; label: string };
 
@@ -105,7 +105,7 @@ export function SiteHeader({
         <div className="shell mast-inner">
           {/* the wordmark holds the inline start — the right in Arabic */}
           <Link href={home} className="wordmark" aria-label={wordmarkAlt}>
-            <Image src="/brand/logo.svg" alt={wordmarkAlt} width={132} height={40} priority />
+            <Wordmark title={wordmarkAlt} width={132} />
           </Link>
 
           <nav className="mast-nav" aria-label={t.main}>

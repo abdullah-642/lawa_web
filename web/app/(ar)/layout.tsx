@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { alexandria, cormorant } from "@/lib/fonts";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Motion } from "@/components/motion";
+import { JsFlag } from "@/components/js-flag";
 import { FabStack } from "@/components/fab-stack";
 import { SITE } from "@/lib/site";
 import "../globals.css";
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
     description:
       "تصميم وتنفيذ المشاريع الداخلية التجارية والسكنية — سبا، مطاعم، فلل، صالونات، فنادق. هندسة دقيقة وتفاصيل لا تساوم.",
     url: "/",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
     locale: "ar_SA",
     alternateLocale: ["en_US"],
   },
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "لواء كونسبت — Liwa Concept Design",
     description: "شركة تصميم داخلي وديكور رائدة في المملكة العربية السعودية.",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
   },
   icons: {
     icon: [
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${alexandria.variable} ${cormorant.variable}`}
     >
       <body>
+        <JsFlag />
         <ThemeProvider>
           <a className="skip-link" href="#main">
             تخطَّ إلى المحتوى

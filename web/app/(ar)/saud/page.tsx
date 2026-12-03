@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "اسأل سعود، مساعد لواء كونسبت، عن مشروع سبا أو صالون أو مطعم أو مكتب: ابدأ المحادثة في الحال واخرج بتصوّر أوضح لمشروعك قبل أن تتواصل مع الفريق.",
   alternates: {
     canonical: "/saud",
-    languages: { ar: "/saud", en: "/en/saud" },
+    languages: { ar: "/saud", en: "/en/saud", "x-default": "/saud" },
   },
   openGraph: {
     type: "website",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     title: "تحدّث مع سعود — مساعد لواء كونسبت",
     description: "محادثة مباشرة تساعدك على صياغة فكرة مشروعك قبل الدراسة الدقيقة.",
     url: "/saud",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
     locale: "ar_SA",
     alternateLocale: ["en_US"],
   },
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "تحدّث مع سعود — مساعد لواء كونسبت",
     description: "محادثة مباشرة تساعدك على صياغة فكرة مشروعك.",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
   },
 };
 

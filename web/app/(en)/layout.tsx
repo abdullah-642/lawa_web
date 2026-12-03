@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { alexandria, cormorant } from "@/lib/fonts";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Motion } from "@/components/motion";
+import { JsFlag } from "@/components/js-flag";
 import { FabStack } from "@/components/fab-stack";
 import { SITE } from "@/lib/site";
 import "../globals.css";
@@ -30,6 +31,7 @@ export default function EnLayout({ children }: { children: React.ReactNode }) {
       className={`${alexandria.variable} ${cormorant.variable}`}
     >
       <body>
+        <JsFlag />
         <ThemeProvider>
           <a className="skip-link" href="#main">
             Skip to content

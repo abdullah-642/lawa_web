@@ -20,6 +20,16 @@ export const metadata: Metadata = {
   description:
     "Guides on designing and delivering spa, salon, restaurant and office projects in Saudi Arabia, written by the Liwa Concept Design team.",
   alternates: { canonical: "/en/blog", languages: { ar: "/blog", en: "/en/blog", "x-default": "/blog" } },
+  /* بقيت وحدها بلا og:image فكانت تُشارَك رابطاً عارياً. */
+  openGraph: {
+    type: "website",
+    siteName: "Liwa Concept Design",
+    title: "Journal | Liwa Concept Design",
+    url: "/en/blog",
+    images: ["/brand/og-liwa.jpg"],
+    locale: "en_US",
+  },
+  twitter: { card: "summary_large_image", images: ["/brand/og-liwa.jpg"] },
 };
 
 export default function EnBlogIndex() {

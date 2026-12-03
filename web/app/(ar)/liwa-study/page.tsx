@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "أداة مجانية من لواء كونسبت: أجب عن أسئلة قليلة واحصل في الحال على تصوّر مبدئي لتوزيع مساحة مشروعك ورحلة الضيف والطابع. تصوّر توقعي تقريبي، والدراسة الدقيقة عبر واتساب.",
   alternates: {
     canonical: "/liwa-study",
-    languages: { ar: "/liwa-study", en: "/en/liwa-study" },
+    languages: { ar: "/liwa-study", en: "/en/liwa-study", "x-default": "/liwa-study" },
   },
   openGraph: {
     type: "website",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description:
       "توزيع مساحة متوقّع ورحلة ضيف وطابع ومواد، في ملف من خمسة ألواح. تصوّر توقعي تقريبي لا دراسة هندسية.",
     url: "/liwa-study",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
     locale: "ar_SA",
     alternateLocale: ["en_US"],
   },
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "دراسة لواء الفورية — تصوّر مبدئي لمشروعك",
     description: "أداة مجانية لتقريب صورة مشروعك قبل الدراسة الدقيقة.",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
   },
 };
 

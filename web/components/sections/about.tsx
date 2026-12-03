@@ -12,17 +12,29 @@ export function About() {
     <section className="section about" id="about" aria-labelledby="about-t">
       <div className="shell about-grid">
         <figure className="about-media reveal">
-          <img
-            src={`${ABOUT.photo.src}-1600.jpg`}
-            srcSet={`${ABOUT.photo.src}-960.jpg 960w, ${ABOUT.photo.src}-1600.jpg 1600w`}
-            sizes="(max-width: 64rem) 92vw, 46vw"
-            alt={ABOUT.photo.alt}
-            width={1600}
-            height={905}
-            loading="lazy"
-            decoding="async"
-            className="about-img"
-          />
+          {/* نفس سبب شريط المقالات: الصورة لا تمرّ بـnext/image، فكانت
+              تُقدَّم JPEG وحدها — 123KB على الحاسوب و299KB على اللوح. */}
+          <picture>
+            {(["avif", "webp"] as const).map((t) => (
+              <source
+                key={t}
+                type={`image/${t}`}
+                sizes="(max-width: 64rem) 92vw, 46vw"
+                srcSet={`${ABOUT.photo.src}-960.${t} 960w, ${ABOUT.photo.src}-1600.${t} 1600w`}
+              />
+            ))}
+            <img
+              src={`${ABOUT.photo.src}-1600.jpg`}
+              srcSet={`${ABOUT.photo.src}-960.jpg 960w, ${ABOUT.photo.src}-1600.jpg 1600w`}
+              sizes="(max-width: 64rem) 92vw, 46vw"
+              alt={ABOUT.photo.alt}
+              width={1600}
+              height={905}
+              loading="lazy"
+              decoding="async"
+              className="about-img"
+            />
+          </picture>
         </figure>
 
         <div className="about-text">

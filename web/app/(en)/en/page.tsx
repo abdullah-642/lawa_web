@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description:
       "Spa, retail and F&B, offices and residential. Engineered precisely, supervised on site, handed over turnkey.",
     url: "/en",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
     locale: "en_US",
     alternateLocale: ["ar_SA"],
   },
@@ -59,7 +59,6 @@ export default function EnHome() {
           /* The studio's own reception, not a client project: a generated
              image the brand owner chose for the hero. The alt says what it
              is and claims no delivered project. */
-          poster="/hero/hq-reception.jpg"
           posterAlt="The Liwa Concept reception: the backlit wordmark on a plaster wall above a white marble counter, between the Saudi flag and the studio's own"
         />
 

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "A free tool from Liwa Concept Design: answer a few questions and get an instant preliminary concept for your project — zoning, the guest journey, character and materials. Approximate by design; the precise study is on WhatsApp.",
   alternates: {
     canonical: "/en/liwa-study",
-    languages: { ar: "/liwa-study", en: "/en/liwa-study" },
+    languages: { ar: "/liwa-study", en: "/en/liwa-study", "x-default": "/liwa-study" },
   },
   openGraph: {
     type: "website",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description:
       "Predicted zoning, the guest journey, character and materials, in a five-sheet file. A predicted concept, not an engineering study.",
     url: "/en/liwa-study",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
     locale: "en_US",
     alternateLocale: ["ar_SA"],
   },
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Liwa Instant Study — a preliminary concept for your project",
     description: "A free tool to bring your project's picture closer before the precise study.",
-    images: ["/brand/logo.svg"],
+    images: ["/brand/og-liwa.jpg"],
   },
 };
 

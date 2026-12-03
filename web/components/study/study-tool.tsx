@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { Wordmark } from "@/components/wordmark";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 
 import { computeStudy, defaultServices, servicesFor } from "@/lib/study/calc.ts";
@@ -311,12 +312,10 @@ export function StudyTool({ lang }: { lang: Lang }) {
           {/* 1 — الغلاف */}
           <article className="sheet sheet-cover">
             <header className="sheet-head">
-              <Image
+              <Wordmark
                 className="sheet-mark"
-                src="/brand/logo.svg"
-                alt={lang === "ar" ? BRAND.nameAr : BRAND.nameEn}
+                title={lang === "ar" ? BRAND.nameAr : BRAND.nameEn}
                 width={160}
-                height={48}
               />
               <span className="sheet-no">{t.sheet(1)}</span>
             </header>

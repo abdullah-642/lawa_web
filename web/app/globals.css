@@ -31,7 +31,6 @@
 
   /* over media — identical in both modes, because the media is */
   --on-media:      #FFFFFF;
-  --scrim-flat:    rgb(14 12 10 / 0.18);
   --scrim-mid:     rgb(14 12 10 / 0.45);
   --scrim-deep:    rgb(14 12 10 / 0.86);
   --scrim-nav:     rgb(14 12 10 / 0.58);
@@ -268,14 +267,16 @@ img, svg, video { display: block; max-width: 100%; }
   min-block-size: 88px;
   --ctl: 44px;
 }
-.wordmark { flex-shrink: 0; display: block; }
-.wordmark img { inline-size: clamp(104px, 10vw, 132px); block-size: auto; }
-.wordmark img { transition: filter var(--dur) var(--ease); }
+.wordmark { flex-shrink: 0; display: block; color: var(--text); }
+.wordmark svg {
+  inline-size: clamp(104px, 10vw, 132px); block-size: auto;
+  transition: color var(--dur) var(--ease);
+}
 /* فوق وسائط الهيرو الداكنة يُقلب الشعار أبيض مهما كانت السمة؛ وحين
    يرتفع الشريط على خلفية فاتحة يعود إلى حبره الأصلي. في السمة الداكنة
-   يبقى أبيض في الحالتين. */
-:root[data-theme="dark"] .wordmark img,
-.mast:not(.is-lifted) .wordmark img { filter: brightness(0) invert(1); }
+   يأخذ لون النصّ، وهو فاتح أصلاً. والشعار صار سطريّاً يرث currentColor،
+   فلم يعد يحتاج إلى مرشّح يقلب بكسلاته. */
+.mast:not(.is-lifted) .wordmark { color: var(--on-media); }
 
 /* سبعة عناوين عربية وزرّ ومفتاحان داخل صدفة 1280: القياس أعطى 1245px
    احتياجاً مقابل 1168px متاحة، فانكسر كل عنوان سطرين داخل نفسه. العلاج
@@ -348,25 +349,42 @@ img, svg, video { display: block; max-width: 100%; }
   position: relative; isolation: isolate;
   min-block-size: 100svh;
   display: grid; align-content: end;
-  padding-block: 9rem 4.5rem;
+  /* 4.5rem ثابتة كانت تُلصق الكتلة بالحافّة: قياسُها على أربعة
+     أجهزة وضع آخرَ زرّ عند ٩٣٪ من ارتفاع الواجهة مهما كان الجهاز،
+     فتُقرأ الصفحة كأن نصّها سقط إلى القاع. الحدّ بالنسبة لا بالبكسل:
+     ١٦vh تُبقي تحت الكتلة سُبع الشاشة على كلّ ارتفاع، فتجلس في
+     الثلث السفليّ لا على حرفه. والسقف 13rem يمنع الشاشة الطويلة
+     جداً من دفعها إلى المنتصف فوق الشعار في الصورة. */
+  padding-block: 9rem clamp(4.5rem, 12vh, 10rem);
   color: var(--on-media);
 }
 .hero-media { position: absolute; inset: 0; z-index: -1; }
-.hero-img { object-fit: cover; }
+/* الصورة لم تعد تمرّ بـ next/image، فالتمدّد يُكتب هنا صراحةً بدل
+   أن يأتي ضمنياً مع «fill». */
+.hero-media picture { display: block; block-size: 100%; }
+.hero-img {
+  inline-size: 100%; block-size: 100%;
+  object-fit: cover; object-position: center;
+}
 /* The ramp is measured, not eyeballed: a linear two-stop gradient collapses
    to ~0.15 alpha at the height the first headline line actually occupies,
    which left white text at 3.03 over a bright frame. These five stops hold a
    floor across the whole frame so the ratio does not depend on the media. */
 .hero-scrim {
   position: absolute; inset: 0;
+  /* النصّ يجلس على الأرضية المصقولة في الثلث السفليّ، والكاونتر
+     الرخاميّ فوقها فاتح جداً: فالحجاب يبقى على قوّته الأصلية حتى
+     نصف الإطار — هناك قيس التباين ولا يُمسّ — ويخفّ فوق ذلك وحده.
+     الطبقة المسطّحة نزلت من 0.18 إلى 0.08 لأنها كانت تعتّم السقف
+     والإضاءة في النسخة الطوليّة حتى صارت الصورة لطخة بنّية. */
   background:
     linear-gradient(to top,
       rgb(14 12 10 / 0.88)   0%,
       rgb(14 12 10 / 0.74)  28%,
-      rgb(14 12 10 / 0.56)  50%,
-      rgb(14 12 10 / 0.40)  72%,
-      rgb(14 12 10 / 0.34) 100%),
-    var(--scrim-flat);
+      rgb(14 12 10 / 0.58)  50%,
+      rgb(14 12 10 / 0.36)  72%,
+      rgb(14 12 10 / 0.18) 100%),
+    rgb(14 12 10 / 0.08);
 }
 
 .hero-kicker { font-size: 0.9rem; color: var(--on-media); opacity: 0.92; }
@@ -570,7 +588,7 @@ img, svg, video { display: block; max-width: 100%; }
 /* ── the hero on a phone ──────────────────────────────────── */
 
 @media (max-width: 48rem) {
-  .hero { padding-block: 7rem 3.25rem; }
+  .hero { padding-block: 7rem clamp(4rem, 12vh, 8rem); }
   .hero-sub { font-size: 1.04rem; }
 }
 @media (max-width: 30rem) {
@@ -601,6 +619,7 @@ img, svg, video { display: block; max-width: 100%; }
 
 /* a photograph settles rather than slides: it eases out of a slight zoom */
 .js .shot img, .js .exp-shot img, .js .about-img { transition: transform 1.1s var(--ease); }
+.about-media picture { display: block; }
 .js .reveal .shot img { transform: scale(1.07); }
 .js .reveal.is-in .shot img { transform: scale(1); }
 
@@ -617,6 +636,7 @@ img, svg, video { display: block; max-width: 100%; }
     align-items: stretch;                /* the photo matches the text's height */
   }
   .about-media { display: grid; }
+  .about-media picture { block-size: 100%; }
   .about-media .about-img { block-size: 100%; aspect-ratio: auto; }
 }
 .about-media {
@@ -1191,7 +1211,9 @@ img, svg, video { display: block; max-width: 100%; }
   .fab-tip { display: none; }
   /* القرص ثابت أسفل الشاشة وأزرار الهيرو تمتدّ بعرضها على الجوّال:
      هذا الهامش يُبعد آخر زرّ عن مجلس القرص. */
-  .hero { padding-block-end: 6.5rem; }
+  /* الحدّ الأدنى هنا يبقى لأن القرص العائم يجلس في الركن
+     السفليّ: 14vh على هاتف قصير قد تنزل تحت ارتفاعه. */
+  .hero { padding-block-end: max(6.5rem, 14vh); }
 }
 
 
@@ -1225,8 +1247,20 @@ img, svg, video { display: block; max-width: 100%; }
   inline-size: 1px; background: var(--accent);
   transform-origin: top center; display: none;
 }
-.js .steps-rule { display: block; }
+/* كان الخطّ يُسحب بمقدار التمرير عبر ScrollTrigger؛ الآن يرتفع مرّة
+   واحدة حين تبلغ القائمةُ الشاشة. الفارق لا يُرى، والمكتبة التي كانت
+   تؤدّيه كانت تُحمَّل على كلّ صفحة. */
+.js .steps-rule { display: block; transform: scaleY(0); }
+.js .steps-rule.is-in {
+  transform: scaleY(1);
+  transition: transform 1.1s var(--ease);
+}
 .js .stage { opacity: 0; transform: translateY(34px); }
+.js .stage.is-in {
+  opacity: 1; transform: none;
+  transition: opacity 800ms var(--ease), transform 800ms var(--ease);
+  transition-delay: calc(var(--i, 0) * 110ms);
+}
 
 @media (prefers-reduced-motion: reduce) {
   .steps-rule { display: none; }
@@ -1266,6 +1300,7 @@ img, svg, video { display: block; max-width: 100%; }
   margin: 0 auto 2.5rem;
   padding-inline: var(--gutter, 1.25rem);
 }
+.banner picture { display: block; }
 .banner img {
   inline-size: 100%; block-size: auto;
   aspect-ratio: 12 / 5; object-fit: cover;   /* a band, so the first paragraph stays on screen */

@@ -1,17 +1,27 @@
 import type { Metadata } from "next";
 import { SITE } from "./site";
-import type { Page } from "./pages";
+import { hreflangOf, type Page } from "./pages";
 
 /** Rebuilds each page's metadata from what the live page already carries.
     Title, description, keywords, canonical, og:* and twitter:* are byte-for-byte.
     Only the ".html" suffix is dropped from URLs, because the paths now resolve
     without it — the one change the migration makes, and it is mechanical. */
+/* ── صورة المشاركة ──────────────────────────────────────────
+   ٣٢١ صفحة كانت تشير إلى https://www.liwa1.com/assets/logo.svg —
+   مسار الموقع الساكن الذي استُبدل، وهو اليوم 404 مُتحقَّق منه — و٩٣
+   إلى /brand/logo.svg، وهي SVG لا يعرضها واتساب ولا تويتر ولا
+   فيسبوك. أي أنّ كلّ صفحة في الموقع كانت تُشارَك بلا صورة: رابط
+   عارٍ لا يُنقر. البديل ملفّ واحد 1200×630 بصيغة JPEG. */
+const OG_IMAGE = "/brand/og-liwa.jpg";
+const ogImage = (u?: string | null) =>
+  !u || /logo\.svg($|[?#])/i.test(u) ? OG_IMAGE : u;
+
 export function metaFrom(p: Page): Metadata {
   const abs = (u: string | null | undefined) =>
     !u ? undefined : u.replace(SITE, "").replace(/\.html($|[?#])/i, "$1") || "/";
 
   const languages: Record<string, string> = {};
-  for (const [lang, href] of p.hreflang) {
+  for (const [lang, href] of hreflangOf(p)) {
     const h = abs(href);
     if (h) languages[lang] = h;
   }
@@ -31,14 +41,14 @@ export function metaFrom(p: Page): Metadata {
       title: p.og.title || p.title,
       description: p.og.description || p.description,
       url: abs(p.og.url) ?? abs(p.canonical),
-      ...(p.og.image ? { images: [p.og.image] } : {}),
+      images: [ogImage(p.og.image)],
       locale: p.og.locale || "ar_SA",
     },
     twitter: {
       card: (p.twitter.card || "summary_large_image") as "summary_large_image",
       title: p.twitter.title || p.title,
       description: p.twitter.description || p.description,
-      ...(p.twitter.image ? { images: [p.twitter.image] } : {}),
+      images: [ogImage(p.twitter.image)],
     },
   };
 }
