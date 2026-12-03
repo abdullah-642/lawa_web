@@ -35,6 +35,15 @@ const T = {
     name: "اسم المشروع (اختياري)",
     namePh: "يظهر على الغلاف فقط",
     print: "حمّل الملف PDF",
+    alertTitle: "تنبيه",
+    alertBody:
+      "المعلومات والأرقام في هذا الملف ليست دقيقة ولا نهائية. هي تقديرات مولّدة بأحدث تقنيات الذكاء الاصطناعي الخاصة بلواء كونسبت، الغرض منها تقريب الصورة لا اعتمادها. وللحصول على معلومات دقيقة ودراسة معتمدة، تواصل معنا عبر واتساب.",
+    alertShort: "أرقام تقديرية مولّدة بالذكاء الاصطناعي، غير دقيقة ولا نهائية — للمعلومات الدقيقة تواصل عبر واتساب",
+    footPhone: "هاتف",
+    footMail: "البريد",
+    footSite: "الموقع",
+    footAddr: "العنوان",
+    footCr: "س.ت",
     wa: "أرسل التصوّر عبر واتساب",
     stamp: "تصوّر توقعي، غير نهائي",
     cover: "تصوّر مبدئي",
@@ -75,6 +84,16 @@ const T = {
     name: "Project name (optional)",
     namePh: "Appears on the cover only",
     print: "Download as PDF",
+    alertTitle: "Notice",
+    alertBody:
+      "The figures in this file are neither exact nor final. They are estimates produced with Liwa Concept's own AI, meant to bring the picture closer, not to be relied upon. For accurate information and an approved study, contact us on WhatsApp.",
+    alertShort:
+      "AI-generated estimates, neither exact nor final — for accurate figures, contact us on WhatsApp",
+    footPhone: "Phone",
+    footMail: "Email",
+    footSite: "Web",
+    footAddr: "Address",
+    footCr: "CR",
     wa: "Send the concept on WhatsApp",
     stamp: "Predicted concept, not final",
     cover: "Preliminary concept",
@@ -355,12 +374,30 @@ export function StudyTool({ lang }: { lang: Lang }) {
                 </div>
               </dl>
               <p className="cover-stamp">{t.stamp}</p>
+
+              {/* التنبيه الأحمر: على الغلاف كاملاً، وسطراً واحداً في ذيل
+                  كل ورقة. القارئ قد يصل إلى اللوح الثالث وحده في رسالة
+                  مُعاد إرسالها، فالتنبيه لا يجوز أن يسكن ورقة واحدة. */}
+              <aside className="print-alert" role="note">
+                <strong>{t.alertTitle}</strong>
+                <p>{t.alertBody}</p>
+                <a className="print-alert-wa" href={waHref} rel="noopener" target="_blank">
+                  <bdi className="latin">{BRAND.phoneIntl}</bdi>
+                </a>
+              </aside>
             </div>
           </article>
 
           {/* 2 — التوزيع المتوقّع */}
           <article className="sheet">
             <header className="sheet-head">
+              {/* ترويسة كل لوح: العلامة على كلّ ورقة لا على الغلاف وحده —
+                  اللوح يُعاد إرساله مفرداً فيجب أن يُعرف صاحبه منه. */}
+              <Wordmark
+                className="sheet-mark sheet-mark-sm"
+                title={lang === "ar" ? BRAND.nameAr : BRAND.nameEn}
+                width={104}
+              />
               <h2 className="sheet-title">{t.p2}</h2>
               <span className="sheet-no">{t.sheet(2)}</span>
             </header>
@@ -403,6 +440,13 @@ export function StudyTool({ lang }: { lang: Lang }) {
           {/* 3 — الأرقام المتوقّعة */}
           <article className="sheet">
             <header className="sheet-head">
+              {/* ترويسة كل لوح: العلامة على كلّ ورقة لا على الغلاف وحده —
+                  اللوح يُعاد إرساله مفرداً فيجب أن يُعرف صاحبه منه. */}
+              <Wordmark
+                className="sheet-mark sheet-mark-sm"
+                title={lang === "ar" ? BRAND.nameAr : BRAND.nameEn}
+                width={104}
+              />
               <h2 className="sheet-title">{t.p3}</h2>
               <span className="sheet-no">{t.sheet(3)}</span>
             </header>
@@ -443,6 +487,13 @@ export function StudyTool({ lang }: { lang: Lang }) {
           {/* 4 — الطابع والتجربة */}
           <article className="sheet">
             <header className="sheet-head">
+              {/* ترويسة كل لوح: العلامة على كلّ ورقة لا على الغلاف وحده —
+                  اللوح يُعاد إرساله مفرداً فيجب أن يُعرف صاحبه منه. */}
+              <Wordmark
+                className="sheet-mark sheet-mark-sm"
+                title={lang === "ar" ? BRAND.nameAr : BRAND.nameEn}
+                width={104}
+              />
               <h2 className="sheet-title">{t.p4}</h2>
               <span className="sheet-no">{t.sheet(4)}</span>
             </header>
@@ -467,6 +518,11 @@ export function StudyTool({ lang }: { lang: Lang }) {
                     width={800}
                     height={533}
                     sizes="(max-width: 700px) 92vw, 380px"
+                    /* لا تحميل كسول هنا: الملفّ يُطبع كاملاً دفعةً
+                       واحدة، والصورتان أسفل الشاشة فلا يبلغهما
+                       التحميل الكسول قبل الطباعة — خرجتا إطارين
+                       فارغين في ملفّ مُخرَج فعلاً. */
+                    loading="eager"
                   />
                 </li>
               ))}
@@ -483,6 +539,13 @@ export function StudyTool({ lang }: { lang: Lang }) {
           {/* 5 — الخطوة التالية */}
           <article className="sheet">
             <header className="sheet-head">
+              {/* ترويسة كل لوح: العلامة على كلّ ورقة لا على الغلاف وحده —
+                  اللوح يُعاد إرساله مفرداً فيجب أن يُعرف صاحبه منه. */}
+              <Wordmark
+                className="sheet-mark sheet-mark-sm"
+                title={lang === "ar" ? BRAND.nameAr : BRAND.nameEn}
+                width={104}
+              />
               <h2 className="sheet-title">{t.p5}</h2>
               <span className="sheet-no">{t.sheet(5)}</span>
             </header>
@@ -512,6 +575,30 @@ export function StudyTool({ lang }: { lang: Lang }) {
               </a>
             </section>
           </article>
+
+          {/* ذيل ثابت: Chrome يُعيد رسم العنصر الثابت على كلّ ورقة عند
+              الطباعة، وهو السبيل الوحيد إلى ذيل متكرّر — صناديق هوامش
+              ‎@page لا يدعمها. وهو محجوب عن الشاشة تماماً. */}
+          <footer className="print-foot" aria-hidden="true">
+            <p className="print-foot-warn">{t.alertShort}</p>
+            <p className="print-foot-meta">
+              <span>
+                {t.footPhone}: <bdi className="latin">{BRAND.phoneIntl}</bdi>
+              </span>
+              <span>
+                {t.footMail}: <bdi className="latin">{BRAND.email}</bdi>
+              </span>
+              <span>
+                {t.footSite}: <bdi className="latin">liwa1.com</bdi>
+              </span>
+              <span>
+                {t.footAddr}: {lang === "ar" ? BRAND.cityAr : BRAND.cityEn}
+              </span>
+              <span>
+                {t.footCr}: <bdi className="latin">{BRAND.cr}</bdi>
+              </span>
+            </p>
+          </footer>
         </div>
       </div>
     </div>

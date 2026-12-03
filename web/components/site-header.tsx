@@ -6,7 +6,7 @@ import { ThemeToggle } from "./theme-toggle";
 import { LangToggle } from "./lang-toggle";
 import { Wordmark } from "./wordmark";
 
-type NavItem = { href: string; label: string };
+type NavItem = { href: string; label: string; feature?: boolean };
 
 export function SiteHeader({
   nav,
@@ -110,7 +110,7 @@ export function SiteHeader({
 
           <nav className="mast-nav" aria-label={t.main}>
             {nav.map((i) => (
-              <Link key={i.href} href={i.href}>
+              <Link key={i.href} href={i.href} className={i.feature ? "is-feature" : undefined}>
                 {i.label}
               </Link>
             ))}
@@ -173,7 +173,13 @@ export function SiteHeader({
 
           <nav aria-label={t.mobile}>
             {nav.map((i) => (
-              <Link key={i.href} href={i.href} onClick={close} tabIndex={open ? 0 : -1}>
+              <Link
+                key={i.href}
+                href={i.href}
+                onClick={close}
+                tabIndex={open ? 0 : -1}
+                className={i.feature ? "is-feature" : undefined}
+              >
                 {i.label}
               </Link>
             ))}

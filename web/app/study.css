@@ -157,6 +157,12 @@
 :root[data-theme="dark"] .sheet-mark { filter: brightness(0) invert(1); }
 .sheet-lead { color: var(--text-muted); max-inline-size: var(--measure); margin: 0 0 1.6rem; }
 
+/* ── أثاث الورق ───────────────────────────────────────────────
+   التنبيه والذيل مكتوبان في DOM الشاشة لأن الطباعة لا ترى غيره،
+   ومحجوبان عنها لأن الزائر يقرأ التحذير نفسه في شريط الصفحة. */
+.print-alert, .print-foot { display: none; }
+.sheet-mark-sm { display: none; }
+
 /* الغلاف */
 .sheet-cover .cover-body { display: grid; gap: 1.5rem; }
 .cover-kicker { color: var(--text-muted); font-size: 0.9rem; margin: 0; }
@@ -309,8 +315,11 @@
   @page { size: A4; margin: 14mm; }
 
   /* لا شيء على الورق إلا الملف */
+  /* ‎.drawer-root معه: درج الجوّال مخفيّ بـ‎min-width: 80rem، وشرطُ
+     العرض لا يتحقّق على الورق، فكان الدرج يُرسم ثابتاً خارج الإطار
+     ويترك حدَّه الأيمن خطاً رأسياً باهتاً على كلّ ورقة. */
   .mast, .foot, .fabs, .skip-link, .study-panel, .study-banner,
-  .page-head, .reading-pending { display: none !important; }
+  .page-head, .reading-pending, .drawer-root { display: none !important; }
 
   /* خصوصية أعلى من :root عمداً: هذا الملف يُستدعى قبل توكنز
      globals.css، فالتساوي في الخصوصية يعني أن القيمة الأخيرة
@@ -356,9 +365,121 @@
   .plan { margin-block-end: 1rem; }
   .plan figcaption { margin-block-start: 0.5rem; }
   .plan-cell { stroke: #8A8276; }
+  /* المخطّط كان يخرج ورقةً بيضاء: ‎.plan-g يدخل بحركة مُعلنة
+     ‎animation-fill-mode: both، والطباعة ترسم حالةَ البداية — عتامة
+     صفر — لا حالةَ النهاية. ظهر ذلك في ملفّ مُخرَج فعلياً، لا في
+     المتصفّح: على الشاشة كانت الحركة قد انتهت. */
+  .plan-g { animation: none !important; opacity: 1; transform: none; }
   .char-shots img { border: 1px solid var(--line); }
   /* الصفحة الأولى ورقة غلاف: العنوان في وسط اللوح */
-  .sheet-cover .cover-body { min-block-size: 180mm; align-content: center; }
+  .sheet-cover .cover-body { min-block-size: 150mm; align-content: center; }
+
+  /* ── ترويسة كل ورقة ───────────────────────────────────────
+     العلامة على كلّ لوح، وخطّ برونزي تحت الترويسة بدل الرمادي:
+     هذان وحدهما يُحوّلان الورقة من مخرَج متصفّح إلى ورقة شركة. */
+  .sheet-mark-sm { display: block; inline-size: 26mm; block-size: auto; }
+  .sheet-head {
+    border-block-end: 1.2pt solid #B08A57;
+    padding-block-end: 2.5mm;
+    margin-block-end: 6mm;
+  }
+  .sheet-cover .sheet-mark { inline-size: 46mm; }
+  .sheet-no { font-size: 8pt; letter-spacing: 0; }
+
+  /* ── الذيل المتكرّر ───────────────────────────────────────
+     ثابت الموضع، فيُعيد Chrome رسمه على كلّ ورقة. الهامش السفلي
+     لـ‎@page محجوز له: 26mm تحت و14mm فوق. */
+  @page { size: A4; margin: 14mm 14mm 26mm; }
+
+  .print-foot {
+    display: block;
+    position: fixed;
+    inset-inline: 0;
+    /* صفر لا قيمة سالبة: Chrome يقيس الثابت من صندوق محتوى الورقة،
+       فالقيمة السالبة لفّت العنصر إلى رأسها بدل ذيلها — رُئي ذلك
+       في أول ملفّ مُخرَج فصُحّح. */
+    inset-block-end: 0;
+    border-block-start: 0.8pt solid #B08A57;
+    padding-block-start: 2mm;
+  }
+  .print-foot-warn {
+    margin: 0 0 1.4mm;
+    color: #B3261E;          /* أحمر منخفض السطوع: 5.9 على الأبيض */
+    font-size: 7.6pt;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .print-foot-meta {
+    margin: 0;
+    display: flex; flex-wrap: wrap; gap: 1mm 5mm;
+    color: #4A453E;
+    font-size: 7.4pt;
+    line-height: 1.5;
+  }
+  .print-foot-meta .latin { color: #121110; }
+
+  /* ── التنبيه على الغلاف ───────────────────────────────────
+     إطار أحمر كامل لا سطر: هذا هو الشرط الذي يُقرأ الملفّ تحته،
+     ولا يصحّ أن يُلمَح. والحدّ الجانبي 3pt ليُرى في نسخة بالأبيض
+     والأسود أيضاً — كثير من هذه الملفّات يُطبع على آلة مكتب. */
+  .print-alert {
+    display: block;
+    margin-block-start: 6mm;
+    padding: 4mm 5mm;
+    border: 0.8pt solid #B3261E;
+    border-inline-start: 3pt solid #B3261E;
+    background: #FDF5F4;
+    break-inside: avoid;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .print-alert strong {
+    display: block;
+    color: #B3261E;
+    font-size: 9.5pt;
+    font-weight: 600;
+    margin-block-end: 1.5mm;
+  }
+  .print-alert p {
+    margin: 0;
+    color: #121110;
+    font-size: 8.6pt;
+    line-height: 1.75;
+    max-inline-size: none;
+  }
+  .print-alert-wa {
+    display: inline-block;
+    margin-block-start: 2mm;
+    color: #B3261E;
+    font-size: 8.6pt;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  /* ── لون الهوية على الورق ─────────────────────────────────
+     كان الملفّ كلّه رمادياً: الخطوط والعناوين ورأس الجدول. البرونز
+     في ثلاثة مواضع فقط — تحت الترويسة، ورأس الجدول، وقاعدة المجموع —
+     يكفي ليُقرأ الملفّ ملفَّ لواء لا مخرَج متصفّح. */
+  .study-table thead th {
+    background: #F4EFE7;
+    border-block-end: 1pt solid #B08A57;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .study-table tfoot th, .study-table tfoot td {
+    border-block-start: 1pt solid #B08A57;
+    font-weight: 600;
+  }
+  .sheet-h3 { color: #7B613D; }
+  .cover-title { color: #121110; }
+  .cover-stamp { border-color: #B08A57; color: #7B613D; }
+
+  /* الدعوة الأخيرة: الزرّ على الورق مستطيل بحدّ، لا كتلة لونية */
+  .sheet-cta .btn-accent {
+    background: transparent;
+    color: #7B613D;
+    border: 1pt solid #B08A57;
+  }
 }
 
 /* عنوان الصفحة الفرعي — تستعمله صفحة الدراسة وحدها حتى الآن */

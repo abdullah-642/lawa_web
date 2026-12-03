@@ -5,7 +5,10 @@ export const NAV_AR = [
   { href: "/services/residential", label: "السكني" },
   { href: "/blog", label: "المدونة" },
   { href: "/liwa-study", label: "دراسة فورية" },
-  { href: "/saud", label: "تحدّث مع سعود" },
+  /* الوحيد المُعلَّم في الشريط: صفحة جديدة لا يعرفها أحد بعد،
+     ولا تُشبه بقيّة العناوين — هذه خدمة تُجرَّب لا قسم يُتصفَّح.
+     اللون والخطّ تحتها هما ما يقولان ذلك دون كلمة زائدة. */
+  { href: "/saud", label: "تحدّث مع سعود", feature: true },
 ];
 
 export const FOOT_AR = [
@@ -36,7 +39,7 @@ export const NAV_EN = [
   { href: "/en/services/offices", label: "Offices" },
   { href: "/en/services/residential", label: "Residential" },
   { href: "/en/liwa-study", label: "Instant study" },
-  { href: "/en/saud", label: "Chat with Saud" },
+  { href: "/en/saud", label: "Chat with Saud", feature: true },
 ];
 
 export const FOOT_EN = [

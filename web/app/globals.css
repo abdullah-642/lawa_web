@@ -34,6 +34,7 @@
   --scrim-mid:     rgb(14 12 10 / 0.45);
   --scrim-deep:    rgb(14 12 10 / 0.86);
   --scrim-nav:     rgb(14 12 10 / 0.58);
+  --accent-media:  #E2C194;   /* bronze lifted for the scrim over media */
 
   /* scale */
   --measure: 68ch;
@@ -282,20 +283,43 @@ img, svg, video { display: block; max-width: 100%; }
    احتياجاً مقابل 1168px متاحة، فانكسر كل عنوان سطرين داخل نفسه. العلاج
    ضغط الفجوة والحجم والحشوة معاً، ومنع الالتفاف نهائياً — عنوان قائمة
    لا يُكسر سطرين أبداً — ثم تسليم الشريط للدرج تحت 1280 بدل عصره. */
+/* الفجوة والحشوة والحجم كانت كلّها تكبر بـvw، والصدفة تتوقّف عند
+   1280. فوق ذلك الحدّ تكبر المسافات والمساحةُ لا تكبر: قيس العرض
+   المطلوب 741px مقابل 671px متاحة عند 1920، فخرج آخر عنوان — «تحدّث
+   مع سعود» — إلى يسار الحجاب بثلاثين بكسلاً ثم بسبعين. والشريط لا
+   يظهر أصلاً تحت 1280، فلا معنى لمقياس يتبع الشاشة هنا: ثوابت
+   مضبوطة على أضيق حالة، فيتّسع ما فوقها ولا يضيق. */
 .mast-nav {
   display: flex; align-items: center;
-  gap: clamp(0.7rem, 1.45vw, 1.5rem);
-  min-inline-size: 0;
+  gap: 0.95rem;
+  /* لا ينضغط دون محتواه: الانضغاط هو ما كان يُخرج النصّ من الإطار */
+  min-inline-size: max-content;
   /* نفس ارتفاع بقية المفاتيح حتى حين لا يلبس الحجاب الداكن */
   block-size: var(--ctl);
 }
 .mast-nav a {
-  font-size: clamp(0.86rem, 0.55vw + 0.42rem, 0.95rem);
+  font-size: 0.88rem;
   white-space: nowrap;
   padding: 0.4rem 0;
   border-block-end: 1px solid transparent;
+  transition: color var(--dur) var(--ease), border-color var(--dur) var(--ease);
 }
 .mast-nav a:hover, .mast-nav a:focus-visible { border-block-end-color: var(--accent); }
+
+/* ── العنوان المُعلَّم ────────────────────────────────────────
+   «تحدّث مع سعود» ليس قسماً سابعاً يُتصفَّح، بل خدمة تُجرَّب. اللون
+   البرونزي وخطّ تحته دائم يفصلانه عن الستّة دون أن يُخرجاه من الصفّ.
+   والخطّ 1.5px لا 1px: عند هذا الحجم كان الفرق لا يُرى. */
+.mast-nav a.is-feature {
+  color: var(--accent-text);
+  font-weight: 500;
+  border-block-end: 1.5px solid var(--accent);
+}
+.mast-nav a.is-feature:hover,
+.mast-nav a.is-feature:focus-visible {
+  color: var(--accent);
+  border-block-end-color: currentColor;
+}
 
 /* the push lives here, not on .mast-nav: the nav is display:none on a phone
    and takes its auto margin with it, which left the controls beside the logo */
@@ -310,6 +334,10 @@ img, svg, video { display: block; max-width: 100%; }
 .mast:not(.is-lifted) .mast-nav a,
 .mast:not(.is-lifted) .theme-toggle,
 .mast:not(.is-lifted) .lang-toggle { color: var(--on-media); }
+/* فوق الصورة يُستبدل البرونز الداكن ببرونز فاتح: اللون نفسه لا يُقرأ
+   على حجاب 58% فوق رخام، والقياس على الصورة المرسومة هو الحكم. */
+.mast:not(.is-lifted) .mast-nav a.is-feature { color: var(--accent-media); }
+.mast:not(.is-lifted) .mast-nav a.is-feature { border-block-end-color: var(--accent-media); }
 .mast:not(.is-lifted) .mast-nav {
   background: var(--scrim-nav);
   border-radius: var(--radius-pill);
@@ -560,6 +588,9 @@ img, svg, video { display: block; max-width: 100%; }
   border-block-end: 1px solid var(--line);
 }
 .drawer nav a:last-child { border-block-end: none; }
+/* وفي الدرج أيضاً — الجوّال واللوح لا يريان الشريط أصلاً، فلو بقي
+   العنوان هناك كبقيّة الستّة لضاع التمييز على أكثر الزوّار. */
+.drawer nav a.is-feature { color: var(--accent-text); font-weight: 500; }
 .drawer > .btn { justify-self: stretch; text-align: center; }
 
 @media (prefers-reduced-motion: reduce) {
