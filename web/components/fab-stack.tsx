@@ -17,20 +17,14 @@ export function FabStack() {
   const lang: "ar" | "en" = path?.startsWith("/en") ? "en" : "ar";
   const [shown, setShown] = useState(false);
 
-  /* The stack sits where the hero puts its own primary action, so on a phone
-     it covered it. It now waits until the visitor has scrolled past the first
-     screen: same corner, same size, it simply is not there while the hero is.
-     The threshold is 70% of the window, not a fixed pixel count, so it holds
-     on a short phone and a tall desktop alike. */
+  /* يظهر عند فتح الموقع مباشرةً، لا بعد التمرير: هو أول طريق
+     للتواصل، فتأخيره كان يخفيه عن الزائر الذي يقرّر في الشاشة
+     الأولى. الإطار الواحد من التأخير يترك انتقال الدخول يُرى
+     بدل أن يقفز الزرّ إلى مكانه. وعلى الجوّال رُفع هامش الهيرو
+     السفلي حتى لا يجلس القرص على زرّ الهيرو نفسه. */
   useEffect(() => {
-    const onScroll = () => setShown(window.scrollY > window.innerHeight * 0.7);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
+    const id = requestAnimationFrame(() => setShown(true));
+    return () => cancelAnimationFrame(id);
   }, []);
 
   const t =

@@ -11,7 +11,14 @@ import "../globals.css";
    Saud sits bottom-right, the client strip drifts the other way. */
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  icons: { icon: "/brand/favicon.svg" },
+  icons: {
+    icon: [
+      { url: "/brand/favicon.svg", type: "image/svg+xml" },
+      { url: "/brand/icon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/brand/icon-180.png",
+  },
 };
 
 export default function EnLayout({ children }: { children: React.ReactNode }) {

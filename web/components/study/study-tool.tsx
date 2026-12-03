@@ -145,7 +145,7 @@ export function StudyTool({ lang }: { lang: Lang }) {
           headers: { "Content-Type": "application/json" },
           /* لا اسم مشروع هنا: modelFacts تنتقي النوع والمساحة
              والمدينة والفئة والطابع ونتائج الحساب فقط. */
-          body: JSON.stringify({ lang, facts: modelFacts(result) }),
+          body: JSON.stringify({ lang, facts: modelFacts(result, lang) }),
         });
         const j = await res.json();
         if (mine === seq.current && j?.ok && Array.isArray(j.paras) && j.paras.length) {

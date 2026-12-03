@@ -56,8 +56,11 @@ export default function EnHome() {
           sub="We design and deliver spa, salon, restaurant and office interiors across Saudi Arabia since 2017."
           primary={{ href: "#contact", label: "Book a consultation" }}
           secondary={{ href: "#work", label: "See the register" }}
-          poster="/projects/spa-entrance-arches-1600.jpg"
-          posterAlt="A delivered spa entrance with plaster arches, vaults and warm wall lighting"
+          /* The studio's own reception, not a client project: a generated
+             image the brand owner chose for the hero. The alt says what it
+             is and claims no delivered project. */
+          poster="/hero/hq-reception.jpg"
+          posterAlt="The Liwa Concept reception: the backlit wordmark on a plaster wall above a white marble counter, between the Saudi flag and the studio's own"
         />
 
         <section className="section about" id="about" aria-labelledby="en-about">

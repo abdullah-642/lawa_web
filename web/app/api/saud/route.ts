@@ -4,8 +4,11 @@ import { SAUD_SYSTEM } from "@/lib/saud-prompt";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const MODEL = process.env.SAUD_MODEL || "deepseek/deepseek-v4.1-flash";
-const FALLBACK = process.env.SAUD_FALLBACK_MODEL || "z-ai/glm-5.3-flash";
+/* مُتحقَّق من وجود المعرّفين في فهرس OpenRouter. وكلاهما يُفكّر قبل
+   أن يكتب، فيُطفأ التفكير أدناه: وإلا ابتلع حدَّ الرموز وعاد البثّ
+   فارغاً فيرى الزائر فقاعة لا نصّ فيها. */
+const MODEL = process.env.SAUD_MODEL || "deepseek/deepseek-v4.1-flash-1017";
+const FALLBACK = process.env.SAUD_FALLBACK_MODEL || "qwen/qwen3.7-flash";
 
 const MAX_MESSAGES = 20;
 const MAX_CHARS = 600;
@@ -73,8 +76,9 @@ export async function POST(req: NextRequest) {
     models: [MODEL, FALLBACK],
     provider: { sort: "price" as const },
     messages: [{ role: "system", content: SAUD_SYSTEM }, ...clean],
-    max_tokens: 350,
+    max_tokens: 500,
     temperature: 0.6,
+    reasoning: { enabled: false },
     stream: true,
   };
 

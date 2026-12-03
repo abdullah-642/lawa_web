@@ -34,7 +34,7 @@ export default function Home() {
           kicker={BRAND.foundedAr}
           /* H1 text unchanged from the live site — it is SEO-locked */
           lines={["نبني للمكان حضوره."]}
-          sub="نصمّم وننفّذ مشاريع سبا والصالونات والمطاعم والمكاتب في المملكة، بعناية تبدأ من أول خط في المخطط وتنتهي عند آخر تفصيلة في التسليم."
+          sub="مساحات تُصمَّم لتُرى، وتُنفَّذ لتبقى."
           primary={{ href: "#contact", label: "احجز استشارتك" }}
           secondary={{
             href: "/liwa-study",
@@ -44,10 +44,11 @@ export default function Home() {
               </>
             ),
           }}
-          /* temporary: a real photograph of a delivered project stands in
-             for the hero video until the generation is approved */
-          poster="/projects/spa-entrance-arches-1600.jpg"
-          posterAlt="مدخل سبا منفَّذ بأقواس وقباب جصّية وإضاءة جدارية دافئة"
+          /* استقبال الشركة نفسها، لا مشروع عميل: صورة مُولَّدة اختارها
+             صاحب العلامة لتكون خلفية الواجهة. نصّ البديل يصفها كما هي
+             ولا يدّعي لها مشروعاً مسلَّماً. */
+          poster="/hero/hq-reception.jpg"
+          posterAlt="استقبال لواء كونسبت: شعار الشركة بإضاءة خلفية على جدار جصّي، وكاونتر رخام أبيض بين علم المملكة وعلم الشركة"
         />
 
         {/* order: who we are, what we do, proof, how, who for, why, talk */}

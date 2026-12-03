@@ -43,7 +43,14 @@ export const metadata: Metadata = {
     description: "شركة تصميم داخلي وديكور رائدة في المملكة العربية السعودية.",
     images: ["/brand/logo.svg"],
   },
-  icons: { icon: "/brand/favicon.svg" },
+  icons: {
+    icon: [
+      { url: "/brand/favicon.svg", type: "image/svg+xml" },
+      { url: "/brand/icon-32.png", sizes: "32x32", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/brand/icon-180.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

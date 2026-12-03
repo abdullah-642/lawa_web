@@ -1023,10 +1023,11 @@ img, svg, video { display: block; max-width: 100%; }
   position: fixed; z-index: 80;
   inset-block-end: 1.25rem; inset-inline-start: 1.25rem;
   display: grid; gap: 0.7rem; justify-items: center;
-  /* On a phone the stack sat on top of the hero's own call to action.
-     It keeps its place and simply waits: it is absent while the hero is the
-     screen, and arrives once the visitor scrolls past it. Hidden it is also
-     removed from the tab order, so a keyboard never lands on nothing. */
+  /* يظهر من الإطار الأول: الزرّ هو أول طريق للتواصل، فلا يُؤخَّر.
+     الحالة المخفيّة باقية للإطار الواحد الذي يُرى فيه الانتقال، ومعها
+     يُسحب الزرّ من ترتيب التبويب حتى لا تهبط لوحة المفاتيح على فراغ.
+     وعلى الجوّال رُفع هامش الهيرو السفلي أدناه لئلا يجلس القرص
+     على زرّ الهيرو نفسه. */
   opacity: 0; visibility: hidden;
   translate: 0 0.75rem;
   transition: opacity var(--dur) var(--ease), translate var(--dur) var(--ease),
@@ -1172,6 +1173,9 @@ img, svg, video { display: block; max-width: 100%; }
 @media (max-width: 30rem) {
   .fabs { inset-block-end: 1rem; inset-inline-start: 1rem; }
   .fab-tip { display: none; }
+  /* القرص ثابت أسفل الشاشة وأزرار الهيرو تمتدّ بعرضها على الجوّال:
+     هذا الهامش يُبعد آخر زرّ عن مجلس القرص. */
+  .hero { padding-block-end: 6.5rem; }
 }
 
 

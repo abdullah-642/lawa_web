@@ -6,7 +6,7 @@
    لا أسعار، لا تكاليف، لا مدد تنفيذ، ولا وعود.
    ══════════════════════════════════════════════════════════════════ */
 
-import { CHARACTERS, TYPES, type Lang } from "./config.ts";
+import { CHARACTERS, GRADES, TYPES, type Bi, type Lang } from "./config.ts";
 import type { StudyResult } from "./calc.ts";
 
 const t = (lang: Lang, ar: string, en: string) => (lang === "ar" ? ar : en);
@@ -82,19 +82,48 @@ export function fallbackReading(r: StudyResult, lang: Lang): string[] {
   return [one, two];
 }
 
-/** ما يُرسل إلى النموذج: نوع ومساحة ومدينة وفئة ونتائج الحساب فقط. */
-export function modelFacts(r: StudyResult) {
+/** ما يُرسل إلى النموذج.
+ *
+ * كان يُرسَل مفاتيح مجرّدة («spa-women»، «circulation»)، فيقرؤها النموذج
+ * ولا يعرف ماذا تعني، فيكتب كلاماً عامّاً يصلح لأي مشروع. هنا تُرسَل
+ * الأسماء كما يراها الزائر، ومعها الحصص المئوية والمؤشّرات بوحداتها
+ * والتنبيهات الهندسية التي حسبتها الأداة أصلاً — وهي ما يصنع قراءة
+ * تخصّ هذا المشروع وحده.
+ *
+ * ما لا يخرج من الخادم: اسم المشروع. لم يكن يخرج ولا يخرج. */
+export function modelFacts(r: StudyResult, lang: Lang) {
+  const L = (b: Bi) => b[lang];
+  const type = TYPES.find((x) => x.key === r.input.type)!;
+  const ch = CHARACTERS.find((c) => c.key === r.input.character)!;
+  const grade = GRADES.find((g) => g.key === r.input.grade)!;
+
   return {
-    type: r.input.type,
+    type: L(type.label),
     area: r.area,
     city: r.input.city,
-    grade: r.input.grade,
-    character: r.input.character,
-    zones: r.zones.map((z) => ({ key: z.key, count: z.count, area: z.area })),
-    unfitted: r.unfitted.map((u) => u.key),
-    indicators: r.indicators.map((i) => ({ key: i.key, lo: i.lo, hi: i.hi })),
+    grade: L(grade.label),
+    character: L(ch.label),
+    characterNote: L(ch.blurb),
+    palette: ch.palette.map((p) => L(p.name)),
+    journey: type.journey.map(L),
+    zones: r.zones.map((z) => ({
+      name: L(z.label),
+      count: z.count,
+      area: z.area,
+      share: Math.round(z.share * 100),
+    })),
+    unfitted: r.unfitted.map((u) => L(u.label)),
+    indicators: r.indicators.map((i) => ({
+      name: L(i.label),
+      lo: i.lo,
+      hi: i.hi,
+      unit: L(i.unit),
+    })),
+    warnings: [...r.warnings, ...r.notes].map(L),
   };
 }
+
+export type ModelFacts = ReturnType<typeof modelFacts>;
 
 /** ملخّص واتساب: المدخلات والنتائج، بلا رقم لم يُحسب. */
 export function whatsappText(r: StudyResult, lang: Lang): string {
