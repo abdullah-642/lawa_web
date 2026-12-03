@@ -225,7 +225,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="services.css" />
@@ -233,6 +233,7 @@
   <link rel="alternate icon" href="assets/logo.svg" />
   <link rel="apple-touch-icon" href="assets/logo.svg" />
   <meta name="apple-mobile-web-app-title" content="Liwa Concept" />
+<script>(function(){try{var t=localStorage.getItem("liwa-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 </head>
 <body>
   <!-- Client logo SVG sprite (inlined for guaranteed rendering) -->
@@ -385,63 +386,68 @@
 
   <!-- =================== MASTHEAD =================== -->
   <header class="masthead" id="siteHeader">
-    <div class="container mast-top">
+    <div class="container mast-inner">
       <a href="/" class="wordmark" aria-label="لواء كونسبت — الصفحة الرئيسية">
         <img class="wordmark-img" src="assets/logo.svg" alt="" width="104" height="34" />
       </a>
-      <p class="mast-sub ltr" aria-hidden="true">Interior design, build and site supervision</p>
-    </div>
 
-    <div class="mast-bar" id="mastBar">
-      <div class="container mast-bar-inner">
-        <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
-          <a href="#register" data-i18n="nav.work">الأعمال</a>
-          <a href="#expertise" data-i18n="nav.expertise">تخصصنا</a>
-          <a href="#method" data-i18n="nav.method">منهجيتنا</a>
-          <a href="services/areas.html" data-i18n="nav.areas">مناطق الخدمة</a>
-          <a href="blog.html" data-i18n="nav.blog">المدونة</a>
-        </nav>
+      <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+        <a href="#register" data-i18n="nav.work">الأعمال</a>
+        <a href="#expertise" data-i18n="nav.expertise">تخصصنا</a>
+        <a href="#method" data-i18n="nav.method">منهجيتنا</a>
+        <a href="services/areas.html" data-i18n="nav.areas">مناطق الخدمة</a>
+        <a href="blog.html" data-i18n="nav.blog">المدونة</a>
+      </nav>
 
-        <div class="mast-actions">
-          <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language / تبديل اللغة">
-            <span class="lang-en">EN</span><span class="lang-sep" aria-hidden="true">/</span><span class="lang-ar">ع</span>
-          </button>
-          <a href="#contact" class="btn btn-primary btn-nav" data-i18n="nav.talk">تحدَّث إلينا</a>
-          <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
-            <span></span><span></span>
-          </button>
-        </div>
+      <div class="mast-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="الوضع الداكن / Dark mode" title="الوضع الداكن / Dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.8 8.8 0 1 0 10.9 10.9Z"/></svg>
+        </button>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language / تبديل اللغة">
+          <span class="lang-en">EN</span><span class="lang-sep" aria-hidden="true">/</span><span class="lang-ar">ع</span>
+        </button>
+        <a href="#contact" class="btn btn-primary btn-nav" data-i18n="nav.talk">تحدَّث إلينا</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
 
   <main id="main">
-  <!-- =================== HERO: Spread, split by the slot =================== -->
+  <!-- =================== HERO: Poster =================== -->
   <section class="hero" id="hero">
-    <div class="container spread">
-      <div class="spread-main enters" style="--i:0">
-        <h1 class="hero-title">
+    <div class="container poster">
+      <div class="poster-type">
+        <h1 class="hero-title enters" style="--i:1">
           <span data-i18n="hero.t1">نُعيد تعريف</span>
           <span data-i18n="hero.t2">المساحة من حولك.</span>
         </h1>
-      </div>
 
-      <div class="spread-side enters" style="--i:1">
-        <p class="mast-sub ltr hero-code"><span class="num">LCD</span> / <span class="num">2017</span></p>
-
-        <div class="hero-meta">
-          <span data-i18n="hero.meta">الرياض، المملكة العربية السعودية</span>
-        </div>
-
-        <p class="lead hero-lead" data-i18n="hero.sub">
+        <p class="lead hero-lead enters" style="--i:2" data-i18n="hero.sub">
           نُصمّم ونُنفّذ السبا والصالونات والمطاعم والمكاتب في السعودية منذ <span class="num">2017</span>.
         </p>
 
-        <div class="hero-cta">
+        <div class="hero-cta enters" style="--i:3">
           <a href="#contact" class="btn btn-primary" data-i18n="hero.cta1">احجز استشارتك</a>
           <a href="#register" class="btn btn-line" data-i18n="hero.cta2">اطّلع على السجل</a>
         </div>
+
+        <p class="tagline enters" style="--i:4">
+          <span class="tag-dash" aria-hidden="true"></span>
+          <span data-i18n="hero.meta">الرياض، المملكة العربية السعودية</span>
+        </p>
       </div>
+
+      <figure class="poster-slot enters" style="--i:2" data-slot="hero" data-alt="ممر سبا منفَّذ بسقف مقبّب وإضاءة ألياف ضوئية">
+        <img src="assets/projects/spa-corridor-stars-1600.jpg"
+             srcset="assets/projects/spa-corridor-stars-800.jpg 800w, assets/projects/spa-corridor-stars-1600.jpg 1600w"
+             sizes="(max-width: 60rem) 92vw, 40vw"
+             width="1202" height="1600" fetchpriority="high" decoding="async"
+             alt="ممر سبا منفَّذ على يد لواء كونسبت: سقف مقبّب بإضاءة ألياف ضوئية، أرفف حجرية مضاءة، وفنّي من فريق التنفيذ في الموقع">
+        <span class="slot-note" data-i18n="slot.hero">مكان صورة المشروع</span>
+      </figure>
     </div>
   </section>
 
@@ -670,52 +676,60 @@
 
       <ul class="client-grid">
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-alleanza" xlink:href="#lg-alleanza"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/alleanza.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Alleanza Salon"></div>
             <span class="client-name ltr">Alleanza Salon</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-mantra" xlink:href="#lg-mantra"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/mantra-spa.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Mantra Spa & Beauty"></div>
             <span class="client-name ltr">Mantra Spa &amp; Beauty</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-hamam" xlink:href="#lg-hamam"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/hamam-alhana.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار حمام الهنا"></div>
             <span class="client-name">حمام الهنا</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-spa-alhana" xlink:href="#lg-spa-alhana"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/spa-alhana.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار سبا الهنا"></div>
             <span class="client-name">سبا الهنا</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-oh-my-nails" xlink:href="#lg-oh-my-nails"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/oh-my-nails.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Oh My Nails"></div>
             <span class="client-name ltr">Oh My Nails</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-krasota" xlink:href="#lg-krasota"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/krasota.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Krasota Nail Salon"></div>
             <span class="client-name ltr">Krasota Nail Salon</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-vida" xlink:href="#lg-vida"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/vida-salon.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Vida Salon"></div>
             <span class="client-name ltr">Vida Salon</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-rejuv" xlink:href="#lg-rejuv"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/rejuv.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Rejuv Beauty Salon"></div>
             <span class="client-name ltr">Rejuv Beauty Salon</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-december" xlink:href="#lg-december"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/december-salon.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار December Salon"></div>
             <span class="client-name ltr">December Salon</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-kedhab" xlink:href="#lg-kedhab"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/kedhab.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار خضاب"></div>
             <span class="client-name">خضاب</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-flex" xlink:href="#lg-flex"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/flex-gym.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Flex"></div>
             <span class="client-name ltr">Flex</span>
           </li>
           <li class="client-card">
-            <div class="client-circle"><svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><use href="#lg-lobah" xlink:href="#lg-lobah"/></svg></div>
+            <div class="client-circle"><img src="assets/clients/lobah.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Lobah Game Company"></div>
             <span class="client-name ltr">Lobah Game Company</span>
+          </li>
+          <li class="client-card">
+            <div class="client-circle"><img src="assets/clients/mnaya.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار MNAYA"></div>
+            <span class="client-name ltr">MNAYA</span>
+          </li>
+          <li class="client-card">
+            <div class="client-circle"><img src="assets/clients/otono.jpg" width="420" height="420" loading="lazy" decoding="async" alt="شعار Otoño"></div>
+            <span class="client-name ltr">Otoño</span>
           </li>
       </ul>
     </div>
@@ -835,5 +849,7 @@
 
   <script src="i18n.js"></script>
   <script src="script.js"></script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
 </body>
 </html>

@@ -3,28 +3,23 @@
 Every page on this site reads this file. Pages share the theme, the type and the
 accent; they differ only in shape. Nothing below is a suggestion.
 
-Built with Hallmark v2.0.0 · genre: editorial · theme: brand · redesign: full.
+Built with Hallmark v2.0.0 · genre: modern-minimal · theme: Jade · redesign: full.
 
 ---
 
-## 1. Where it comes from
+## 1. The decision this system rests on
 
-The system is read from the company's own wordmark, not invented beside it:
-
-| In the mark | In the system |
-|---|---|
-| Charcoal on off-white stock, no third colour | `--color-ink` on `--color-paper`; travertine is the only other hue |
-| A high-contrast Didone for *Liwa* | Playfair Display for Latin, Amiri for Arabic |
-| Two slabs with a hairline of light between them | **the slot**: the page's spine, which every block straddles |
-| `CONCEPT DESIGN` in wide-tracked capitals | stays inside the mark. Gate 67 forbids repeating it as page text |
-| The full stop after *Liwa* | display lines end in a full stop, never a dash |
+The wordmark is a high-contrast serif. The site is not. That is deliberate and
+it is the owner's call: **the serif lives inside the mark and nowhere else**, and
+every other character on the site is a modern grotesque. The tension between the
+two is the identity; it is not a mistake to be smoothed out.
 
 ## 2. The files
 
 ```
 tokens.css    every colour, size, face and duration. The ONLY place a literal lives.
 base.css      the reset, the element defaults, the RTL logic, the reduced-motion block.
-styles.css    the shared chrome (masthead, buttons, colophon, WhatsApp) + the home page.
+styles.css    the shared chrome (masthead, buttons, footer, WhatsApp) + the home page.
 services.css  the service-page shapes.
 blog.css      the article and index shapes.
 ```
@@ -36,164 +31,191 @@ A page links `styles.css` first, then its own sheet.
 **No colour literal, no `font-family` literal and no raw length past the token
 block.** If a value is needed and no token holds it, add the token.
 
-## 3. Colour
+## 3. Colour, in two modes
 
-Posture **restrained**: one hue beyond the stock and the ink, and it appears
-only in small signals. Measured in sRGB against WCAG 2.1, never judged by eye.
+**Light is the site.** It is the official surface and the one a visitor meets
+unless they say otherwise. **Dark is a mode the reader chooses** with the button
+in the bar, and that choice is remembered in `localStorage` under `liwa-theme`.
+It is **never** taken from the operating system: `prefers-color-scheme` does not
+switch this site, because the owner decided which surface is the brand's.
 
-| Use | Token | Ratio on the stock |
-|---|---|---|
-| The stock | `--color-paper` `#f8f7f4` | — |
-| The travertine band | `--color-paper-2` `#f0ece6` | — |
-| Deep stone (ink and ink-2 only) | `--color-paper-3` `#e4ddd4` | — |
-| Body ink | `--color-ink` `#14110e` | **17.51:1** |
-| Secondary ink | `--color-ink-2` `#46413d` | **9.33:1** |
-| Labels, captions, meta | `--color-muted` `#6e6862` | **5.14:1** |
-| Travertine, the one signal | `--color-accent` `#7d634c` | **5.19:1** |
-| Travertine on a hover or a link | `--color-accent-deep` `#644933` | **7.65:1** |
-| The stock on an ink fill | `--color-accent-ink` | **17.51:1** |
-| The slot and the hairlines | `--color-rule` / `--color-rule-2` | — |
+Only colour moves between the modes. Every scale, face, radius and duration is
+declared once in `:root`; `:root[data-theme="dark"]` redeclares the colour
+tokens and nothing else. One system, two ends of the lightness scale.
 
-**Never pure black and never pure white**: the editorial genre refuses both, and
-the stock is warm.
+Posture **committed**: a near-white with a green cast and one deep jade that is
+bright enough to be read, not only noticed. Measured in sRGB against WCAG 2.1,
+never judged by eye.
 
-**Travertine is a signal, not a surface and not display type.** It sets a link,
-a hover, a small category label and a list mark. Every display line on the site
-is ink, at one weight and one colour (38iii). `--color-paper-3` carries ink and
-`--color-ink-2` only; `--color-muted` falls to 4.09:1 on it.
+| Use | Token | Light | Dark |
+|---|---|---|---|
+| The surface | `--color-paper` | `#f8fbf9` | `#0c110e` |
+| A block | `--color-paper-2` | `#eef3f0` | `#161e1a` |
+| A raised block | `--color-paper-3` | `#e2eae6` | `#222d28` |
+| Body ink | `--color-ink` | **16.54:1** | **17.79:1** |
+| Secondary ink | `--color-ink-2` | **9.52:1** | **13.15:1** |
+| Labels, captions, meta | `--color-muted` | **6.21:1** | **7.61:1** |
+| Jade, the one signal | `--color-accent` | `#007044` **5.95:1** | `#3be4a3` **11.68:1** |
+| Jade dim | `--color-accent-dim` | **8.28:1** | **7.64:1** |
+| The jade field | `--color-accent-fill` | surface on it **8.89:1** | **9.59:1** |
+
+On the raised block, light: ink 14.08 · ink-2 8.11 · muted 5.29 · jade 5.06.
+On the raised block, dark: ink 13.28 · ink-2 9.81 · muted 5.68 · jade 8.72.
+All pass AA.
+
+**A caption over a photograph belongs to neither mode.** The photograph does not
+change when the surface does, so `--color-scrim` is dark and
+`--color-ink-on-photo` is light in **both** modes.
+
+**Depth is lightness, never a drop shadow.** `--shadow-card` is `none` and stays
+`none`: a block rises by moving one step up the paper scale and by a hairline,
+and on hover by `translateY(-4px)`.
 
 ## 4. Type
 
 | Role | Token | Face |
 |---|---|---|
-| Display, Arabic | `--font-display-ar` | Amiri 700 |
-| Display, Latin | `--font-display` | Playfair Display 500 |
-| Body, labels, nav, controls, figures | `--font-body` | IBM Plex Sans Arabic |
+| Display, Arabic | `--font-display-ar` | Readex Pro 600 |
+| Display, Latin | `--font-display` | Space Grotesk 700, uppercase, tracked -0.03em |
+| Body, labels, nav, controls, figures | `--font-body` | Readex Pro 300/400/500 |
 
-Playfair carries no Arabic, so Amiri takes every Arabic glyph with the same
-stroke modulation: the two scripts share one voice rather than one being pasted
-onto the other. There is no mono: the body face sets every figure with
+No serif, no mono. The body face sets every figure with
 `tabular-nums lining-nums` through `.num`.
 
 **The Arabic corrections, which override the Latin defaults:**
 
 - `letter-spacing` is **0** on every Arabic run, set at the root. Tracking severs
-  the cursive joins; this is the single worst Arabic type error.
-- Arabic display runs at **1.34** leading, Latin at **1.04**. Amiri's ascenders
-  and its marks need room a Latin leading never asks for, so every display block
-  also takes `padding-block-start: 0.1em` or its first line clips.
-- Body is **17px**, prose measure **50–80ch** (`--measure-prose` 68ch), leading 1.8.
-- Western numerals throughout.
+  the cursive joins: the single worst Arabic type error.
+- Arabic display runs at **1.22** leading, Latin at **0.96** in capitals. Arabic
+  has no capitals and collides at 0.96, so both are scoped to `:lang(en)`.
+- Body is **17px**, weight 300 for long prose, measure 50–80ch, leading 1.8.
 - Every Latin or numeric run inside Arabic takes `.ltr` or `<bdi>`. **Inside a
   table cell, isolate it without flipping the cell's direction**: `direction: ltr`
   drives the name to the far edge and collides it with the next column.
-- `text-wrap: balance` stretches Arabic word spaces; display blocks switch it off.
+
+**Two traps this system has already fallen into, both now fixed:**
+
+- Every `ch` cap is written `min(<n>ch, 100%)`. A bare `22ch` is wider than a
+  375px screen and pushes the body past it (34).
+- In a one-column grid, a `white-space: nowrap` control sets the whole track's
+  width and every sibling stretches with it. Such a grid declares
+  `grid-template-columns: minmax(0, 1fr)` and the control takes `justify-self: start`.
+- `text-wrap: balance` is off on the service and article pages: inside a
+  fit-content grid item Chrome lets a balanced head overrun its max-inline-size.
 
 **Never** an eyebrow, a tracked-capitals label, a small-caps label, or a `01`
 numeral over a heading. **Never** one coloured or italic word inside a heading.
 
 ## 5. Layout
 
-- One `.container`: `--container` 1440px, `--gutter` 72px. At 1920 the gutters
-  grow; the measure and the grids do not.
-- Spacing is the 4px scale only. Sections part by 120 / 160 / 200, and never by
-  less than 120 (59).
-- **Logical properties only.** `padding-inline-start`, `inset-inline-end`,
-  `border-block-end` — never `left`/`right`. One sheet serves ar/rtl and en/ltr.
+- One `.container`: `--container` 1440px, `--gutter` 56px (20px under 60rem).
+  At 1920 the gutters grow; the measure and the grids do not.
+- Spacing is the 4px scale only. Sections part by 120 / 160 / 200.
+- **Logical properties only.** Never `left`/`right`. One sheet serves ar and en.
 - Image-bearing grid tracks take `minmax(0, 1fr)`. Never a bare `1fr`.
 
-### The slot
+### The bento
 
-The page is a **Split Studio**: a 7/5 diptych whose halves are parted by one
-hairline, the wordmark's own gap of light. It runs through the hero, every
-section head, the about record, every expertise row, the contact block, the
-colophon and every service page's banner and item row. Below 68rem the columns
-fold to one and the slot goes with them.
+The home page is a **Bento Grid** on twelve columns. The twelve delivered
+projects are blocks of two sizes, laid 6+6, 3+3+3+3, 6+6, 3+3+3+3, so **no row
+ends with a hole**. A block states its own fields; the table's head is hidden
+because each block carries its own.
 
-The shape's own divider is a bare gutter. Taking the hairline instead is the one
-decision changed from the shape, and it is why the page could not belong to
-another studio.
+One radius per nesting level: `--radius-block` 18px for a block,
+`--radius-inner` 10px for anything inside one, `--radius-pill` for a control.
 
-- **Lines only.** Radius is 0 everywhere, shadows are none. Depth is a second
-  hairline, a heavier rule or a one-step deeper stock. Never a filled card, a
-  blur or a lifted panel.
-- A section's close is a `--rule-heavy` rule over the one action, never a filled
-  panel and never a box inside a box.
+## 6. Pictures
 
-## 6. Motion
+The studio owns **no photograph of its own work**. Every picture is an open
+slot, never a stand-in and never a generated image passed off as delivered work:
+
+- A slot is `[data-slot]` with a `data-alt`, drawn as a block with a caption.
+- `index.html` carries the `hallmarkSlots` script, so the owner's files drop in
+  with one call and the caption disappears by itself.
+- **A generated or library photograph never goes inside a named project's
+  block.** The twelve keep an empty frame until the real photographs land.
+
+## 7. Motion
 
 - `transform` and `opacity` only. Never `transition: all`, never animate
   `width`, `height`, `top` or `left`.
-- **One entrance, then stillness.** The hero's two halves fade up 90ms apart via
-  `.enters` / `.in`, scoped under `.js` so the page reads with scripting off, and
-  `base.css` shows the end state at once under reduced motion. Nothing else on
-  the site moves: no parallax, no scrub, no carousel, no loop.
-- `cinema.js` stays in the repo and **no page loads it**: it belongs to the
-  scroll-scrubbed hero, which this system does not use.
+- Blocks rise once as they arrive: `.enters` / `.in`, staggered by `--i` at
+  `--stagger` 70ms, scoped under `.js` so the page is whole with scripting off.
+  `base.css` shows the end state at once under reduced motion, which also caps
+  every animation at 0.001ms.
+- Hover is part of the system, not decoration: a block lifts 4px and takes a
+  jade hairline; a control scales to 0.97 on press; the "explore" line slides
+  6px toward the reading direction.
+- `cinema.js` stays in the repo and **no page loads it**.
 
-## 7. Controls
+## 8. Controls
 
-- **One filled primary per page**: `.btn.btn-primary`, the ink fill with the
-  stock drawn on it. The masthead's `.btn-nav` is a hairline chip so the filled
-  one belongs to the page's own close. Everything else is `.btn.btn-line` or a
-  plain link. Every control is square: radius 0, 48px (40px in the bar).
+- **One filled primary per page**: `.btn.btn-primary`, the jade fill with the
+  surface drawn on it. `.btn-nav` is an outlined jade pill. Everything else is
+  `.btn.btn-line`. Every control is a pill, 50px (44px in the bar).
 - Every interactive element has `:focus-visible`, an `outline`, appearing
-  instantly, never animated. Inputs take an inset outline, never a border change.
-- Fields are a single hairline under the input, `--color-muted` at 5.14:1, with
-  the label above. Constant border width; disabled by `opacity: 0.55` +
+  instantly, never animated. Inputs take an inset outline.
+- Fields sit on `--color-paper-2` with a `--color-muted` edge at 7.61:1 and a
+  10px radius. Constant border width; disabled by `opacity: 0.55` +
   `cursor: not-allowed` + the native attribute together. Every field has a
   `<label for>`, a `name`, the right `type` and `inputmode`.
 - Eight states on every control: rest, hover, active, focus-visible, disabled,
-  and the on-ink variants.
+  and the on-jade variants.
 
-## 8. The chrome, shared by every page
+## 9. The chrome, shared by every page
 
-**Masthead** (`.masthead`): the wordmark on a line of its own over a sticky
-hairline bar carrying the nav, the language toggle and one chip. The wordmark SVG
-is drawn in `currentColor`, which an `<img>` cannot inherit: on the stock it
-needs nothing, in the colophon it takes `filter: brightness(0) invert(1)`. Under
-60rem the nav collapses behind `.menu-btn`, whose `aria-expanded` the script keeps
-true.
+**Masthead** (`.masthead`): a sticky blurred bar, the wordmark, the nav as quiet
+pills, the mode switch and one jade chip. The wordmark SVG is drawn in
+`currentColor`, which an `<img>` cannot inherit, so it is filtered instead:
+`brightness(0)` makes it black for the light surface, and the dark block adds
+`invert(1)` to turn that white. One file serves both, and the rule lives on
+`.wordmark-img`, which the footer's image must also carry. Under 60rem the nav
+collapses behind `.menu-btn`, whose `aria-expanded` the script keeps true.
 
-**Colophon** (`.site-footer`): the one ink surface besides the vision band. The
-wordmark and one line on 5 columns, the real links on 7, parted by the slot, a
-legal line under a hairline.
+**The mode switch** (`.theme-toggle`, `#themeToggle`): one 44px pill on every
+page, a moon in light and a sun in dark, `aria-pressed` kept true. The stored
+choice is applied by a three-line script in `<head>` **before the first paint**,
+so a reader who chose dark never sees the light page flash past; `script.js`
+only handles the click. Both icons carry explicit `width` and `height`, because
+an unsized inline SVG grows to fill its container.
 
-**WhatsApp** (`.wa-float`): one square tab, `inset-inline-start`, 48px, never
+**Footer**: one block holding the wordmark, the lines and the legal row.
+
+**WhatsApp** (`.wa-float`): one jade pill, `inset-inline-start`, 50px, never
 wrapping.
 
 Every page carries, in this order:
 `.skip-link` → `.masthead` → `<main id="main">` → `</main>` → `.site-footer` → `.wa-float`.
 
-## 9. What is never touched
+## 10. What is never touched
 
 - **The SEO.** Every `<title>`, `<meta>`, `<link rel="canonical">`, `hreflang`,
   JSON-LD block and the `<h1>` text. Verified across all 191 pages: 0 changed.
-  The redesign changes the `<body>` below the SEO block and nothing above it.
 - The sitemaps, `robots.txt`, `llms.txt` and the verification files.
 - `assets/logo.svg`, and every client's own mark in `index.html`'s sprite.
 - The WhatsApp number `966544668836`, `info@liwa1.com`, `@liwa.ksa`.
-- `i18n.js` keys that pages still reference.
+- `i18n.js` keys that pages still reference. **Every key exists in both the `ar`
+  and the `en` block**: a key present in one only shows Arabic to an English
+  reader, and that has happened twice.
 
-## 10. Facts, and what may not be invented
+## 11. Facts, and what may not be invented
 
 Never a metric, a testimonial, a logo or a case-study count the project did not
 already state. The real material is:
 
-- Twelve named clients, in `index.html`'s register and its sprite.
+- Twelve named clients, in `index.html`'s bento and its sprite.
 - Founded 2017, a brand within مجموعة غرين زون, based in الرياض.
 - Four service types on the home page, six cities, the service pages' own content.
 
 `UNVERIFIED-CLAIMS.md` lists 55 places that still say "12 years" and "120+
-projects", which contradict 2017 and the twelve named projects. They are the
-owner's to settle.
+projects", which contradict 2017 and the twelve named projects. The owner's call.
 
-## 11. The gate
+## 12. The gate
 
 Before any page ships:
 
 ```
-node <hallmark>/scripts/sloplint.mjs <file> --genre editorial --render
+node <hallmark>/scripts/sloplint.mjs <file> --genre modern-minimal --render
 ```
 
 Zero FAIL. Every REFLEX fixed or waived on the record, in the stamp, as three

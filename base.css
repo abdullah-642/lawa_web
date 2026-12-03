@@ -22,8 +22,8 @@ body {
 }
 
 /* ---------------------------------------------------------------
-   Arabic, which overrides the Latin defaults rather than inheriting them.
-   Tracking severs the cursive joins; this is the single worst Arabic
+   Arabic, which overrides the Latin defaults rather than inheriting
+   them. Tracking severs the cursive joins: the single worst Arabic
    type error, so it is shut off at the root for every Arabic run.
    --------------------------------------------------------------- */
 :lang(ar), [dir="rtl"], [dir="rtl"] * { letter-spacing: 0; }
@@ -37,13 +37,14 @@ h1, h2, h3, h4 {
   color: var(--color-ink);
   overflow-wrap: break-word;
   min-width: 0;
-  text-wrap: balance;
 }
 h1 { font-size: var(--text-display); }
 h2 { font-size: var(--text-section); line-height: var(--leading-section); }
 h3 { font-size: var(--text-title); line-height: var(--leading-title); }
 
-/* The Latin display is the wordmark's own Didone: tighter, and tracked in. */
+/* The Latin display is the modern grotesque: tighter, tracked in, and set
+   in capitals. Arabic has no capitals and collides at 0.96, so both are
+   scoped to :lang(en) / [dir="ltr"]. */
 :lang(en) h1, :lang(en) h2, :lang(en) h3,
 [dir="ltr"] h1, [dir="ltr"] h2, [dir="ltr"] h3 {
   font-family: var(--font-display);
@@ -52,7 +53,7 @@ h3 { font-size: var(--text-title); line-height: var(--leading-title); }
   letter-spacing: var(--tracking-display-latin);
 }
 
-p { margin: 0; max-inline-size: var(--measure-prose); }
+p { margin: 0; max-inline-size: min(var(--measure-prose), 100%); }
 
 a { color: inherit; }
 a:focus-visible, button:focus-visible, input:focus-visible,
@@ -97,7 +98,7 @@ bdi, .ltr { unicode-bidi: isolate; }
   margin-inline: auto;
   padding-inline: var(--gutter);
 }
-@media (max-width: 60rem) { :root { --gutter: 24px; } }
+@media (max-width: 60rem) { :root { --gutter: 20px; } }
 
 .skip-link {
   position: absolute;
@@ -105,8 +106,9 @@ bdi, .ltr { unicode-bidi: isolate; }
   inset-inline-start: var(--space-md);
   z-index: var(--z-modal);
   padding: var(--space-sm) var(--space-md);
-  background: var(--color-ink);
+  background: var(--color-accent);
   color: var(--color-accent-ink);
+  border-radius: var(--radius-inner);
   text-decoration: none;
 }
 .skip-link:focus { inset-block-start: var(--space-md); }
@@ -118,24 +120,27 @@ bdi, .ltr { unicode-bidi: isolate; }
 }
 
 /* ---------------------------------------------------------------
-   Motion. One entrance on the hero, nothing else moves. The page is
-   complete without script: the hidden state is scoped under .js, and
-   under reduced motion the end state shows at once.
+   Motion. The page answers the scroll: blocks rise once as they
+   arrive, staggered by --i. Scoped under .js so the page is whole
+   with scripting off, and the end state shows at once under
+   reduced motion.
    --------------------------------------------------------------- */
-.js .enters { opacity: 0; transform: translateY(14px); }
+.js .enters { opacity: 0; transform: translateY(22px); }
 .js .enters.in {
   opacity: 1;
   transform: none;
   transition: opacity var(--dur-long) var(--ease-out),
               transform var(--dur-long) var(--ease-out);
-  transition-delay: calc(var(--i, 0) * 90ms);
+  transition-delay: calc(var(--i, 0) * var(--stagger));
 }
 @media (prefers-reduced-motion: reduce) {
   .js .enters { opacity: 1 !important; transform: none !important; }
   .js .enters.in { transition: none !important; }
+  * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }
 }
 
 /* The surfaces we did not draw, drawn from the palette. */
-::selection { background: var(--color-ink); color: var(--color-accent-ink); }
+::selection { background: var(--color-accent); color: var(--color-accent-ink); }
 :root { scrollbar-color: var(--color-rule) var(--color-paper); color-scheme: light; }
-input, textarea, select { caret-color: var(--color-ink); }
+:root[data-theme="dark"] { color-scheme: dark; }
+input, textarea, select { caret-color: var(--color-accent); }

@@ -1,14 +1,18 @@
 /* Liwa Concept — design tokens. The only place a colour or a face is named.
  *
- * Theme: brand. Read from the company's own wordmark, not from memory:
- * charcoal ink on off-white stock, one high-contrast Didone, an architectural
- * mark of two slabs with a hairline slot of light between them, and a wide-
- * tracked Latin micro-label. Travertine is the single material colour.
+ * Theme: Jade, in two modes. The official surface is LIGHT: a near-white with a
+ * green cast, blocks of real mass, and one deep jade that carries every signal.
+ * Dark is a mode the reader chooses with the button in the bar, never the OS:
+ * it is the same system at the other end of the lightness scale.
+ * The wordmark stays the serif it is; nothing else on the site is a serif.
  *
- * Measured, not chosen by eye (sRGB, WCAG 2.1):
- *   ink 17.51:1 on paper · ink-2 9.33:1 · muted 5.14:1 · travertine 5.19:1
- *   paper on an ink fill 17.51:1 · on the travertine band: ink 16.01, muted 4.70
- * The deep stone band (paper-3) carries ink and ink-2 only; muted falls to 4.09.
+ * Measured in sRGB against WCAG 2.1, never judged by eye.
+ *   LIGHT  ink 16.54 · ink-2 9.52 · muted 6.21 · jade 5.95 on the surface
+ *          on the raised block: ink 14.08 · ink-2 8.11 · muted 5.29 · jade 5.06
+ *          the surface drawn on a jade fill 8.89
+ *   DARK   ink 17.79 · ink-2 13.15 · muted 7.61 · jade 11.68 on the surface
+ *          on the raised block: ink 13.28 · ink-2 9.81 · muted 5.68 · jade 8.72
+ *          the surface drawn on a jade fill 9.59
  */
 
 :root {
@@ -18,90 +22,126 @@
   --space-3xl: 96px; --space-4xl: 144px;
 
   /* ---------- type scale ----------
-   * Arabic-corrected: body 17px, not 16. The display runs further than a
-   * Latin scale would, because the page's fullness is scale, never more words. */
+   * Arabic-corrected: body 17px, not 16. The display runs hard, because the
+   * page's richness is scale and mass, never more words. */
   --text-xs: 0.8125rem;
   --text-sm: 0.9375rem;
   --text-md: 1.0625rem;      /* 17px — body */
   --text-lg: 1.1875rem;
   --text-xl: 1.375rem;
   --text-2xl: 1.75rem;
-  --text-3xl: 2.25rem;
-  --text-display:   clamp(2.5rem, 4.4vw + 0.9rem, 5.25rem);
-  --text-display-s: clamp(2rem, 3vw + 0.9rem, 3.5rem);
-  --text-section:   clamp(1.875rem, 2.6vw + 0.8rem, 3.25rem);
-  --text-title:     clamp(1.25rem, 0.6vw + 1rem, 1.5rem);
-  --text-lead:      clamp(1.125rem, 0.45vw + 1rem, 1.375rem);
-  --text-numeral:   clamp(2.75rem, 4vw + 0.5rem, 5rem);  /* the stage numerals, set as a visual element */
+  --text-3xl: 2.375rem;
+  --text-display:   clamp(2.5rem, 4.6vw + 0.8rem, 5.5rem);
+  --text-display-s: clamp(2.125rem, 3.4vw + 0.9rem, 4rem);
+  --text-section:   clamp(2rem, 3vw + 0.85rem, 3.75rem);
+  --text-title:     clamp(1.25rem, 0.7vw + 1rem, 1.625rem);
+  --text-lead:      clamp(1.125rem, 0.5vw + 1rem, 1.5rem);
+  --text-numeral:   clamp(2.5rem, 3.4vw + 0.6rem, 4rem);
 
   /* ---------- leading & tracking ----------
-   * The Didone is set tight in Latin and never tracked in Arabic: positive or
-   * negative tracking severs the cursive joins. Arabic display needs more
-   * leading than Latin, not less, because Amiri's ascenders run tall. */
+   * A modern grotesque is set tight and tracked in; Arabic takes neither.
+   * Tracking severs the cursive joins, and Readex Pro needs more leading
+   * than the Latin ever asks for. */
   --tracking-display: 0;
-  --tracking-display-latin: -0.018em;
-  --tracking-label: 0;    /* every label, both scripts. Gate 67: never tracked */
-  --leading-display: 1.34;
-  --leading-display-latin: 1.04;
-  --leading-section: 1.28;
-  --leading-title: 1.45;
+  --tracking-display-latin: -0.03em;
+  --tracking-label: 0;
+  --leading-display: 1.22;
+  --leading-display-latin: 0.96;
+  --leading-section: 1.2;
+  --leading-title: 1.35;
   --leading-body: 1.8;
   --leading-prose: 1.85;
 
-  /* ---------- the stock ---------- */
-  --color-paper:   oklch(97.5% 0.004 85);   /* #f8f7f4 — never pure white */
-  --color-paper-2: oklch(94.5% 0.009 75);   /* #f0ece6 — the travertine band */
-  --color-paper-3: oklch(90% 0.014 72);     /* #e4ddd4 — deep stone, ink only */
+  /* ---------- the surface: LIGHT, the official mode ---------- */
+  --color-paper:   oklch(98.5% 0.004 160);  /* #f8fbf9 */
+  --color-paper-2: oklch(96% 0.007 162);    /* #eef3f0 */
+  --color-paper-3: oklch(93% 0.010 163);    /* #e2eae6 — the raised block */
 
   /* ---------- the ink ---------- */
-  --color-ink:   oklch(18% 0.008 60);       /* #14110e — never pure black */
-  --color-ink-2: oklch(38% 0.010 62);       /* #46413d */
-  --color-muted: oklch(52% 0.012 65);       /* #6e6862 */
+  --color-ink:   oklch(22% 0.014 162);      /* 16.54:1 */
+  --color-ink-2: oklch(38% 0.016 162);      /*  9.52:1 */
+  --color-muted: oklch(48% 0.018 162);      /*  6.21:1 */
 
-  /* ---------- the slot: the mark's hairline, the page's spine ---------- */
-  --color-rule:    oklch(80% 0.010 70);
-  --color-rule-2:  oklch(88% 0.008 72);
-  --color-slot:    oklch(18% 0.008 60 / 0.9);
+  --color-rule:   oklch(88% 0.012 163);
+  --color-rule-2: oklch(93% 0.008 163);
 
-  /* ---------- travertine, the one material colour ---------- */
-  --color-accent:      oklch(52% 0.048 62);   /* #7d634c — 5.19:1, text-safe */
-  --color-accent-deep: oklch(43% 0.050 60);   /* #644933 — 7.65:1 */
-  --color-accent-ink:  oklch(97.5% 0.004 85); /* the stock, drawn on an ink fill */
-  --color-focus:       oklch(43% 0.050 60);
+  /* ---------- jade, the one saturated colour ---------- */
+  --color-accent:      oklch(47% 0.128 162);   /* #007044 — 5.95:1, text-safe */
+  --color-accent-dim:  oklch(39.5% 0.112 162); /*  8.28:1 */
+  --color-accent-fill: oklch(38% 0.105 162);   /* a block fill, the surface on it 8.89:1 */
+  --color-accent-ink:  oklch(98.5% 0.004 160); /* the surface, drawn on a jade fill */
+  --color-focus:       oklch(47% 0.128 162);
 
-  --color-error:   oklch(48% 0.16 27);
-  --color-success: oklch(43% 0.050 60);
+  /* the scrim a caption sits on, over a photograph */
+  /* a caption over a photograph: the scrim is dark and the ink on it light
+     in BOTH modes, because the photograph underneath does not change. */
+  --color-scrim: oklch(22% 0.014 162 / 0.86);
+  --color-ink-on-photo: oklch(98.5% 0.004 160);
+
+  --color-error:   oklch(48% 0.170 27);     /* 6.09:1 on the light surface */
+  --color-success: oklch(47% 0.128 162);
 
   /* ---------- faces ----------
-   * Playfair Display carries the Latin Didone the wordmark is set in and has no
-   * Arabic; Amiri carries every Arabic glyph with the same stroke modulation, so
-   * the two scripts share one voice instead of one being pasted onto the other.
-   * IBM Plex Sans Arabic sets the body and every label, in both scripts. */
-  --font-display: "Playfair Display", "Amiri", Georgia, serif;
-  --font-display-ar: "Amiri", "Playfair Display", Georgia, serif;
-  --font-body: "IBM Plex Sans Arabic", "IBM Plex Sans", ui-sans-serif, sans-serif;
-  --display-weight: 500;
-  --display-weight-ar: 700;
+   * Space Grotesk carries the Latin display and has no Arabic; Readex Pro
+   * carries every Arabic glyph and the body in both scripts. The serif lives
+   * in the wordmark and nowhere else. */
+  --font-display: "Space Grotesk", "Readex Pro", ui-sans-serif, sans-serif;
+  --font-display-ar: "Readex Pro", "Space Grotesk", ui-sans-serif, sans-serif;
+  --font-body: "Readex Pro", "IBM Plex Sans Arabic", ui-sans-serif, sans-serif;
+  --display-weight: 700;
+  --display-weight-ar: 600;
 
-  /* ---------- motion: one entrance, then stillness ---------- */
+  /* ---------- motion: the page answers the scroll and the pointer ---------- */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --dur-micro: 120ms; --dur-short: 240ms; --dur-long: 560ms;
+  --dur-micro: 140ms; --dur-short: 260ms; --dur-long: 620ms;
+  --stagger: 70ms;
 
   /* ---------- canvas ---------- */
-  --container: 1440px; --gutter: 72px; --gap-columns: 40px;
+  --container: 1440px; --gutter: 56px; --gap-columns: 20px;
   --section-gap-s: 120px; --section-gap: 160px; --section-gap-l: 200px;
 
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200;
   --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
 
-  /* ---------- surfaces: stock, hairlines and the slot. No cards. ---------- */
-  --radius-card: 0; --radius-pill: 0;
+  /* ---------- surfaces: blocks with mass, one radius per level ---------- */
+  --radius-block: 18px;
+  --radius-inner: 10px;
+  --radius-pill: 999px;
   --rule-hair: 1px; --rule-heavy: 2px;
-  --shadow-card: none;
-  --slot-w: 1px;            /* the gap of light between the mark's two slabs */
-  --slab-skew: 4deg;        /* the chamfer the mark cuts off its slabs */
+  --shadow-card: none;         /* depth is lightness, never a drop shadow */
 
-  --measure-prose: 68ch;    /* Arabic words are shorter: 50–80ch, not 45–75 */
-  --measure-lead: 42ch;
+  --measure-prose: 68ch;       /* Arabic words are shorter: 50–80ch, not 45–75 */
+  --measure-lead: 46ch;
+}
+
+/* =====================================================================
+   DARK — the mode the reader chooses. Only the colours move; every scale,
+   face, radius and duration above is shared, so one system serves both.
+   It is never set from the OS: the official surface is light, and the bar's
+   button is the only way here.
+   ===================================================================== */
+:root[data-theme="dark"] {
+  --color-paper:   oklch(17% 0.010 162);    /* #0c110e */
+  --color-paper-2: oklch(22.5% 0.014 163);  /* #161e1a */
+  --color-paper-3: oklch(28.5% 0.018 164);  /* #222d28 */
+
+  --color-ink:   oklch(97.5% 0.006 160);    /* 17.79:1 */
+  --color-ink-2: oklch(87.5% 0.012 160);    /* 13.15:1 */
+  --color-muted: oklch(71.5% 0.018 160);    /*  7.61:1 */
+
+  --color-rule:   oklch(33% 0.020 164);
+  --color-rule-2: oklch(26% 0.016 164);
+
+  --color-accent:      oklch(82% 0.165 162);   /* #3be4a3 — 11.68:1 */
+  --color-accent-dim:  oklch(70% 0.150 162);   /*  7.64:1 */
+  --color-accent-fill: oklch(76% 0.175 160);   /*  9.59:1 */
+  --color-accent-ink:  oklch(17% 0.010 162);
+  --color-focus:       oklch(82% 0.165 162);
+
+  --color-scrim: oklch(17% 0.010 162 / 0.92);
+  --color-ink-on-photo: oklch(97.5% 0.006 160);
+
+  --color-error:   oklch(72% 0.17 27);
+  --color-success: oklch(82% 0.165 162);
 }

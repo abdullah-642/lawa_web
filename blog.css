@@ -1,8 +1,7 @@
-/* Hallmark · shape: Long Document · genre: editorial · theme: brand · redesign: full
- * paper: oklch(97.5% 0.004 85) · accent: oklch(52% 0.048 62) · display: Playfair Display + Amiri · body: IBM Plex Sans Arabic · hero: Banner · nav: masthead · footer: colophon · signature: the slot (home)
- * axes: off-white-stock/didone-display/travertine · posture: restrained · contrast: pass · fold: pass · deal: declined, brand-led · v2.0.0 */
+/* Hallmark · shape: Long Document · genre: modern-minimal · theme: Jade · redesign: full
+ * paper: oklch(17% 0.010 162) · accent: oklch(82% 0.165 162) · display: Space Grotesk + Readex Pro · body: Readex Pro · hero: Banner · nav: floating bar · footer: block mast · signature: the bento of delivered projects (home)
+ * axes: near-black-green/grotesk-sans/jade · posture: committed · contrast: pass · fold: pass · deal: declined, direction set by the user · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H3 E3 S4 R4 V4 · weakest: E, these pages carry no picture of the work they describe */
-
 /* Hallmark · kept the dash inside every <title> and <h1> · 19 names it · the user has locked every SEO string on all 191 pages, and the dash lives only there */
 /* Hallmark · waive 78 · the 22px h2s are .bc-title card titles inside a link list; the real section heads, .blog-section-head, render at --text-section · an index's card titles are item titles, not section heads */
 /* Hallmark · waive 79 · a Long Document opens on its title, not a hero; the gate reads the masthead as one · there is no hero stage to centre */
@@ -12,13 +11,14 @@
 @import url("./base.css");
 
 /* =================================================================
-   THE ARTICLE — one column, set for reading
+   THE ARTICLE
    ================================================================= */
 .article-page {
-  max-inline-size: 72ch;
+  max-inline-size: 74ch;
   margin-inline: auto;
   padding: var(--space-lg) var(--gutter) var(--section-gap-s);
 }
+.article-page h1, .article-page h2, .article-page h3 { overflow-wrap: anywhere; max-inline-size: 100%; }
 
 .article-breadcrumb {
   display: flex;
@@ -30,23 +30,17 @@
   color: var(--color-muted);
 }
 .article-breadcrumb a { text-decoration: none; transition: color var(--dur-short) var(--ease-out); }
-.article-breadcrumb a:hover { color: var(--color-ink); }
-.article-breadcrumb a:active { color: var(--color-accent-deep); }
+.article-breadcrumb a:hover { color: var(--color-accent); }
+.article-breadcrumb a:active { color: var(--color-accent-dim); }
 .article-breadcrumb .sep { opacity: 0.45; }
 
-.article-title {
-  font-size: var(--text-display-s);
-  max-inline-size: 22ch;
-  padding-block-start: 0.1em;
-  margin-block-end: var(--space-md);
-}
+.article-title { font-size: var(--text-display-s); margin-block-end: var(--space-md); }
 .article-cat {
   display: inline-block;
   margin-block-start: var(--space-sm);
   font-size: var(--text-sm);
   color: var(--color-accent);
 }
-
 .article-meta {
   display: flex;
   flex-wrap: wrap;
@@ -59,18 +53,16 @@
 }
 .article-meta .dot { display: none; }   /* 63: meta is spaced, never dot-joined */
 
-.article-body { font-size: var(--text-md); line-height: var(--leading-prose); }
+.article-body { font-size: var(--text-md); line-height: var(--leading-prose); font-weight: 300; }
 .article-body > * + * { margin-block-start: var(--space-md); }
 .article-body p { color: var(--color-ink-2); max-inline-size: none; }
-.article-body strong { font-weight: 600; color: var(--color-ink); }
+.article-body strong { font-weight: 500; color: var(--color-ink); }
 
 .article-body h2 {
   margin-block-start: var(--space-3xl);
   margin-block-end: var(--space-md);
-  padding-block-end: var(--space-xs);
-  border-block-end: var(--rule-hair) solid var(--color-rule-2);
   font-size: var(--text-2xl);
-  max-inline-size: 26ch;
+  max-inline-size: min(26ch, 100%);
 }
 .article-body h3 { margin-block-start: var(--space-2xl); margin-block-end: var(--space-xs); font-size: var(--text-xl); }
 .article-body h4 { margin-block-start: var(--space-xl); margin-block-end: var(--space-2xs); font-size: var(--text-lg); }
@@ -80,7 +72,7 @@
 .article-body ul > li::before {
   content: "";
   flex-shrink: 0;
-  inline-size: 16px;
+  inline-size: 14px;
   block-size: var(--rule-hair);
   background: var(--color-accent);
   translate: 0 -0.32em;
@@ -97,28 +89,30 @@
 }
 
 .article-body a {
-  color: var(--color-accent-deep);
+  color: var(--color-accent);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
   transition: color var(--dur-short) var(--ease-out);
 }
 .article-body a:hover { color: var(--color-ink); }
-.article-body a:active { color: var(--color-accent); }
-.article-body .btn, .article-body .related-card, .article-cta a { text-decoration: none; color: inherit; }
+.article-body a:active { color: var(--color-accent-dim); }
+.article-body .btn, .article-body .related-card, .article-cta a { text-decoration: none; }
 
 .article-body table { font-size: var(--text-sm); }
 .article-body th, .article-body td {
-  padding: var(--space-sm) var(--space-xs);
+  padding: var(--space-sm);
   text-align: start;
-  border-block-end: var(--rule-hair) solid var(--color-rule-2);
+  border-block-end: var(--rule-hair) solid var(--color-rule);
 }
-.article-body th { font-weight: 600; color: var(--color-muted); font-size: var(--text-xs); }
+.article-body th { font-weight: 500; color: var(--color-muted); font-size: var(--text-xs); }
 .article-body td:last-child, .article-body th:last-child { font-variant-numeric: tabular-nums lining-nums; }
 
 .price-notice {
   padding: var(--space-lg);
+  border-radius: var(--radius-inner);
   background: var(--color-paper-2);
+  color: var(--color-ink);
   border-inline-start: var(--rule-heavy) solid var(--color-accent);
 }
 .price-notice p { color: var(--color-ink); max-inline-size: none; }
@@ -134,21 +128,27 @@
 .tag {
   font-size: var(--text-sm);
   color: var(--color-muted);
-  padding: var(--space-3xs) var(--space-xs);
+  padding: var(--space-3xs) var(--space-sm);
+  border-radius: var(--radius-pill);
   border: var(--rule-hair) solid var(--color-rule);
 }
 
 /* ---------- the close ---------- */
 .article-cta {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-sm);
-  justify-items: start;
   margin-block-start: var(--space-3xl);
-  padding-block-start: var(--space-xl);
-  border-block-start: var(--rule-heavy) solid var(--color-ink);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-block);
+  background: var(--color-accent-fill);
+  color: var(--color-accent-ink);
 }
-.article-cta h3 { max-inline-size: 24ch; }
-.article-cta p { color: var(--color-ink-2); max-inline-size: 52ch; }
+.article-cta h3 { color: var(--color-accent-ink); max-inline-size: min(24ch, 100%); }
+.article-cta p { color: var(--color-accent-ink); opacity: 0.82; max-inline-size: min(52ch, 100%); }
+.article-cta .btn { justify-self: start; background: var(--color-paper); color: var(--color-ink); border-color: var(--color-paper); }
+.article-cta .btn:hover { background: var(--color-paper-2); border-color: var(--color-paper-2); }
+.article-cta :focus-visible { outline-color: var(--color-accent-ink); }
 
 /* ---------- more of the catalogue ---------- */
 .article-related { margin-block-start: var(--space-3xl); }
@@ -156,7 +156,7 @@
   margin-block-end: var(--space-md);
   font-family: var(--font-body);
   font-size: var(--text-sm);
-  font-weight: 500;
+  font-weight: 400;
   color: var(--color-muted);
 }
 .related-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
@@ -164,108 +164,89 @@
   display: grid;
   gap: var(--space-2xs);
   align-content: start;
-  padding-block: var(--space-sm);
-  border-block-start: var(--rule-hair) solid var(--color-rule);
+  padding: var(--space-lg);
+  border-radius: var(--radius-inner);
+  background: var(--color-paper-2);
+  border: var(--rule-hair) solid var(--color-rule-2);
   color: inherit;
   text-decoration: none;
-  transition: color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+  transition: border-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
 }
-.related-card:hover { color: var(--color-accent-deep); border-block-start-color: var(--color-ink); }
-.related-card:active { color: var(--color-accent); }
-.rc-cat { font-size: var(--text-sm); color: var(--color-muted); }
+.related-card:hover { border-color: var(--color-accent-dim); transform: translateY(-3px); }
+.related-card:active { transform: translateY(-1px); }
+.rc-cat { font-size: var(--text-sm); color: var(--color-accent); }
 .rc-t { font-size: var(--text-lg); font-family: var(--font-display-ar); font-weight: var(--display-weight-ar); }
 
 /* =================================================================
    THE INDEX — blog.html
    ================================================================= */
-.blog-section { margin-block-end: var(--space-3xl); }
-.blog-section-head {
-  margin-block-end: var(--space-xl);
-  padding-block-end: var(--space-sm);
-  border-block-end: var(--rule-hair) solid var(--color-rule);
-  font-size: var(--text-2xl);
-  max-inline-size: none;
+.blog-page { padding-block-end: var(--section-gap-s); }
+.blog-hero { padding-block: var(--space-2xl) var(--space-4xl); }
+.blog-hero-title { font-size: var(--text-display-s); max-inline-size: min(20ch, 100%); }
+.blog-hero-lead {
+  margin-block-start: var(--space-md);
+  font-size: var(--text-lead);
+  line-height: var(--leading-title);
+  color: var(--color-ink-2);
+  font-weight: 300;
+  max-inline-size: min(46ch, 100%);
 }
+.blog-section-head { font-size: var(--text-section); line-height: var(--leading-section); margin-block-end: var(--space-xl); }
+/* A head that follows a grid opens a new section, so it takes the parting. */
+.blog-grid + .blog-section-head { margin-block-start: var(--section-gap-s); }
+
 .blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); }
 .blog-card {
   display: grid;
   gap: var(--space-xs);
   align-content: start;
-  padding-block: var(--space-md) var(--space-xl);
-  border-block-start: var(--rule-hair) solid var(--color-rule);
+  padding: var(--space-lg);
+  border-radius: var(--radius-block);
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  transition: border-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out);
 }
+.blog-card:hover { border-color: var(--color-accent-dim); transform: translateY(-3px); }
 .blog-card.featured { grid-column: 1 / -1; }
-.blog-card.featured .bc-title { font-size: var(--text-3xl); max-inline-size: 30ch; }
+.blog-card.featured .bc-title { font-size: var(--text-3xl); max-inline-size: min(30ch, 100%); }
 .bc-cat { font-size: var(--text-sm); color: var(--color-accent); }
-.bc-title { font-size: var(--text-xl); max-inline-size: 26ch; }
+.bc-title { font-size: var(--text-xl); max-inline-size: min(26ch, 100%); }
 .bc-title a { text-decoration: none; transition: color var(--dur-short) var(--ease-out); }
-.bc-title a:hover { color: var(--color-accent-deep); }
-.bc-title a:active { color: var(--color-accent); }
-.bc-excerpt { font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.75; }
+.bc-title a:hover { color: var(--color-accent); }
+.bc-title a:active { color: var(--color-accent-dim); }
+.bc-excerpt { font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.75; font-weight: 300; }
 .bc-meta { font-size: var(--text-sm); color: var(--color-muted); }
-.bc-link { font-size: var(--text-sm); color: var(--color-accent-deep); text-decoration: none; margin-block-start: var(--space-2xs); }
+.bc-link { font-size: var(--text-sm); color: var(--color-accent); text-decoration: none; }
 .bc-link:hover { color: var(--color-ink); }
-.bc-link:active { color: var(--color-accent); }
+
+/* ---------- the index's close ---------- */
+.blog-cta { margin-block-start: var(--section-gap-s); }
+.blog-cta .container > * + * { margin-block-start: var(--space-md); }
+.blog-cta h2 { font-size: var(--text-section); line-height: var(--leading-section); max-inline-size: min(24ch, 100%); }
+.blog-cta p { color: var(--color-ink-2); max-inline-size: min(56ch, 100%); font-weight: 300; }
+.blog-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-block-size: 50px;
+  padding-inline: var(--space-xl);
+  border-radius: var(--radius-pill);
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
+.blog-cta a svg { inline-size: 18px; block-size: 18px; flex-shrink: 0; }
+.blog-cta a:hover { background: var(--color-accent-dim); }
+.blog-cta a:active { transform: scale(0.97); }
 
 @media (max-width: 68rem) {
   .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 48rem) {
   .blog-grid, .related-grid { grid-template-columns: minmax(0, 1fr); }
-  .article-page { padding-block-start: var(--space-xl); }
+  .article-cta { padding: var(--space-lg); }
 }
-
-/* A control inside the close keeps its own colours: `color: inherit` on the
-   link would paint the label in ink on an ink fill (40, 41). */
-.article-cta a.btn { color: var(--color-accent-ink); }
-.article-cta a.btn-line { color: var(--color-ink); }
-
-/* The index's own banner and heads */
-/* The index's sections carry their own .container, so the page adds no
-   second gutter. */
-.blog-page { padding-block-end: var(--section-gap-s); }
-.blog-hero { padding-block: var(--space-2xl) var(--space-4xl); }
-.blog-hero-title { font-size: var(--text-display-s); max-inline-size: 20ch; padding-block-start: 0.1em; }
-.blog-hero-lead {
-  margin-block-start: var(--space-md);
-  font-size: var(--text-lead);
-  line-height: var(--leading-title);
-  color: var(--color-ink-2);
-  max-inline-size: var(--measure-lead);
-}
-.blog-section-head {
-  font-size: var(--text-section);
-  line-height: var(--leading-section);
-}
-/* A head that follows a grid opens a new section, so it takes the parting;
-   the first head on the page does not (71, 59). */
-.blog-grid + .blog-section-head { margin-block-start: var(--section-gap-s); }
-
-/* The index's close: a rule and the one action, never a filled panel. */
-.blog-cta {
-  margin-block-start: var(--section-gap-s);
-}
-.blog-cta .container {
-  display: grid;
-  gap: var(--space-md);
-  justify-items: start;
-  padding-block-start: var(--space-xl);
-  border-block-start: var(--rule-heavy) solid var(--color-ink);
-}
-.blog-cta h2 { font-size: var(--text-section); line-height: var(--leading-section); max-inline-size: 24ch; }
-.blog-cta p { color: var(--color-ink-2); max-inline-size: 56ch; }
-.blog-cta a {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-xs);
-  min-block-size: 48px;
-  padding-inline: var(--space-lg);
-  background: var(--color-ink);
-  color: var(--color-accent-ink);
-  font-size: var(--text-sm);
-  font-weight: 500;
-  text-decoration: none;
-  transition: background-color var(--dur-short) var(--ease-out);
-}
-.blog-cta a:hover { background: var(--color-accent-deep); }
-.blog-cta a:active { background: var(--color-ink); }

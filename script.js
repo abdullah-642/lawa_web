@@ -52,6 +52,27 @@
     });
   }
 
+  // ----------- the mode switch -----------
+  // Light is the site's official surface; dark is a choice this remembers.
+  // The <head> applies the stored choice before the first paint, so a reader
+  // who picked dark never sees the light page flash past.
+  var themeBtn = document.getElementById("themeToggle");
+  if (themeBtn) {
+    var root = document.documentElement;
+    var paint = function () {
+      var dark = root.getAttribute("data-theme") === "dark";
+      themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
+    };
+    themeBtn.addEventListener("click", function () {
+      var dark = root.getAttribute("data-theme") === "dark";
+      if (dark) root.removeAttribute("data-theme");
+      else root.setAttribute("data-theme", "dark");
+      try { localStorage.setItem("liwa-theme", dark ? "light" : "dark"); } catch (e) {}
+      paint();
+    });
+    paint();
+  }
+
   // ----------- language -----------
   var langToggle = document.getElementById("langToggle");
   if (langToggle) {

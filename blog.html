@@ -31,7 +31,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="blog.css" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -62,22 +62,19 @@
     ]
   }
   </script>
+<script>(function(){try{var t=localStorage.getItem("liwa-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 </head>
 <body data-lang="ar">
 
   <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 
   <header class="masthead" id="siteHeader">
-    <div class="container mast-top">
+    <div class="container mast-inner">
       <a href="index.html" class="wordmark" aria-label="لواء كونسبت، الصفحة الرئيسية">
         <img class="wordmark-img" src="assets/logo.svg" alt="" width="104" height="34" />
       </a>
-      <p class="mast-sub ltr" aria-hidden="true">Interior design, build and site supervision</p>
-    </div>
 
-    <div class="mast-bar" id="mastBar">
-      <div class="container mast-bar-inner">
-        <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+      <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
         <a href="index.html#about">من نحن</a>
         <a href="index.html#expertise">تخصصنا</a>
         <a href="services/areas.html">مناطق الخدمة</a>
@@ -85,12 +82,15 @@
         <a href="blog.html">المدونة</a>
       </nav>
 
-        <div class="mast-actions">
-          <a href="index.html#contact" class="btn btn-primary btn-nav">تحدَّث إلينا</a>
-        <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
-          <span></span><span></span>
+      <div class="mast-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="الوضع الداكن / Dark mode" title="الوضع الداكن / Dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.8 8.8 0 1 0 10.9 10.9Z"/></svg>
         </button>
-        </div>
+        <a href="index.html#contact" class="btn btn-primary btn-nav">تحدَّث إلينا</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
@@ -132,7 +132,7 @@
         <!-- NEW batch: prices & guides 2026 -->
         <h2 class="blog-section-head">أحدث المقالات: أسعار وأدلة 2026</h2>
         <div class="blog-grid" class="blog-section">
-          <article class="blog-card"><a href="blog/taklfat-kahf-melh.html" class="bc-link"><div class="bc-cat">أسعار</div><p class="bc-excerpt">دليل الأسعار وعوامل تكلفة كهف الملح.</p><div class="bc-meta"><span>8 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/taklfat-kahf-melh.html" class="bc-link"><h2 class="bc-title">تكلفة تنفيذ كهف ملح</h2><div class="bc-cat">أسعار</div><p class="bc-excerpt">دليل الأسعار وعوامل تكلفة كهف الملح.</p><div class="bc-meta"><span>8 دقائق</span></div></a></article>
           <article class="blog-card"><a href="blog/taklfat-hammam-maghribi.html" class="bc-link"><h2 class="bc-title">تكلفة تنفيذ حمام مغربي</h2><div class="bc-cat">أسعار</div><p class="bc-excerpt">العوامل التي تحدد سعر الحمام المغربي.</p><div class="bc-meta"><span>7 دقائق</span></div></a></article>
           <article class="blog-card"><a href="blog/taklfat-salon-nisai.html" class="bc-link"><h2 class="bc-title">تكلفة تجهيز صالون نسائي</h2><div class="bc-cat">أسعار</div><p class="bc-excerpt">دليل الميزانية لتجهيز صالون نسائي.</p><div class="bc-meta"><span>7 دقائق</span></div></a></article>
           <article class="blog-card"><a href="blog/taklfat-nail-spa.html" class="bc-link"><h2 class="bc-title">تكلفة تنفيذ نيل سبا</h2><div class="bc-cat">أسعار</div><p class="bc-excerpt">تفصيل أسعار تجهيز نيل سبا.</p><div class="bc-meta"><span>6 دقائق</span></div></a></article>
@@ -228,6 +228,32 @@
           <article class="blog-card"><a href="blog/decor-fonduki-fakher.html" class="bc-link"><h2 class="bc-title">الديكور الفندقي والتشطيبات الفاخرة</h2><div class="bc-cat">ضيافة</div><p class="bc-excerpt">معايير الضيافة العالمية.</p><div class="bc-meta"><span>11 دقيقة</span></div></a></article>
           <article class="blog-card"><a href="blog/shrekat-decor-dakhili.html" class="bc-link"><h2 class="bc-title">شركات الديكور والتصميم الداخلي</h2><div class="bc-cat">مرجعي</div><p class="bc-excerpt">معايير الاختيار والمقارنة.</p><div class="bc-meta"><span>12 دقيقة</span></div></a></article>
           <article class="blog-card"><a href="blog/mqawl-decor-riyadh.html" class="bc-link"><h2 class="bc-title">أفضل مقاول ديكور في الرياض</h2><div class="bc-cat">دليل</div><p class="bc-excerpt">دليل شامل لاختيار المقاول.</p><div class="bc-meta"><span>14 دقيقة</span></div></a></article>
+          <article class="blog-card"><a href="blog/3azl-hararii-spa.html" class="bc-link"><h2 class="bc-title">العزل الحراري في مشاريع السبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول العزل الحراري في مشاريع السبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/alwan-khamat-spa.html" class="bc-link"><h2 class="bc-title">لوحة ألوان وخامات السبا الفاخر</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول لوحة ألوان وخامات السبا الفاخر.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/estqbal-spa-rehla.html" class="bc-link"><h2 class="bc-title">تصميم استقبال السبا ورحلة الدخول</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تصميم استقبال السبا ورحلة الدخول.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/idaa-spa-mustawayat.html" class="bc-link"><h2 class="bc-title">إضاءة السبا على ثلاث طبقات</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول إضاءة السبا على ثلاث طبقات.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/jadwal-tashgheel-spa.html" class="bc-link"><h2 class="bc-title">تصميم السبا من منظور التشغيل اليومي</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تصميم السبا من منظور التشغيل اليومي.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/khamat-hajar-spa.html" class="bc-link"><h2 class="bc-title">اختيار الحجر الطبيعي في مشاريع السبا: دليل الخامات والتنفيذ</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي لاختيار الحجر الطبيعي في السبا والحمام المغربي وغرف البخار: الترافرتين والرخام والبازلت.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/khazana-malabis-spa.html" class="bc-link"><h2 class="bc-title">غرف تبديل الملابس والخزائن في السبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول غرف تبديل الملابس والخزائن في السبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/masarif-ardiya-spa.html" class="bc-link"><h2 class="bc-title">المصارف والميول في أرضيات السبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول المصارف والميول في أرضيات السبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/mawad-sahat-rutuba.html" class="bc-link"><h2 class="bc-title">المواد المقاومة للرطوبة في مشاريع السبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول المواد المقاومة للرطوبة في مشاريع السبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/mawqef-mogatas-spa.html" class="bc-link"><h2 class="bc-title">المغاطس وأحواض النقع في السبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول المغاطس وأحواض النقع في السبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/rutuba-spa-moshkila.html" class="bc-link"><h2 class="bc-title">مشاكل الرطوبة في السبا وأسبابها الجذرية</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول مشاكل الرطوبة في السبا وأسبابها الجذرية.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/sabakat-mia-spa.html" class="bc-link"><h2 class="bc-title">شبكات المياه الساخنة والباردة في السبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول شبكات المياه الساخنة والباردة في السبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/sawt-3azl-spa.html" class="bc-link"><h2 class="bc-title">العزل الصوتي في السبا ومناطق الاسترخاء</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول العزل الصوتي في السبا ومناطق الاسترخاء.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/sayana-wiqaiya-spa.html" class="bc-link"><h2 class="bc-title">الصيانة الوقائية لمنشأة سبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول الصيانة الوقائية لمنشأة سبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/spa-fondok.html" class="bc-link"><h2 class="bc-title">تنفيذ سبا داخل فندق قائم</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تنفيذ سبا داخل فندق قائم.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/spa-majmaa-tijari.html" class="bc-link"><h2 class="bc-title">تنفيذ سبا داخل مجمع تجاري</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تنفيذ سبا داخل مجمع تجاري.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/spa-nadi-riyadi.html" class="bc-link"><h2 class="bc-title">إضافة سبا إلى نادٍ رياضي</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول إضافة سبا إلى نادٍ رياضي.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/spa-rejali.html" class="bc-link"><h2 class="bc-title">تصميم وتنفيذ سبا رجالي</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تصميم وتنفيذ سبا رجالي.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/spa-saghir-misaha.html" class="bc-link"><h2 class="bc-title">تصميم سبا على مساحة صغيرة</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تصميم سبا على مساحة صغيرة.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/spa-wellness-fandqi.html" class="bc-link"><h2 class="bc-title">الفرق بين سبا الضيافة وسبا المدينة</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول الفرق بين سبا الضيافة وسبا المدينة.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/tagheer-wazifa-spa.html" class="bc-link"><h2 class="bc-title">تحويل مساحة قائمة إلى سبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تحويل مساحة قائمة إلى سبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/tahwia-ghorfat-bukhar.html" class="bc-link"><h2 class="bc-title">تهوية غرف البخار وتصريف التكثّف</h2><div class="bc-cat">بخار</div><p class="bc-excerpt">دليل عملي حول تهوية غرف البخار وتصريف التكثّف.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/tajheez-ghorfat-couple.html" class="bc-link"><h2 class="bc-title">تجهيز غرفة السبا الزوجية</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تجهيز غرفة السبا الزوجية.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/takyif-spa.html" class="bc-link"><h2 class="bc-title">التكييف والتهوية الميكانيكية في السبا</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول التكييف والتهوية الميكانيكية في السبا.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/tasmim-ghorfat-masaj.html" class="bc-link"><h2 class="bc-title">تصميم غرفة المساج من الداخل</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تصميم غرفة المساج من الداخل.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
+          <article class="blog-card"><a href="blog/tasmim-mamar-spa.html" class="bc-link"><h2 class="bc-title">تصميم ممرات السبا والانتقال بين الغرف</h2><div class="bc-cat">سبا</div><p class="bc-excerpt">دليل عملي حول تصميم ممرات السبا والانتقال بين الغرف.</p><div class="bc-meta"><span>5 دقائق</span></div></a></article>
         </div>
 
       </div>
