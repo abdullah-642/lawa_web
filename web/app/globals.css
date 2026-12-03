@@ -245,11 +245,16 @@ img, svg, video { display: block; max-width: 100%; }
 
 .mast-inner {
   display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.5rem);
-  min-block-size: 76px;
+  min-block-size: 92px;
 }
 .wordmark { flex-shrink: 0; display: block; }
 .wordmark img { inline-size: clamp(104px, 10vw, 132px); block-size: auto; }
-:root[data-theme="dark"] .wordmark img { filter: brightness(0) invert(1); }
+.wordmark img { transition: filter var(--dur) var(--ease); }
+/* فوق وسائط الهيرو الداكنة يُقلب الشعار أبيض مهما كانت السمة؛ وحين
+   يرتفع الشريط على خلفية فاتحة يعود إلى حبره الأصلي. في السمة الداكنة
+   يبقى أبيض في الحالتين. */
+:root[data-theme="dark"] .wordmark img,
+.mast:not(.is-lifted) .wordmark img { filter: brightness(0) invert(1); }
 
 .mast-nav { display: flex; gap: clamp(0.9rem, 2vw, 1.8rem); }
 .mast-nav a {
@@ -273,7 +278,8 @@ img, svg, video { display: block; max-width: 100%; }
 .mast:not(.is-lifted) .mast-nav {
   background: var(--scrim-nav);
   border-radius: var(--radius-pill);
-  padding-inline: 1.15rem;
+  padding-inline: 1.5rem;
+  padding-block: 0.3rem;
 }
 .mast:not(.is-lifted) .theme-toggle,
 .mast:not(.is-lifted) .lang-toggle {
@@ -331,10 +337,15 @@ img, svg, video { display: block; max-width: 100%; }
 }
 
 .hero-kicker { font-size: 0.9rem; color: var(--on-media); opacity: 0.92; }
+/* 1.26 لا 1.18: العربية تنزل تحت خط الأساس بنقاط ن وب وي، وعند 100px
+   كان حبرها يتجاوز صندوق السطر ويلامس السطر التالي. الصناديق لم تتداخل
+   قطّ — قيست الفجوة 19.2px ولم تَسلُب — فالعلّة حبر لا تخطيط، وعلاجها
+   مساحة داخلية في السطر نفسه، لا هامش أكبر وحده. */
 .hero-title {
   font-size: clamp(2.6rem, 7vw, 6.5rem);
-  font-weight: 300; margin-block: 0.6rem 1.2rem;
-  display: grid; gap: 0.1em;
+  font-weight: 300; margin-block: 0.6rem 1.6rem;
+  line-height: 1.26;
+  display: grid; gap: 0.08em;
 }
 .hero-line { display: block; }
 .hero-sub {

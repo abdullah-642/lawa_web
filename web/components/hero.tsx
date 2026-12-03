@@ -19,8 +19,10 @@ export function Hero({
   kicker: string;
   lines: string[];
   sub: string;
-  primary: { href: string; label: string };
-  secondary: { href: string; label: string };
+  primary: { href: string; label: React.ReactNode };
+  /* ReactNode لا string: التسمية الثانية تحمل «Ai» لاتينية داخل نص عربي،
+     وعزلها بـ bdi يمنع خوارزمية الاتجاهين من قذفها إلى طرف السطر. */
+  secondary: { href: string; label: React.ReactNode };
   poster: string;
   posterAlt: string;
   mediaNote?: string;

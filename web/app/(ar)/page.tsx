@@ -34,7 +34,14 @@ export default function Home() {
           lines={["نبني للمكان حضوره."]}
           sub="نصمّم وننفّذ مشاريع سبا والصالونات والمطاعم والمكاتب في المملكة، بعناية تبدأ من أول خط في المخطط وتنتهي عند آخر تفصيلة في التسليم."
           primary={{ href: "#contact", label: "احجز استشارتك" }}
-          secondary={{ href: "#work", label: "اطّلع على السجل" }}
+          secondary={{
+            href: "/liwa-study",
+            label: (
+              <>
+                دراسة لواء الفورية <bdi>Ai</bdi>
+              </>
+            ),
+          }}
           /* temporary: a real photograph of a delivered project stands in
              for the hero video until the generation is approved */
           poster="/projects/spa-entrance-arches-1600.jpg"
