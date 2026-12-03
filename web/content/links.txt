@@ -1,0 +1,5 @@
+routes crawled: 217
+distinct internal links: 219
+links not answering 200: 0
+
+internal links that still redirect: 0

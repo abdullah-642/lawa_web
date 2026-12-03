@@ -32,7 +32,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
   <link rel="stylesheet" href="../services.css" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
@@ -99,45 +99,57 @@
     ]
   }
   </script>
+<script>(function(){try{var t=localStorage.getItem("liwa-theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
 </head>
 <body data-lang="ar">
 
-  <header class="site-header" id="siteHeader">
-    <a href="../index.html" class="brand">
-      <img class="brand-img" src="../assets/logo.svg" alt="Liwa Concept Design" />
-    </a>
-    <nav class="nav" id="nav">
-      <a href="../index.html#about">من نحن</a>
-      <a href="../index.html#expertise">تخصصنا</a>
-      <a href="../index.html#method">منهجيتنا</a>
-      <a href="../blog.html">المدونة</a>
-      <a href="../index.html#contact">تواصل</a>
-    </nav>
-    <div class="header-actions">
-      <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span></button>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="masthead" id="siteHeader">
+    <div class="container mast-inner">
+      <a href="../index.html" class="wordmark" aria-label="لواء كونسبت، الصفحة الرئيسية">
+        <img class="wordmark-img" src="../assets/logo.svg" alt="" width="104" height="34" />
+      </a>
+
+      <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+        <a href="../index.html#about">من نحن</a>
+        <a href="../index.html#expertise">تخصصنا</a>
+        <a href="../services/areas.html">مناطق الخدمة</a>
+        <a href="../index.html#method">منهجيتنا</a>
+        <a href="../blog.html">المدونة</a>
+      </nav>
+
+      <div class="mast-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="الوضع الداكن / Dark mode" title="الوضع الداكن / Dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M4.3 4.3l1.6 1.6M18.1 18.1l1.6 1.6M2.6 12h2.2M19.2 12h2.2M4.3 19.7l1.6-1.6M18.1 5.9l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.3 14.6A8.5 8.5 0 0 1 9.4 3.7a8.8 8.8 0 1 0 10.9 10.9Z"/></svg>
+        </button>
+        <a href="../index.html#contact" class="btn btn-primary btn-nav">تحدَّث إلينا</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main class="svc-page">
+  <main id="main" class="svc-page">
 
     <!-- HERO -->
     <section class="svc-hero">
-      <div class="svc-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1600&q=85')"></div>
       <div class="svc-hero-inner">
         <nav class="svc-breadcrumb" aria-label="مسار التنقل">
           <a href="../index.html">الرئيسية</a><span class="sep">/</span>
           <a href="../index.html#expertise">خدماتنا</a><span class="sep">/</span>
           <span>مشاريع السبا</span>
         </nav>
-        <span class="svc-kicker">مشاريع سبا</span>
-        <h1>تنفيذ <span class="italic">سبا</span> في الرياض</h1>
-        <p class="svc-hero-lead">من غرف البخار والحمامات المغربية إلى كهوف الملح والساونا — نحوّل المساحة إلى تجربة استرخاء متكاملة تجمع بين الفخامة والأداء التشغيلي العالي، بعزلٍ احترافي وتنفيذٍ دقيق.</p>
+        <h1>تنفيذ سبا في الرياض</h1>
+        <p class="svc-hero-lead">من غرف البخار والحمامات المغربية إلى كهوف الملح والساونا، نحوّل المساحة إلى تجربة استرخاء متكاملة تجمع بين الفخامة والأداء التشغيلي العالي، بعزلٍ احترافي وتنفيذٍ دقيق.</p>
       </div>
     </section>
 
     <!-- INTRO -->
     <section class="svc-intro">
-      <p>في <strong>لواء كونسبت</strong> نقدّم حلولاً متكاملة لتصميم وتنفيذ مرافق السبا الفاخرة وفق أعلى المعايير الفنية والتشغيلية — بدءاً من أعمال العزل ومعالجة الرطوبة، وصولاً إلى أنظمة البخار والتدفئة والتشطيبات النهائية. إليك تخصصاتنا الدقيقة ضمن مشاريع السبا.</p>
+      <p>في <strong>لواء كونسبت</strong> نقدّم حلولاً متكاملة لتصميم وتنفيذ مرافق السبا الفاخرة وفق أعلى المعايير الفنية والتشغيلية، بدءاً من أعمال العزل ومعالجة الرطوبة، وصولاً إلى أنظمة البخار والتدفئة والتشطيبات النهائية. إليك تخصصاتنا الدقيقة ضمن مشاريع السبا.</p>
     </section>
 
     <!-- SUB-SERVICES -->
@@ -146,14 +158,12 @@
       <!-- 1: Steam rooms & Moroccan baths -->
       <article class="svc-item">
         <div class="svc-item-head">
-          <span class="svc-index">01</span>
           <div class="svc-item-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false">
               <path d="M8 21c0-2-2-3-2-5s2-3 2-5"/><path d="M12 21c0-2-2-3-2-5s2-3 2-5"/><path d="M16 21c0-2-2-3-2-5s2-3 2-5"/><path d="M4 8h16"/>
             </svg>
           </div>
           <div class="svc-item-titles">
-            <span class="svc-eyebrow">غرف البخار والحمامات المغربية</span>
             <h2>تصميم وتنفيذ غرف البخار والحمامات المغربية</h2>
           </div>
         </div>
@@ -161,13 +171,13 @@
           <p>نقدم حلولاً متكاملة لتصميم وتنفيذ <strong>غرف البخار والحمامات المغربية</strong> وفق أعلى المعايير الفنية والتشغيلية، بدءاً من أعمال العزل ومعالجة الرطوبة وحتى تركيب أنظمة البخار والتدفئة والتشطيبات النهائية.</p>
           <p>نعتمد على أنظمة عزل متخصصة مقاومة للبخار والرطوبة، مع تنفيذ الأسقف المنحنية، وأنظمة تصريف المياه، والتهوية المدروسة لضمان كفاءة التشغيل وطول العمر الافتراضي للمشروع.</p>
           <ul class="svc-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تصميم وتنفيذ الحمامات المغربية الفاخرة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تنفيذ غرف البخار التجارية والفندقية</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة البخار الذكية والتحكم الرقمي</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>التدفئة الأرضية وتدفئة أسرّة العلاج</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أعمال الرخام والحجر الطبيعي والموزاييك</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة الإضاءة والنجوم الضوئية (Fiber Optic)</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة التهوية والتحكم بالرطوبة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تصميم وتنفيذ الحمامات المغربية الفاخرة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تنفيذ غرف البخار التجارية والفندقية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة البخار الذكية والتحكم الرقمي</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>التدفئة الأرضية وتدفئة أسرّة العلاج</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أعمال الرخام والحجر الطبيعي والموزاييك</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة الإضاءة والنجوم الضوئية (Fiber Optic)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة التهوية والتحكم بالرطوبة</li>
           </ul>
           <p class="svc-closer">نحوّل المساحات إلى تجربة استرخاء متكاملة تجمع بين الفخامة والأداء التشغيلي العالي.</p>
         </div>
@@ -176,14 +186,12 @@
       <!-- 2: Salt rooms -->
       <article class="svc-item">
         <div class="svc-item-head">
-          <span class="svc-index">02</span>
           <div class="svc-item-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <path d="M12 3l8 5v8l-8 5-8-5V8z"/><path d="M12 3v18M4 8l8 5 8-5"/>
             </svg>
           </div>
           <div class="svc-item-titles">
-            <span class="svc-eyebrow">كهوف الملح (Salt Rooms)</span>
             <h2>تصميم وتنفيذ كهوف الملح العلاجية</h2>
           </div>
         </div>
@@ -191,12 +199,12 @@
           <p>ننفذ غرف وكهوف الملح الاحترافية المصممة لتوفير بيئة استرخاء متكاملة تجمع بين التصميم الطبيعي والتقنيات الحديثة.</p>
           <p>تتميز <strong>كهوف الملح</strong> بجدران مكسوة بملح الهيمالايا الطبيعي مع أنظمة توزيع دقيقة لجزيئات الملح الجافة داخل الغرفة، مما يخلق تجربة حسية فريدة تساعد على تعزيز الاسترخاء وتحسين جودة الهواء داخل المساحة.</p>
           <ul class="svc-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تصميم وتنفيذ غرف الملح التجارية والمنتجعات الصحية</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>كسوة جدران وأسقف ملح الهيمالايا الطبيعي</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة توليد ونشر جزيئات الملح (Halogenerator)</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة التحكم بالرطوبة ودرجة الحرارة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>إضاءة ملحية مخصصة وتصاميم جمالية فريدة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة تهوية مصممة خصيصاً لغرف الملح</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تصميم وتنفيذ غرف الملح التجارية والمنتجعات الصحية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>كسوة جدران وأسقف ملح الهيمالايا الطبيعي</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة توليد ونشر جزيئات الملح (Halogenerator)</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة التحكم بالرطوبة ودرجة الحرارة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>إضاءة ملحية مخصصة وتصاميم جمالية فريدة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة تهوية مصممة خصيصاً لغرف الملح</li>
           </ul>
           <p class="svc-closer">نصمم كل غرفة بما يتناسب مع هوية المشروع وتجربة العملاء المستهدفة.</p>
         </div>
@@ -205,14 +213,12 @@
       <!-- 3: Sauna -->
       <article class="svc-item">
         <div class="svc-item-head">
-          <span class="svc-index">03</span>
           <div class="svc-item-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false">
               <circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>
             </svg>
           </div>
           <div class="svc-item-titles">
-            <span class="svc-eyebrow">غرف الساونا</span>
             <h2>تصميم وتنفيذ غرف الساونا</h2>
           </div>
         </div>
@@ -220,12 +226,12 @@
           <p>نوفر حلولاً متكاملة لتنفيذ <strong>غرف الساونا</strong> الجافة والرطبة للمراكز الصحية والمنتجعات والفنادق والنوادي الرياضية.</p>
           <p>يتم تصنيع غرف الساونا باستخدام أخشاب عالية الجودة مقاومة للحرارة والرطوبة، مع أنظمة تدفئة متطورة تضمن توزيعاً متجانساً للحرارة وتجربة استخدام مريحة وآمنة.</p>
           <ul class="svc-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>ساونا فنلندية تقليدية</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>ساونا كهربائية حديثة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>ساونا تجارية وفندقية</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة تحكم ذكية بدرجة الحرارة والرطوبة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>إضاءة مخفية وإضاءة علاجية</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تصميم وتنفيذ حسب المساحات والمتطلبات الخاصة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>ساونا فنلندية تقليدية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>ساونا كهربائية حديثة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>ساونا تجارية وفندقية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة تحكم ذكية بدرجة الحرارة والرطوبة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>إضاءة مخفية وإضاءة علاجية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تصميم وتنفيذ حسب المساحات والمتطلبات الخاصة</li>
           </ul>
           <p class="svc-closer">نركز على الجمع بين الجودة التشغيلية والتصميم الراقي لتحقيق تجربة استرخاء متكاملة.</p>
         </div>
@@ -234,14 +240,12 @@
       <!-- 4: Custom spa furniture -->
       <article class="svc-item">
         <div class="svc-item-head">
-          <span class="svc-index">04</span>
           <div class="svc-item-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
               <path d="M3 11v7M21 11v7M3 14h18"/><path d="M5 11V8a2 2 0 012-2h10a2 2 0 012 2v3"/><path d="M7 11V9h10v2"/>
             </svg>
           </div>
           <div class="svc-item-titles">
-            <span class="svc-eyebrow">أثاث السبا المخصص</span>
             <h2>تصنيع أثاث السبا حسب الطلب</h2>
           </div>
         </div>
@@ -249,13 +253,13 @@
           <p>نمتلك خبرة متخصصة في تصميم وتصنيع <strong>أثاث السبا</strong> الاحترافي بما يتوافق مع هوية المشروع ومتطلبات التشغيل اليومية.</p>
           <p>نقوم بتصنيع أسرّة المساج ووحدات العلاج والأثاث المخصص باستخدام خامات عالية الجودة مع خيارات واسعة للألوان والتشطيبات والتفاصيل الفنية.</p>
           <ul class="svc-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أسرّة مساج بتصنيع خاص</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة تدفئة مدمجة داخل الأسرّة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>اختيار الألوان والأقمشة حسب الهوية البصرية</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>وحدات تخزين وأثاث تشغيل خاص بالسبا</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أثاث غرف العلاج والعناية بالبشرة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أثاث الحمام المغربي وغرف البخار</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تنفيذ تصاميم خاصة حسب الطلب</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أسرّة مساج بتصنيع خاص</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة تدفئة مدمجة داخل الأسرّة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>اختيار الألوان والأقمشة حسب الهوية البصرية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>وحدات تخزين وأثاث تشغيل خاص بالسبا</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أثاث غرف العلاج والعناية بالبشرة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أثاث الحمام المغربي وغرف البخار</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تنفيذ تصاميم خاصة حسب الطلب</li>
           </ul>
           <p class="svc-closer">نصنع كل قطعة لتجمع بين الراحة والمتانة والمظهر الفاخر.</p>
         </div>
@@ -264,25 +268,23 @@
       <!-- 5: Heating systems -->
       <article class="svc-item">
         <div class="svc-item-head">
-          <span class="svc-index">05</span>
           <div class="svc-item-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false">
               <path d="M9 3c1.5 2-1.5 3 0 5M13 3c1.5 2-1.5 3 0 5"/><path d="M12 9a5 5 0 015 5 5 5 0 01-10 0 5 5 0 015-5z"/>
             </svg>
           </div>
           <div class="svc-item-titles">
-            <span class="svc-eyebrow">أنظمة التدفئة للحمامات المغربية</span>
             <h2>أنظمة التدفئة المتخصصة للحمامات المغربية</h2>
           </div>
         </div>
         <div class="svc-item-body">
           <p>تعتبر التدفئة أحد أهم عناصر نجاح <strong>الحمام المغربي</strong>، لذلك نقدم أنظمة تدفئة احترافية مصممة خصيصاً لتوفير الراحة الحرارية والمحافظة على كفاءة التشغيل.</p>
           <ul class="svc-features">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تدفئة أسرّة الحمام المغربي</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>التدفئة الأرضية المائية والكهربائية</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>تدفئة الجلسات والمصاطب الرخامية</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>أنظمة تحكم ذكية بدرجات الحرارة</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 6"/></svg>حلول موفرة للطاقة للمشاريع التجارية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تدفئة أسرّة الحمام المغربي</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>التدفئة الأرضية المائية والكهربائية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>تدفئة الجلسات والمصاطب الرخامية</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>أنظمة تحكم ذكية بدرجات الحرارة</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12l5 5L20 6"/></svg>حلول موفرة للطاقة للمشاريع التجارية</li>
           </ul>
           <p class="svc-closer">يتم تصميم كل نظام وفق طبيعة المشروع وحجم الاستخدام لضمان توزيع متجانس للحرارة وأعلى مستويات الراحة للعملاء.</p>
         </div>
@@ -291,20 +293,46 @@
     </section>
 
     <!-- WHY US -->
+    <!-- GALLERY -->
+    <section class="svc-gallery">
+      <div class="svc-gallery-head">
+        <h2>من مشاريعنا المنفَّذة</h2>
+        <p>صور من مواقع نفّذتها لواء كونسبت، بلا تجميل رقمي ولا صور مولَّدة.</p>
+      </div>
+      <div class="svc-gallery-grid">
+        <figure class="svc-shot enters" style="--i:1">
+          <img src="../assets/projects/spa-hammam-room-1600.jpg" srcset="../assets/projects/spa-hammam-room-800.jpg 800w, ../assets/projects/spa-hammam-room-1600.jpg 1600w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 46vw, 23vw" width="1202" height="1600" loading="lazy" decoding="async" alt="غرفة حمام مغربي منفَّذة بدكّة حجرية من الترافرتين وإضاءة مخفية حول القبّة وسقف بألياف ضوئية">
+          <figcaption>غرفة حمّام مغربي: دكّة من الترافرتين وإضاءة مخفية وسقف نجمي.</figcaption>
+        </figure>
+        <figure class="svc-shot enters" style="--i:2">
+          <img src="../assets/projects/spa-corridor-stars-1600.jpg" srcset="../assets/projects/spa-corridor-stars-800.jpg 800w, ../assets/projects/spa-corridor-stars-1600.jpg 1600w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 46vw, 23vw" width="1202" height="1600" loading="lazy" decoding="async" alt="ممر داخلي في مشروع سبا بسقف مقبّب وإضاءة ألياف ضوئية وأرفف حجرية مضاءة تحمل فخّاريات">
+          <figcaption>ممر الخدمات: سقف مقبّب وأرفف حجرية مضاءة.</figcaption>
+        </figure>
+        <figure class="svc-shot enters" style="--i:3">
+          <img src="../assets/projects/spa-entrance-arches-1600.jpg" srcset="../assets/projects/spa-entrance-arches-800.jpg 800w, ../assets/projects/spa-entrance-arches-1600.jpg 1600w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 46vw, 23vw" width="1202" height="1600" loading="lazy" decoding="async" alt="مدخل سبا بعقود مدبّبة وجدران تادلاكت وأبواب خشبية محفورة وإضاءة جدارية دائرية">
+          <figcaption>مدخل وقسم الملبس: عقود وجبس منحوت وأبواب خشبية.</figcaption>
+        </figure>
+        <figure class="svc-shot enters" style="--i:4">
+          <img src="../assets/projects/spa-stone-basin-1600.jpg" srcset="../assets/projects/spa-stone-basin-800.jpg 800w, ../assets/projects/spa-stone-basin-1600.jpg 1600w" sizes="(max-width: 40rem) 92vw, (max-width: 68rem) 46vw, 23vw" width="1202" height="1600" loading="lazy" decoding="async" alt="مغسلة من الحجر الطبيعي المنحوت على جدار ترافرتين مع خلّاطات نحاسية مثبّتة على الجدار">
+          <figcaption>تفصيل: مغسلة حجرية منحوتة وخلّاطات نحاسية.</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="svc-why">
       <div class="svc-why-inner">
-        <h2>لماذا <span class="italic">لواء كونسبت</span> لمشاريع السبا</h2>
+        <h2>لماذا لواء كونسبت لمشاريع السبا</h2>
         <div class="svc-why-grid">
           <div class="svc-why-card">
-            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg>خبرة منذ 2017</h3>
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z"/></svg>خبرة منذ 2017</h3>
             <p>عشرات مشاريع السبا والمنتجعات الصحية المنفذة في الرياض وجدة والدمام بمعايير عالمية.</p>
           </div>
           <div class="svc-why-card">
-            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>عزل وضمانات حقيقية</h3>
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>عزل وضمانات حقيقية</h3>
             <p>أنظمة عزل متعددة الطبقات مقاومة للبخار والرطوبة، مع ضمانات موثّقة على الأعمال الحرجة.</p>
           </div>
           <div class="svc-why-card">
-            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>إشراف هندسي مباشر</h3>
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>إشراف هندسي مباشر</h3>
             <p>متابعة ميدانية يومية تضمن تطابق المُنفَّذ مع التصميم المُعتمد دون أي تنازل عن الجودة.</p>
           </div>
         </div>
@@ -313,42 +341,41 @@
 
     <!-- FAQ -->
     <section class="svc-faq">
-      <h2>أسئلة <span class="italic">شائعة</span></h2>
+      <h2>أسئلة شائعة</h2>
 
       <div class="faq-item">
-        <button class="faq-q" type="button">ما الذي يميز تنفيذكم لغرف البخار والحمامات المغربية؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">ما الذي يميز تنفيذكم لغرف البخار والحمامات المغربية؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">نعتمد على أنظمة عزل متخصصة مقاومة للبخار والرطوبة، مع تنفيذ الأسقف المنحنية وأنظمة تصريف المياه والتهوية المدروسة، لضمان كفاءة التشغيل وطول العمر الافتراضي للمشروع.</div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" type="button">هل تنفذون كهوف الملح للمنتجعات والمراكز الصحية؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">هل تنفذون كهوف الملح للمنتجعات والمراكز الصحية؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">نعم، ننفذ كهوف وغرف الملح الاحترافية بكسوة ملح الهيمالايا الطبيعي وأنظمة توليد ونشر جزيئات الملح (Halogenerator) وأنظمة التحكم بالرطوبة ودرجة الحرارة، للمنتجعات والمراكز التجارية.</div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" type="button">هل تصنّعون أثاث السبا حسب الطلب؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">هل تصنّعون أثاث السبا حسب الطلب؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">نعم، نصمم ونصنّع أسرّة المساج ووحدات العلاج وأثاث السبا المخصص بخامات عالية الجودة، مع أنظمة تدفئة مدمجة وخيارات واسعة للألوان والتشطيبات بما يتوافق مع الهوية البصرية للمشروع.</div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" type="button">في أي مدن تنفذون مشاريع السبا؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">في أي مدن تنفذون مشاريع السبا؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">ننفذ مشاريع السبا في الرياض وجدة والدمام وكامل مدن المملكة العربية السعودية.</div></div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q" type="button">كيف أحصل على عرض سعر لمشروع سبا؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <button class="faq-q" type="button">كيف أحصل على عرض سعر لمشروع سبا؟<span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></button>
         <div class="faq-a"><div class="faq-a-inner">تواصل معنا عبر الواتساب على 0544668836 أو عبر نموذج الموقع، وسيقوم فريقنا بدراسة متطلبات مشروعك وتقديم عرض سعر مخصص ومجاني خلال 24 ساعة.</div></div>
       </div>
     </section>
 
     <!-- CTA -->
     <section class="svc-cta">
-      <span class="svc-kicker">ابدأ مشروعك</span>
-      <h2>جاهزون لتنفيذ <span class="italic">سبا أحلامك</span></h2>
-      <p>شاركنا فكرتك، وسيتولى فريق لواء كونسبت ترجمتها إلى مرفق سبا استثنائي — من العزل والتأسيس حتى التشطيب وتسليم المفتاح.</p>
+      <h2>جاهزون لتنفيذ سبا أحلامك</h2>
+      <p>شاركنا فكرتك، وسيتولى فريق لواء كونسبت ترجمتها إلى مرفق سبا استثنائي، من العزل والتأسيس حتى التشطيب وتسليم المفتاح.</p>
       <a href="https://wa.me/966544668836?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D8%B3%D8%A8%D8%A7" class="btn btn-primary" target="_blank" rel="noopener">
         احصل على استشارة مجانية عبر واتساب
-        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
     </section>
 
@@ -356,7 +383,7 @@
     <section class="svc-related">
       <h2>اقرأ المزيد عن السبا</h2>
       <div class="svc-related-grid">
-        <a href="../blog/tanfeeth-spa-fakher.html" class="svc-related-card"><span class="rc-cat">سبا</span><span class="rc-t">تنفيذ سبا فاخر — الدليل الكامل</span></a>
+        <a href="../blog/tanfeeth-spa-fakher.html" class="svc-related-card"><span class="rc-cat">سبا</span><span class="rc-t">تنفيذ سبا فاخر، الدليل الكامل</span></a>
         <a href="../blog/tanfeeth-kahf-melh.html" class="svc-related-card"><span class="rc-cat">كهوف الملح</span><span class="rc-t">تنفيذ كهف ملح علاجي</span></a>
         <a href="../blog/tasmim-spa-hammam.html" class="svc-related-card"><span class="rc-cat">حمام مغربي</span><span class="rc-t">تصميم السبا والحمامات المغربية</span></a>
       </div>
@@ -372,7 +399,7 @@
         <a href="spa-makkah.html" class="svc-related-card"><span class="rc-cat">مكة المكرمة</span><span class="rc-t">تنفيذ السبا في مكة المكرمة</span></a>
         <a href="spa-madinah.html" class="svc-related-card"><span class="rc-cat">المدينة المنورة</span><span class="rc-t">تنفيذ السبا في المدينة المنورة</span></a>
       </div>
-      <p style="margin-top:22px"><a href="areas.html" style="color:var(--accent-dark);font-weight:700">كل مناطق الخدمة ←</a></p>
+      <p><a href="areas.html" class="emph">كل مناطق الخدمة ←</a></p>
     </section>
 
     <section class="svc-related svc-spazones-section">
@@ -388,34 +415,39 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-grid">
-      <div class="foot-brand">
-        <img src="../assets/logo.svg" alt="Liwa Concept Design" />
-        <p>علامة تجارية ضمن مجموعة غرين زون · تأسست 2017</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="foot-brand">
+          <img class="wordmark-img" src="../assets/logo.svg" alt="لواء كونسبت" width="104" height="34" />
+          <p>علامة تجارية ضمن مجموعة غرين زون، تأسست <span class="num">2017</span>.</p>
+        </div>
+        <div class="foot-cols">
+          <div class="foot-col">
+            <span class="foot-h">روابط</span>
+            <a href="../index.html#about">من نحن</a>
+            <a href="../index.html#expertise">تخصصنا</a>
+            <a href="../services/areas.html">مناطق الخدمة</a>
+            <a href="../index.html#method">منهجيتنا</a>
+            <a href="../blog.html">المدونة</a>
+            <a href="../index.html#contact">تواصل</a>
+          </div>
+          <div class="foot-col">
+            <span class="foot-h">تواصل</span>
+            <a href="https://wa.me/966544668836" target="_blank" rel="noopener" class="num ltr">0544668836</a>
+            <a href="mailto:info@liwa1.com" class="ltr">info@liwa1.com</a>
+            <a href="https://www.instagram.com/liwa.ksa" target="_blank" rel="noopener" class="ltr">@liwa.ksa</a>
+            <span>الرياض، المملكة العربية السعودية</span>
+          </div>
+        </div>
       </div>
-      <div class="foot-cols">
-        <div class="foot-col">
-          <span class="foot-h">روابط</span>
-          <a href="../index.html#about">من نحن</a>
-          <a href="../index.html#expertise">تخصصنا</a>
-          <a href="../blog.html">المدونة</a>
-          <a href="../index.html#contact">تواصل</a>
-        </div>
-        <div class="foot-col">
-          <span class="foot-h">تواصل</span>
-          <a href="https://wa.me/966544668836" target="_blank" rel="noopener" dir="ltr">0544668836</a>
-          <a href="mailto:info@liwa1.com">info@liwa1.com</a>
-          <a href="https://www.instagram.com/liwa.ksa" target="_blank" rel="noopener" dir="ltr">@liwa.ksa</a>
-        </div>
+      <div class="foot-legal">
+        <span>&copy; <span id="year" class="num"></span> Liwa Concept Design</span>
+        <span>جميع الحقوق محفوظة.</span>
       </div>
     </div>
-    <div class="foot-bottom"><span>© <span id="year"></span> Liwa Concept Design — جميع الحقوق محفوظة</span></div>
   </footer>
 
-  <a href="https://wa.me/966544668836?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9" target="_blank" rel="noopener" class="wa-float" aria-label="استشارة مجانية عبر واتساب">
-    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.5 8.5 3.5 15.4c0 2.5.7 4.8 1.9 6.8L3 29l7-1.8a13 13 0 0 0 6 1.5c7 0 12.5-5.5 12.5-12.4S23 3 16 3z"/></svg>
-    <span class="wa-pulse"></span>
-  </a>
+  
 
   <script>
     // header scroll + mobile menu
@@ -433,5 +465,11 @@
     });
   </script>
   <script src="../services.js"></script>
+<a href="https://wa.me/966544668836?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9" target="_blank" rel="noopener" class="wa-float" aria-label="استشارة عبر واتساب">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.17c-.25.69-1.45 1.32-1.99 1.37-.53.05-1.03.24-3.46-.72-2.91-1.15-4.76-4.15-4.9-4.35-.14-.19-1.17-1.56-1.17-2.97s.74-2.11 1-2.4c.26-.29.57-.36.76-.36.19 0 .38 0 .55.01.18.01.41-.07.65.49.24.58.81 2 .88 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.29-.12.57.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.09 1.68.79 1.96.94.29.14.48.21.55.33.07.12.07.69-.18 1.38Z"/></svg>
+    <span>استشارة عبر واتساب</span>
+  </a>
+  <script src="../i18n.js"></script>
+  <script src="../script.js"></script>
 </body>
 </html>

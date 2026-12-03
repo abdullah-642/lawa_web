@@ -1,0 +1,45 @@
+import Link from "next/link";
+import blogJson from "@/content/blog.json";
+import { PageShell } from "@/components/page-shell";
+import { page, clean } from "@/lib/pages";
+import { metaFrom } from "@/lib/meta";
+
+type Card = { href: string; title: string; cat: string; excerpt: string; meta: string };
+type Section = { title: string; lead: string; cards: Card[] };
+const SECTIONS = blogJson as unknown as Section[];
+
+export async function generateMetadata() {
+  const p = page("blog.html");
+  return p ? metaFrom(p) : {};
+}
+
+export default function BlogIndex() {
+  const p = page("blog.html")!;
+  return (
+    <PageShell p={p} crumbs={[{ href: "/", label: "الرئيسية" }, { href: "/blog", label: "المدونة" }]}>
+      {SECTIONS.map((s, i) => (
+        <section key={i} className={"section" + (i % 2 ? " band" : "")} aria-labelledby={`bs-${i}`}>
+          <div className="shell">
+            <header className="sec-head reveal">
+              <h2 id={`bs-${i}`}>{s.title}</h2>
+              {s.lead ? <p>{s.lead}</p> : null}
+            </header>
+
+            <ul className="post-grid">
+              {s.cards.map((c, j) => (
+                <li key={c.href} className="reveal" style={{ "--i": j % 3 } as React.CSSProperties}>
+                  <Link href={clean(c.href)} className="post-card">
+                    {c.cat ? <span className="post-cat">{c.cat}</span> : null}
+                    <h3 className="post-title">{c.title}</h3>
+                    {c.excerpt ? <p className="post-excerpt">{c.excerpt}</p> : null}
+                    {c.meta ? <span className="post-meta">{c.meta}</span> : null}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ))}
+    </PageShell>
+  );
+}

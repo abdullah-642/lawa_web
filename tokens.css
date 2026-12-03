@@ -1,0 +1,147 @@
+/* Liwa Concept — design tokens. The only place a colour or a face is named.
+ *
+ * Theme: Jade, in two modes. The official surface is LIGHT: a near-white with a
+ * green cast, blocks of real mass, and one deep jade that carries every signal.
+ * Dark is a mode the reader chooses with the button in the bar, never the OS:
+ * it is the same system at the other end of the lightness scale.
+ * The wordmark stays the serif it is; nothing else on the site is a serif.
+ *
+ * Measured in sRGB against WCAG 2.1, never judged by eye.
+ *   LIGHT  ink 16.54 · ink-2 9.52 · muted 6.21 · jade 5.95 on the surface
+ *          on the raised block: ink 14.08 · ink-2 8.11 · muted 5.29 · jade 5.06
+ *          the surface drawn on a jade fill 8.89
+ *   DARK   ink 17.79 · ink-2 13.15 · muted 7.61 · jade 11.68 on the surface
+ *          on the raised block: ink 13.28 · ink-2 9.81 · muted 5.68 · jade 8.72
+ *          the surface drawn on a jade fill 9.59
+ */
+
+:root {
+  /* ---------- space (4px scale) ---------- */
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px;
+  --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px;
+  --space-3xl: 96px; --space-4xl: 144px;
+
+  /* ---------- type scale ----------
+   * Arabic-corrected: body 17px, not 16. The display runs hard, because the
+   * page's richness is scale and mass, never more words. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;      /* 17px — body */
+  --text-lg: 1.1875rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.375rem;
+  --text-display:   clamp(2.5rem, 4.6vw + 0.8rem, 5.5rem);
+  --text-display-s: clamp(2.125rem, 3.4vw + 0.9rem, 4rem);
+  --text-section:   clamp(2rem, 3vw + 0.85rem, 3.75rem);
+  --text-title:     clamp(1.25rem, 0.7vw + 1rem, 1.625rem);
+  --text-lead:      clamp(1.125rem, 0.5vw + 1rem, 1.5rem);
+  --text-numeral:   clamp(2.5rem, 3.4vw + 0.6rem, 4rem);
+
+  /* ---------- leading & tracking ----------
+   * A modern grotesque is set tight and tracked in; Arabic takes neither.
+   * Tracking severs the cursive joins, and Readex Pro needs more leading
+   * than the Latin ever asks for. */
+  --tracking-display: 0;
+  --tracking-display-latin: -0.03em;
+  --tracking-label: 0;
+  --leading-display: 1.22;
+  --leading-display-latin: 0.96;
+  --leading-section: 1.2;
+  --leading-title: 1.35;
+  --leading-body: 1.8;
+  --leading-prose: 1.85;
+
+  /* ---------- the surface: LIGHT, the official mode ---------- */
+  --color-paper:   oklch(98.5% 0.004 160);  /* #f8fbf9 */
+  --color-paper-2: oklch(96% 0.007 162);    /* #eef3f0 */
+  --color-paper-3: oklch(93% 0.010 163);    /* #e2eae6 — the raised block */
+
+  /* ---------- the ink ---------- */
+  --color-ink:   oklch(22% 0.014 162);      /* 16.54:1 */
+  --color-ink-2: oklch(38% 0.016 162);      /*  9.52:1 */
+  --color-muted: oklch(48% 0.018 162);      /*  6.21:1 */
+
+  --color-rule:   oklch(88% 0.012 163);
+  --color-rule-2: oklch(93% 0.008 163);
+
+  /* ---------- jade, the one saturated colour ---------- */
+  --color-accent:      oklch(47% 0.128 162);   /* #007044 — 5.95:1, text-safe */
+  --color-accent-dim:  oklch(39.5% 0.112 162); /*  8.28:1 */
+  --color-accent-fill: oklch(38% 0.105 162);   /* a block fill, the surface on it 8.89:1 */
+  --color-accent-ink:  oklch(98.5% 0.004 160); /* the surface, drawn on a jade fill */
+  --color-focus:       oklch(47% 0.128 162);
+
+  /* the scrim a caption sits on, over a photograph */
+  /* a caption over a photograph: the scrim is dark and the ink on it light
+     in BOTH modes, because the photograph underneath does not change. */
+  --color-scrim: oklch(22% 0.014 162 / 0.86);
+  --color-ink-on-photo: oklch(98.5% 0.004 160);
+
+  --color-error:   oklch(48% 0.170 27);     /* 6.09:1 on the light surface */
+  --color-success: oklch(47% 0.128 162);
+
+  /* ---------- faces ----------
+   * Space Grotesk carries the Latin display and has no Arabic; Readex Pro
+   * carries every Arabic glyph and the body in both scripts. The serif lives
+   * in the wordmark and nowhere else. */
+  --font-display: "Space Grotesk", "Readex Pro", ui-sans-serif, sans-serif;
+  --font-display-ar: "Readex Pro", "Space Grotesk", ui-sans-serif, sans-serif;
+  --font-body: "Readex Pro", "IBM Plex Sans Arabic", ui-sans-serif, sans-serif;
+  --display-weight: 700;
+  --display-weight-ar: 600;
+
+  /* ---------- motion: the page answers the scroll and the pointer ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 140ms; --dur-short: 260ms; --dur-long: 620ms;
+  --stagger: 70ms;
+
+  /* ---------- canvas ---------- */
+  --container: 1440px; --gutter: 56px; --gap-columns: 20px;
+  --section-gap-s: 120px; --section-gap: 160px; --section-gap-l: 200px;
+
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200;
+  --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* ---------- surfaces: blocks with mass, one radius per level ---------- */
+  --radius-block: 18px;
+  --radius-inner: 10px;
+  --radius-pill: 999px;
+  --rule-hair: 1px; --rule-heavy: 2px;
+  --shadow-card: none;         /* depth is lightness, never a drop shadow */
+
+  --measure-prose: 68ch;       /* Arabic words are shorter: 50–80ch, not 45–75 */
+  --measure-lead: 46ch;
+}
+
+/* =====================================================================
+   DARK — the mode the reader chooses. Only the colours move; every scale,
+   face, radius and duration above is shared, so one system serves both.
+   It is never set from the OS: the official surface is light, and the bar's
+   button is the only way here.
+   ===================================================================== */
+:root[data-theme="dark"] {
+  --color-paper:   oklch(17% 0.010 162);    /* #0c110e */
+  --color-paper-2: oklch(22.5% 0.014 163);  /* #161e1a */
+  --color-paper-3: oklch(28.5% 0.018 164);  /* #222d28 */
+
+  --color-ink:   oklch(97.5% 0.006 160);    /* 17.79:1 */
+  --color-ink-2: oklch(87.5% 0.012 160);    /* 13.15:1 */
+  --color-muted: oklch(71.5% 0.018 160);    /*  7.61:1 */
+
+  --color-rule:   oklch(33% 0.020 164);
+  --color-rule-2: oklch(26% 0.016 164);
+
+  --color-accent:      oklch(82% 0.165 162);   /* #3be4a3 — 11.68:1 */
+  --color-accent-dim:  oklch(70% 0.150 162);   /*  7.64:1 */
+  --color-accent-fill: oklch(76% 0.175 160);   /*  9.59:1 */
+  --color-accent-ink:  oklch(17% 0.010 162);
+  --color-focus:       oklch(82% 0.165 162);
+
+  --color-scrim: oklch(17% 0.010 162 / 0.92);
+  --color-ink-on-photo: oklch(97.5% 0.006 160);
+
+  --color-error:   oklch(72% 0.17 27);
+  --color-success: oklch(82% 0.165 162);
+}
