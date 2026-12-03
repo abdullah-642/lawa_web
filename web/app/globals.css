@@ -387,6 +387,22 @@ img, svg, video { display: block; max-width: 100%; }
 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-block-start: 2rem; }
 
+/* ── الواجهة متوسّطة ───────────────────────────────────────────
+   خلفية الواجهة متناظرة تماماً حول الشعار: كاونتر في المنتصف وعلم
+   على كل جانب. والنصّ المحاذى لحافّة السطر كان يقع خارج هذا المحور،
+   فيقرأ كأنه نُزّل على صورة لم تُصنع له. التوسيط هنا تابع للصورة لا
+   ذوق عام: الواجهة وحدها متوسّطة، وبقيّة الصفحة تبقى على محاذاتها.
+   الحدّ على العرض يمنع السطر من الامتداد إلى الحافّتين، وهو ما يُبقي
+   كتلة النصّ عموداً واحداً فوق الكاونتر. */
+.hero-body { text-align: center; }
+.hero-kicker,
+.hero-title,
+.hero-sub { margin-inline: auto; }
+.hero-title { max-inline-size: 18ch; }
+.hero-sub { max-inline-size: 46ch; }
+.hero-actions { justify-content: center; }
+[dir="ltr"] .hero-title { max-inline-size: 22ch; }
+
 .media-note {
   position: absolute; inset-block-start: 50%; inset-inline-start: var(--gutter);
   font-size: 0.72rem; color: #121110;

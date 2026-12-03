@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import indexJson from "@/content/en-blog.index.json";
+import { enArticlePaths } from "@/lib/pages";
 import { NAV_EN, FOOT_EN } from "@/lib/nav";
 import { BRAND } from "@/lib/site";
 
@@ -45,6 +46,11 @@ export default function EnBlogIndex() {
                 </li>
               </ol>
             </nav>
+            {/* Derived from the articles actually built, never a hand-typed
+                number: add one and the count moves on the next build. */}
+            <p className="page-kicker">
+              {enArticlePaths.length === 1 ? "1 article published" : `${enArticlePaths.length} articles published`}
+            </p>
             <h1 className="page-title">Journal</h1>
           </div>
         </header>

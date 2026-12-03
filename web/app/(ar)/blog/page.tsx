@@ -1,7 +1,7 @@
 import Link from "next/link";
 import blogJson from "@/content/blog.json";
 import { PageShell } from "@/components/page-shell";
-import { page, clean } from "@/lib/pages";
+import { articlePaths, page, clean } from "@/lib/pages";
 import { metaFrom } from "@/lib/meta";
 
 type Card = { href: string; title: string; cat: string; excerpt: string; meta: string };
@@ -13,10 +13,25 @@ export async function generateMetadata() {
   return p ? metaFrom(p) : {};
 }
 
+/* العدد يُشتقّ من المقالات المبنيّة فعلاً، لا من رقم مكتوب بيد.
+   أي مقالة تُضاف إلى content/pages.json تدخل articlePaths، فيتحرّك
+   الرقم من تلقائه في البناء التالي — ولا يمكن أن يَعِد برقم لا يقابله
+   مقال موجود. والعدّ عربي سليم: المفرد والمثنّى وجمع القلّة والكثرة. */
+function counted(n: number) {
+  if (n === 1) return "مقالة واحدة منشورة";
+  if (n === 2) return "مقالتان منشورتان";
+  if (n <= 10) return `${n} مقالات منشورة`;
+  return `${n} مقالة منشورة`;
+}
+
 export default function BlogIndex() {
   const p = page("blog.html")!;
   return (
-    <PageShell p={p} crumbs={[{ href: "/", label: "الرئيسية" }, { href: "/blog", label: "المدونة" }]}>
+    <PageShell
+      p={p}
+      kicker={counted(articlePaths.length)}
+      crumbs={[{ href: "/", label: "الرئيسية" }, { href: "/blog", label: "المدونة" }]}
+    >
       {SECTIONS.map((s, i) => (
         <section key={i} className={"section" + (i % 2 ? " band" : "")} aria-labelledby={`bs-${i}`}>
           <div className="shell">
