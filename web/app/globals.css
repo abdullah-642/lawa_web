@@ -257,9 +257,15 @@ img, svg, video { display: block; max-width: 100%; }
 :root[data-theme="dark"] .wordmark img,
 .mast:not(.is-lifted) .wordmark img { filter: brightness(0) invert(1); }
 
-.mast-nav { display: flex; gap: clamp(0.9rem, 2vw, 1.8rem); }
+/* سبعة عناوين عربية وزرّ ومفتاحان داخل صدفة 1280: القياس أعطى 1245px
+   احتياجاً مقابل 1168px متاحة، فانكسر كل عنوان سطرين داخل نفسه. العلاج
+   ضغط الفجوة والحجم والحشوة معاً، ومنع الالتفاف نهائياً — عنوان قائمة
+   لا يُكسر سطرين أبداً — ثم تسليم الشريط للدرج تحت 1280 بدل عصره. */
+.mast-nav { display: flex; gap: clamp(0.7rem, 1.45vw, 1.5rem); }
 .mast-nav a {
-  font-size: 0.95rem; padding: 0.4rem 0;
+  font-size: clamp(0.86rem, 0.55vw + 0.42rem, 0.95rem);
+  white-space: nowrap;
+  padding: 0.4rem 0;
   border-block-end: 1px solid transparent;
 }
 .mast-nav a:hover, .mast-nav a:focus-visible { border-block-end-color: var(--accent); }
@@ -279,7 +285,7 @@ img, svg, video { display: block; max-width: 100%; }
 .mast:not(.is-lifted) .mast-nav {
   background: var(--scrim-nav);
   border-radius: var(--radius-pill);
-  padding-inline: 1.5rem;
+  padding-inline: clamp(0.9rem, 1.4vw, 1.5rem);
   padding-block: 0.3rem;
 }
 .mast:not(.is-lifted) .theme-toggle,
@@ -500,14 +506,22 @@ img, svg, video { display: block; max-width: 100%; }
   .drawer, .drawer-scrim { transition: none; }
 }
 
-@media (max-width: 64rem) {
+/* الحد صار 1280 لا 1024: بينهما يقع اللابتوب الصغير والآيباد العرضي،
+   وكان الشريط يُعصر فيهما. الدرج أنظف من قائمة مكسورة. */
+@media (max-width: 79.9375rem) {
   .mast-nav { display: none; }
   .menu-btn { display: grid; }
   .mast-cta { display: none; }              /* the drawer carries the action */
   .mast.is-hidden { transform: translateY(0); }
   .mast-inner { min-block-size: 68px; }
 }
-@media (min-width: 64.0625rem) {
+/* اللوح الرقمي ليس هاتفاً: فيه متّسع لزرّ الحجز في الشريط نفسه،
+   فلا يُدفن الإجراء الأول داخل الدرج، ويرتفع الشريط قليلاً. */
+@media (min-width: 48rem) and (max-width: 79.9375rem) {
+  .mast-cta { display: inline-flex; }
+  .mast-inner { min-block-size: 80px; }
+}
+@media (min-width: 80rem) {
   .drawer-root { display: none; }
 }
 
