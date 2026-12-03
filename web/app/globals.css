@@ -197,16 +197,33 @@ img, svg, video { display: block; max-width: 100%; }
 
 /* ── buttons ──────────────────────────────────────────────── */
 
+/* زرّ لا ينكسر سطرين ولا يتقلّص: القياس أظهر زرّ الشريط 79px ارتفاعاً
+   مقابل 44px لجيرانه، لأن flex قلّصه حتى التفّت تسميته فصار بيضة.
+   nowrap وflex-shrink:0 يمنعان ذلك، والقائمة هي من يتقلّص بدلاً منه. */
 .btn {
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  padding: 0.7rem 1.4rem;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding-block: 0.62rem;
+  padding-inline: clamp(1rem, 1.5vw, 1.4rem);
   border: 1px solid transparent;
   border-radius: var(--radius-pill);
-  font-size: 0.95rem; font-weight: 500;
+  font-size: clamp(0.88rem, 0.45vw + 0.52rem, 0.95rem);
+  font-weight: 500; line-height: 1.5;
+  max-inline-size: 100%;
   cursor: pointer; position: relative; overflow: hidden;
   isolation: isolate;
 }
-.btn-lg { padding: 0.95rem 1.9rem; font-size: 1.02rem; }
+/* المنع من الالتفاف للشريط والهيرو وحدهما: هناك الزرّ قياسي قصير
+   وجاره يضغطه. أما زرّ طويل داخل المحتوى — «Send the concept on
+   WhatsApp» — فالالتفاف أصحّ له من طفح خارج الصندوق. */
+.mast-actions .btn, .hero-actions .btn, .fabs .btn {
+  white-space: nowrap; flex-shrink: 0;
+}
+
+.btn-lg {
+  padding-block: 0.82rem;
+  padding-inline: clamp(1.25rem, 2vw, 1.9rem);
+  font-size: clamp(0.95rem, 0.5vw + 0.56rem, 1.02rem);
+}
 
 /* the fill arrives from the inline start — 250ms */
 .btn::before {
@@ -244,9 +261,12 @@ img, svg, video { display: block; max-width: 100%; }
   border-block-end: 1px solid var(--line);
 }
 
+/* مفاتيح الشريط كلها على ارتفاع واحد: كان الزرّ 79 والقائمة 51
+   والمفتاحان 44، فبدا الشريط غير متناسق. --ctl يوحّدها. */
 .mast-inner {
-  display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.5rem);
-  min-block-size: 92px;
+  display: flex; align-items: center; gap: clamp(0.9rem, 2.4vw, 2.25rem);
+  min-block-size: 88px;
+  --ctl: 44px;
 }
 .wordmark { flex-shrink: 0; display: block; }
 .wordmark img { inline-size: clamp(104px, 10vw, 132px); block-size: auto; }
@@ -261,7 +281,13 @@ img, svg, video { display: block; max-width: 100%; }
    احتياجاً مقابل 1168px متاحة، فانكسر كل عنوان سطرين داخل نفسه. العلاج
    ضغط الفجوة والحجم والحشوة معاً، ومنع الالتفاف نهائياً — عنوان قائمة
    لا يُكسر سطرين أبداً — ثم تسليم الشريط للدرج تحت 1280 بدل عصره. */
-.mast-nav { display: flex; gap: clamp(0.7rem, 1.45vw, 1.5rem); }
+.mast-nav {
+  display: flex; align-items: center;
+  gap: clamp(0.7rem, 1.45vw, 1.5rem);
+  min-inline-size: 0;
+  /* نفس ارتفاع بقية المفاتيح حتى حين لا يلبس الحجاب الداكن */
+  block-size: var(--ctl);
+}
 .mast-nav a {
   font-size: clamp(0.86rem, 0.55vw + 0.42rem, 0.95rem);
   white-space: nowrap;
@@ -273,9 +299,10 @@ img, svg, video { display: block; max-width: 100%; }
 /* the push lives here, not on .mast-nav: the nav is display:none on a phone
    and takes its auto margin with it, which left the controls beside the logo */
 .mast-actions {
-  display: flex; align-items: center; gap: 0.75rem;
-  margin-inline-start: auto;
+  display: flex; align-items: center; gap: 0.6rem;
+  margin-inline-start: auto; flex-shrink: 0;
 }
+.mast-cta { block-size: var(--ctl); padding-block: 0; }
 
 /* before the header lifts it sits over the hero media, so its text
    rides a 58% pill — 6.07 against a blown-white frame */
@@ -286,7 +313,6 @@ img, svg, video { display: block; max-width: 100%; }
   background: var(--scrim-nav);
   border-radius: var(--radius-pill);
   padding-inline: clamp(0.9rem, 1.4vw, 1.5rem);
-  padding-block: 0.3rem;
 }
 .mast:not(.is-lifted) .theme-toggle,
 .mast:not(.is-lifted) .lang-toggle {
@@ -295,7 +321,7 @@ img, svg, video { display: block; max-width: 100%; }
 
 .theme-toggle,
 .lang-toggle {
-  inline-size: 44px; block-size: 44px;
+  inline-size: var(--ctl, 44px); block-size: var(--ctl, 44px);
   display: grid; place-items: center;
   border: 1px solid var(--line-strong);
   border-radius: var(--radius-pill);
@@ -349,7 +375,7 @@ img, svg, video { display: block; max-width: 100%; }
    قطّ — قيست الفجوة 19.2px ولم تَسلُب — فالعلّة حبر لا تخطيط، وعلاجها
    مساحة داخلية في السطر نفسه، لا هامش أكبر وحده. */
 .hero-title {
-  font-size: clamp(2.6rem, 7vw, 6.5rem);
+  font-size: clamp(2.5rem, 5.4vw, 5.25rem);
   font-weight: 300; margin-block: 0.6rem 1.6rem;
   line-height: 1.26;
   display: grid; gap: 0.08em;
@@ -519,7 +545,7 @@ img, svg, video { display: block; max-width: 100%; }
    فلا يُدفن الإجراء الأول داخل الدرج، ويرتفع الشريط قليلاً. */
 @media (min-width: 48rem) and (max-width: 79.9375rem) {
   .mast-cta { display: inline-flex; }
-  .mast-inner { min-block-size: 80px; }
+  .mast-inner { min-block-size: 76px; --ctl: 42px; }
 }
 @media (min-width: 80rem) {
   .drawer-root { display: none; }
@@ -543,7 +569,7 @@ img, svg, video { display: block; max-width: 100%; }
 
 .sec-head { max-inline-size: 60ch; margin-block-end: clamp(2.25rem, 5vw, 3.5rem); }
 .sec-head h2 {
-  font-size: clamp(1.75rem, 4vw, 2.9rem);
+  font-size: clamp(1.6rem, 3.2vw, 2.5rem);
   font-weight: 300; margin-block-end: 0.7rem;
 }
 .sec-head p { color: var(--text-muted); font-size: 1.05rem; }
@@ -701,7 +727,7 @@ img, svg, video { display: block; max-width: 100%; }
 }
 .vision blockquote { margin: 0; max-inline-size: 46ch; }
 .vision p {
-  font-size: clamp(1.35rem, 3.2vw, 2.25rem); font-weight: 300;
+  font-size: clamp(1.3rem, 2.6vw, 2rem); font-weight: 300;
   line-height: 1.55; margin-block-end: 1.25rem;
 }
 .vision footer { color: var(--accent-text); font-size: 0.95rem; }
@@ -810,6 +836,24 @@ img, svg, video { display: block; max-width: 100%; }
 }
 .exp-card.is-textonly .exp-body { padding-block: 2rem; }
 
+/* ── ٥٠٤ ───────────────────────────────────────── */
+
+.nf-grid {
+  display: grid; gap: 0.75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+.nf-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.25rem;
+  min-block-size: 64px; display: flex; align-items: center;
+  transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease);
+}
+.nf-card:hover, .nf-card:focus-visible {
+  border-color: var(--accent); background: var(--surface);
+}
+.nf-actions { margin-block-start: 2rem; }
+
 /* ══ inner pages ══════════════════════════════════════════ */
 
 .page-head {
@@ -818,7 +862,7 @@ img, svg, video { display: block; max-width: 100%; }
 }
 .page-kicker { color: var(--accent-text); font-size: 0.9rem; margin-block-end: 0.6rem; }
 .page-title {
-  font-size: clamp(1.9rem, 5vw, 3.6rem); font-weight: 300;
+  font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 300;
   max-inline-size: 22ch;
 }
 
@@ -833,7 +877,7 @@ img, svg, video { display: block; max-width: 100%; }
 .crumbs a:hover, .crumbs a:focus-visible { color: var(--accent-text); }
 
 .prose-h2 {
-  font-size: clamp(1.4rem, 3vw, 2.1rem); font-weight: 300;
+  font-size: clamp(1.35rem, 2.4vw, 1.9rem); font-weight: 300;
   margin-block-end: 1.1rem;
 }
 .prose-intro .lead { font-size: 1.14rem; }
@@ -1183,7 +1227,7 @@ img, svg, video { display: block; max-width: 100%; }
 }
 #curtain.is-lifting { transform: translateY(-100%); }
 #curtain-pct {
-  font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 300;
+  font-size: clamp(2.25rem, 6vw, 4rem); font-weight: 300;
   color: var(--text-muted);
   font-variant-numeric: lining-nums tabular-nums;
 }

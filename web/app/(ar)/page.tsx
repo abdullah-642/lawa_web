@@ -25,6 +25,8 @@ export default function Home() {
         nav={NAV_AR}
         cta={{ href: "#contact", label: "احجز استشارتك" }}
         wordmarkAlt={BRAND.nameAr}
+        /* الرئيسية وحدها تضع الشريط فوق وسائط داكنة */
+        overMedia
       />
 
       <main id="main">

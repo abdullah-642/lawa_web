@@ -15,6 +15,7 @@ export function SiteHeader({
   wordmarkAlt,
   menuLabel = "القائمة",
   en = false,
+  overMedia = false,
 }: {
   nav: NavItem[];
   cta: { href: string; label: string };
@@ -22,6 +23,10 @@ export function SiteHeader({
   wordmarkAlt: string;
   menuLabel?: string;
   en?: boolean;
+  /* هل يعلو الشريطُ وسائطَ هيرو داكنة في أعلى الصفحة؟ الرئيسيتان
+     وحدهما كذلك. ما عداهما يبدأ مرفوعاً: بدون هذا كان الشعار يُقلب
+     أبيض فوق ورق فاتح فيختفي، وتلبس القائمة حجاباً داكناً بلا سبب. */
+  overMedia?: boolean;
 }) {
   /* the header is shared by both documents; every name it exposes to a screen
      reader has to be in the language of the page it is rendered on. */
@@ -29,7 +34,7 @@ export function SiteHeader({
     ? { main: "Main navigation", mobile: "Mobile navigation", close: "Close menu" }
     : { main: "التنقل الرئيسي", mobile: "التنقل على الجوال", close: "إغلاق القائمة" };
   const [hidden, setHidden] = useState(false);
-  const [lifted, setLifted] = useState(false);
+  const [lifted, setLifted] = useState(!overMedia);
   const [open, setOpen] = useState(false);
   const last = useRef(0);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -39,14 +44,14 @@ export function SiteHeader({
   useEffect(() => {
     const onScroll = () => {
       const y = window.scrollY;
-      setLifted(y > 24);
+      setLifted(!overMedia || y > 24);
       setHidden(y > 160 && y > last.current);
       last.current = y;
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  }, [overMedia]);
 
   const close = useCallback(() => {
     setOpen(false);

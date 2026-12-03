@@ -44,6 +44,8 @@ export default function EnHome() {
         cta={{ href: "#contact", label: "Book a consultation" }}
         home="/en"
         wordmarkAlt={BRAND.nameEn}
+        /* الرئيسية وحدها تضع الشريط فوق وسائط داكنة */
+        overMedia
         menuLabel="Menu"
       />
 
