@@ -1,0 +1,1627 @@
+[
+ {
+  "loc": "https://www.liwa1.com/",
+  "lastmod": "2026-05-22",
+  "changefreq": "weekly",
+  "priority": "1.0",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/blog",
+  "lastmod": "2026-05-22",
+  "changefreq": "weekly",
+  "priority": "0.9",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa",
+  "lastmod": "2026-06-19",
+  "changefreq": "monthly",
+  "priority": "0.95",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/services/spa"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en/services/spa"
+   ],
+   [
+    "x-default",
+    "https://www.liwa1.com/services/spa"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/services/restaurants",
+  "lastmod": "2026-06-19",
+  "changefreq": "monthly",
+  "priority": "0.9",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/services/restaurants"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en/services/restaurants"
+   ],
+   [
+    "x-default",
+    "https://www.liwa1.com/services/restaurants"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/services/offices",
+  "lastmod": "2026-06-19",
+  "changefreq": "monthly",
+  "priority": "0.9",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/services/offices"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en/services/offices"
+   ],
+   [
+    "x-default",
+    "https://www.liwa1.com/services/offices"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/services/residential",
+  "lastmod": "2026-06-19",
+  "changefreq": "monthly",
+  "priority": "0.9",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/services/residential"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en/services/residential"
+   ],
+   [
+    "x-default",
+    "https://www.liwa1.com/services/residential"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/en/services/spa",
+  "lastmod": "2026-06-19",
+  "changefreq": "monthly",
+  "priority": "0.85",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/services/spa"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en/services/spa"
+   ],
+   [
+    "x-default",
+    "https://www.liwa1.com/services/spa"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/en/services/restaurants",
+  "lastmod": "2026-06-19",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/services/restaurants"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en/services/restaurants"
+   ],
+   [
+    "x-default",
+    "https://www.liwa1.com/services/restaurants"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/en/services/offices",
+  "lastmod": "2026-06-19",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/services/offices"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en/services/offices"
+   ],
+   [
+    "x-default",
+    "https://www.liwa1.com/services/offices"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/en/services/residential",
+  "lastmod": "2026-06-19",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": [
+   [
+    "ar",
+    "https://www.liwa1.com/services/residential"
+   ],
+   [
+    "en",
+    "https://www.liwa1.com/en/services/residential"
+   ],
+   [
+    "x-default",
+    "https://www.liwa1.com/services/residential"
+   ]
+  ]
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/anwa-kohuf-melh",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/decor-fonduki-fakher",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/decor-matam-cafe",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/decor-villa-sakani",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/ekhtilaf-spa-tradition-modern",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/ekhtiyar-mawqe-salon",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/ekhtiyar-mqawl-salon",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/fawayd-spa-tahder",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/ghorfat-egtema-tnfeeth",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/isbtoqbal-maktab-fakher",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/maktab-mudeer-tanfeethi",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/mqawel-mqawlat-decor",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.95",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/mqawl-decor-riyadh",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/shrekat-decor-dakhili",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/spa-manzili",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/taklfat-spa",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tanfeeth-ghorfat-thalj",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tanfeeth-kahf-melh",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.95",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tanfeeth-makateb-startup",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tanfeeth-maktab-edari",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.95",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tanfeeth-nail-spa",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.95",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tanfeeth-salon-nesai",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.95",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tanfeeth-salon-rejali",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tanfeeth-spa-fakher",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.95",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasameem-makateb-2026",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasameem-nail-spa",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasameem-salon-nesai",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasameem-spa-2026",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tashtibat-makateb",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-salon-tajmeel",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-spa-hammam",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/wellness-center-mutkamel",
+  "lastmod": "2026-05-22",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/taklfat-kahf-melh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/taklfat-hammam-maghribi",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/taklfat-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/taklfat-nail-spa",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/as3ar-sauna",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/muddat-tanfeeth-spa",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/ikhtiyar-mqawl-spa",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/khotwat-tanfeeth-kahf-melh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tarkhees-spa-salon",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/farq-sauna-bukhar-hammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/kahf-melh-vs-ghorfat-melh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/itijahat-decor-2026",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/afkar-tasmim-spa-fakher",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/fawayd-kahf-melh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/fawayd-sauna",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-tanfeeth-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/afkar-tasmim-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-istqbal-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/idaa-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tawzee-takhteet-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-mantqat-kawafeer",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-mantqat-makeup",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-mantqat-arayes",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/athath-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/alwan-decor-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-salon-nisai-saghir",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-nail-bar-salon",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/ardiyat-khamat-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tahwia-azl-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-salon-nisai-mizania",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/dmj-spa-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-mantqat-shaar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/mwasafat-salon-nisai-fakher",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/muddat-tanfeeth-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/akhta-tasmim-salon-nisai",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/3azl-hararii-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/alwan-khamat-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/estqbal-spa-rehla",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/idaa-spa-mustawayat",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/jadwal-tashgheel-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/khamat-hajar-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/khazana-malabis-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/masarif-ardiya-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/mawad-sahat-rutuba",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/mawqef-mogatas-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/rutuba-spa-moshkila",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/sabakat-mia-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/sawt-3azl-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/sayana-wiqaiya-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/spa-fondok",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/spa-majmaa-tijari",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/spa-nadi-riyadi",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/spa-rejali",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/spa-saghir-misaha",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/spa-wellness-fandqi",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tagheer-wazifa-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tahwia-ghorfat-bukhar",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tajheez-ghorfat-couple",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/takyif-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-ghorfat-masaj",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/blog/tasmim-mamar-spa",
+  "lastmod": "2026-11-27",
+  "changefreq": "monthly",
+  "priority": "0.7",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/areas",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/kahf-melh-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/kahf-melh-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/kahf-melh-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/kahf-melh-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/kahf-melh-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/kahf-melh-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/hammam-maghribi-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/hammam-maghribi-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/hammam-maghribi-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/hammam-maghribi-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/hammam-maghribi-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/hammam-maghribi-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/sauna-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/sauna-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/sauna-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/sauna-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/sauna-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/sauna-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorfa-bukhar-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorfa-bukhar-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorfa-bukhar-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorfa-bukhar-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorfa-bukhar-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorfa-bukhar-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/nail-spa-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/nail-spa-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/nail-spa-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/nail-spa-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/nail-spa-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/nail-spa-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-nisai-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-nisai-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-nisai-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-nisai-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-nisai-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-nisai-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-rijali-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-rijali-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-rijali-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-rijali-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-rijali-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/salon-rijali-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/markaz-tajmeel-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/markaz-tajmeel-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/markaz-tajmeel-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/markaz-tajmeel-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/markaz-tajmeel-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/markaz-tajmeel-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorf-masaj-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorf-masaj-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorf-masaj-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorf-masaj-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorf-masaj-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghorf-masaj-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/makateb-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/makateb-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/makateb-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/makateb-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/makateb-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/makateb-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghoraf-egtemaat-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghoraf-egtemaat-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghoraf-egtemaat-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghoraf-egtemaat-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghoraf-egtemaat-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/ghoraf-egtemaat-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mataem-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mataem-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mataem-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mataem-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mataem-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mataem-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/cafes-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/cafes-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/cafes-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/cafes-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/cafes-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/cafes-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mahalat-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mahalat-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mahalat-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mahalat-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mahalat-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/mahalat-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/flal-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/flal-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/flal-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/flal-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/flal-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/flal-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/qosor-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/qosor-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/qosor-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/qosor-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/qosor-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/qosor-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/majles-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/majles-jeddah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/majles-dammam",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/majles-khobar",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/majles-makkah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/majles-madinah",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.8",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-ahsa",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.85",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-south-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.85",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-north-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.85",
+  "alternates": []
+ },
+ {
+  "loc": "https://www.liwa1.com/services/spa-east-riyadh",
+  "lastmod": "2026-06-20",
+  "changefreq": "monthly",
+  "priority": "0.85",
+  "alternates": []
+ }
+]

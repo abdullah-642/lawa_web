@@ -1,0 +1,133 @@
+{
+  "slug": "sabakat-mia-spa",
+  "title": "Hot and Cold Water Networks in a Spa: Planning and Testing",
+  "description": "A practical guide to hot and cold water networks in a spa: planning and delivery decisions, inspections, and the mistakes that affect operation.",
+  "keywords": "hot and cold water networks in a spa, spa water networks, spa water network fit-out, spa water network design, spa design Riyadh, spa fit-out Riyadh, spa operation and maintenance",
+  "h1": "Hot and Cold Water Networks in a Spa",
+  "cat": "Spa",
+  "excerpt": "A practical guide to hot and cold water networks in a spa.",
+  "intro": [
+    "A spa's water network is not tested by opening a single mixer. The fault shows when several rooms are in use, so the flow drops at the furthest shower or the temperature changes suddenly because a nearby branch has drawn off the pressure. A long run without balanced circulation also wastes water before the required temperature arrives, and leaves stagnant points.",
+    "This article deals with simultaneous demand, the balance of hot and cold, the circulation loop, the valves, and water quality. The aim is for the owner to review the network as an operating system, and to ask for tests under load before the pipes are concealed behind wet walls."
+  ],
+  "sections": [
+    {
+      "title": "Actual demand before pipe diameter",
+      "paras": [
+        "The number of outlets is not enough to size the network. You need to understand which of them run together, the temperature of each use, and the length of the run, because an optimistic estimate shows up as a sudden pressure drop.",
+        "Turn the equipment schedule into usage scenarios rather than adding up every outlet. Two treatment rooms and two showers may run together as sessions change over, while a single bath is not in use at that same moment. The most likely scenario is the basis for the pressure test, whereas adding everything up without reasoning can oversize the network and slow the turnover of water in lightly used branches."
+      ],
+      "items": []
+    },
+    {
+      "title": "Pressure balance",
+      "paras": [
+        "A difference in pressure between hot and cold changes the water temperature as soon as another outlet is opened. Balancing valves and pressure regulators protect the experience from fluctuation.",
+        "Put measuring points before and after the pressure regulator and at the furthest branch so you know where the drop occurs. Open the outlets in the simultaneous scenario and record the readings rather than describing the flow as good. If the shower temperature changes while the overall pressure holds steady, review the hot and cold balance and the mixing valve, not the pipe diameter alone."
+      ],
+      "items": [
+        "Open the distant outlet together with the nearest shower.",
+        "Open the furthest hot and cold outlets at the same time as a nearby outlet, and record any jump in temperature or drop in flow.",
+        "Record the temperature as the flow rate changes."
+      ]
+    },
+    {
+      "title": "Hot water arrival time",
+      "paras": [
+        "A long run wastes water before the required temperature arrives. The circulation loop needs balancing and insulation so that it does not heat the cold branches beside it.",
+        "A circulation loop needs a return run, balancing valves and continuous insulation. Without the balancing, the water returns from the nearest branch and the far one stays cold; without the insulation, the route becomes an unwanted source of heat. Check the temperature of the return line at the different branches, and make sure the cold pipe is not heating up because the two runs touch inside a tight void."
+      ],
+      "items": []
+    },
+    {
+      "title": "Separating the service zones",
+      "paras": [
+        "Having sectional valves allows a room to be isolated for maintenance without shutting down the facility. A concealed valve with no label and no access does not do its job when a fault occurs."
+      ],
+      "items": []
+    },
+    {
+      "title": "Dealing with expansion and noise",
+      "paras": [
+        "A hot pipe expands and rubs if the supports restrain it. Correct fixing and sleeves around the penetrations prevent the ticking and protect the waterproofing.",
+        "A ticking sound after the hot water is turned on usually indicates a restrained pipe expanding or rubbing against the edge of a penetration. The supports must allow calculated movement, and sleeves must protect the pipe where it crosses the wall, with no direct fixing to a sensitive lining. Run a heating and cooling cycle before closing the ceiling and listen at the fixing points, because the sound locates the position precisely."
+      ],
+      "items": []
+    },
+    {
+      "title": "Water quality and its effects",
+      "paras": [
+        "Salts deposit in the heads and the heaters and change the flow. Filtration and treatment are specified after analysing the source and the equipment's requirements, not by assumption.",
+        "A water analysis determines whether the problem is deposited salts, impurities, or properties that affect the equipment. Choose the filtration and treatment on the result and the manufacturer's requirements, then provide a bypass route, a drain, and clearance to change the media. Do not conceal the unit above a ceiling that will not allow it to be withdrawn, because deferred maintenance returns the scale to every shower head."
+      ],
+      "items": [
+        "Analyse the deposits before choosing a treatment unit.",
+        "Examine a deposit taken from the shower head or the filter, and tie the treatment to the water's result rather than to a general expectation about salts.",
+        "Leave clearance to withdraw the water filter completely."
+      ]
+    },
+    {
+      "title": "Pressure testing and documentation",
+      "paras": [
+        "The network is tested before the walls are closed, and the valves and concealed joints are documented. A small leak behind a wet lining may show up only as a smell.",
+        "A pressure test proves the network is tight, but it does not prove it is balanced or clean. After it, the lines are flushed, then the simultaneous outlets are run and the temperature measured at the furthest and at the nearest. Open and close every sectional valve to confirm the label matches the zone it isolates. Record the positions of the concealed joints with photographs and levels before the boards go on."
+      ],
+      "items": []
+    },
+    {
+      "title": "Testing simultaneous outlets under load",
+      "paras": [
+        "Every shower or mixer may work when run on its own, and then the pressure drops or the temperature changes once two rooms are in use. The network test must therefore reproduce the expected pattern of use, not a quick round of the outlets one after another. Identify the fittings likely to run together, and open them in the same order in which it happens as sessions change over.",
+        "Watch the water temperature and the strength of the flow at the furthest point, then open a nearby outlet and record the change. A sudden fluctuation reveals a lack of balancing, an unsuitable branch diameter, or a disturbed setting on the pressure regulator. Ask as well for the valve that isolates each zone to be identified, because a network that works well but has no sectional isolation will force the facility to shut down sound areas at the first maintenance call."
+      ],
+      "items": []
+    },
+    {
+      "title": "Why Liwa Concept Design for your project",
+      "paras": [
+        "At <strong>Liwa Concept Design</strong>, since 2017, we have designed, delivered and supervised on site spa, salon, commercial and residential projects in Riyadh and other cities, from the first idea through to turnkey handover. Find out about <a href=\"/services/spa-riyadh\">spa design and fit-out in Riyadh</a> and <a href=\"/services/spa\">spa design and fit-out</a>, and see <a href=\"/services/areas\">the areas we serve</a>.",
+        "For more, read <a href=\"/blog/masarif-ardiya-spa\">drains and falls in spa floors</a> and <a href=\"/blog/takyif-spa\">air conditioning and mechanical ventilation in a spa</a>."
+      ],
+      "items": []
+    },
+    {
+      "title": "Pricing and consultation",
+      "paras": [],
+      "items": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does the shower temperature change when another outlet is opened?",
+      "a": "The change indicates an imbalance between the hot and cold pressure, or a weak shared branch when they run together. Test the furthest outlet while a nearby point is running and watch the temperature and the flow together."
+    },
+    {
+      "q": "Does a spa's water network need a hot water circulation loop?",
+      "a": "A loop is considered when the runs are long and the hot water reaches the points of use late. The branches must be balanced and insulated so that the adjacent lines do not heat up, and so that the water does not circulate around the shortest route only."
+    },
+    {
+      "q": "Where should the isolating valves go within a spa facility?",
+      "a": "Every section that can be maintained needs a clearly marked valve that can be reached without breaking into anything or shutting down the whole facility. Label the access hatch so that the valve is tied to the rooms it serves."
+    },
+    {
+      "q": "What information is needed to review a spa's water network?",
+      "a": "Send the number of showers, basins and baths, the heater locations, the connection points and the distribution drawing on WhatsApp 966544668836, setting out which fittings normally run at the same time."
+    }
+  ],
+  "tags": [
+    "Hot and cold water networks in a spa",
+    "Spa water networks",
+    "Spa water network fit-out",
+    "Spa water network design",
+    "Spa design Riyadh"
+  ],
+  "cta": {
+    "title": "A free consultation for your next project",
+    "paras": [
+      "Message us on WhatsApp now to discuss the details of your project with the experts at Liwa Concept Design."
+    ]
+  },
+  "notice": [
+    "<strong>For pricing enquiries:</strong> our project prices are set precisely once we have studied the actual requirements of your project. <a href=\"https://wa.me/966544668836\" target=\"_blank\" rel=\"noopener\">Message us on WhatsApp</a> for a free, tailored quotation."
+  ]
+}

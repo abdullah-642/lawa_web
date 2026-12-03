@@ -1,0 +1,91 @@
+import Link from "next/link";
+import type { Metadata } from "next";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import indexJson from "@/content/en-blog.index.json";
+import { NAV_EN, FOOT_EN } from "@/lib/nav";
+import { BRAND } from "@/lib/site";
+
+type Card = { href: string; title: string; cat: string; excerpt: string; meta: string };
+type Section = { title: string; lead: string; cards: Card[] };
+
+/* The English journal is the Arabic one translated, grouped the same way.
+   `content/en-blog.index.json` is written by tools/gen-en-blog.mjs from the
+   translated pages, so the index can never list an article that was not built. */
+const SECTIONS = indexJson as unknown as Section[];
+
+export const metadata: Metadata = {
+  title: "Journal | Liwa Concept Design",
+  description:
+    "Guides on designing and delivering spa, salon, restaurant and office projects in Saudi Arabia, written by the Liwa Concept Design team.",
+  alternates: { canonical: "/en/blog", languages: { ar: "/blog", en: "/en/blog", "x-default": "/blog" } },
+};
+
+export default function EnBlogIndex() {
+  return (
+    <>
+      <SiteHeader
+        nav={NAV_EN}
+        en
+        cta={{ href: "/en#contact", label: "Book a consultation" }}
+        home="/en"
+        wordmarkAlt={BRAND.nameEn}
+        menuLabel="Menu"
+      />
+      <main id="main">
+        <header className="page-head">
+          <div className="shell">
+            <nav className="crumbs" aria-label="Breadcrumb">
+              <ol>
+                <li>
+                  <Link href="/en">Home</Link>
+                </li>
+                <li>
+                  <span aria-current="page">Journal</span>
+                </li>
+              </ol>
+            </nav>
+            <h1 className="page-title">Journal</h1>
+          </div>
+        </header>
+
+        {SECTIONS.length === 0 ? (
+          <section className="section">
+            <div className="shell">
+              <p>The English journal is being prepared. Read the Arabic journal in the meantime.</p>
+              <p>
+                <Link href="/blog" hrefLang="ar" lang="ar">
+                  المدونة
+                </Link>
+              </p>
+            </div>
+          </section>
+        ) : null}
+
+        {SECTIONS.map((s, i) => (
+          <section key={i} className={"section" + (i % 2 ? " band" : "")} aria-labelledby={`bs-${i}`}>
+            <div className="shell">
+              <header className="sec-head reveal">
+                <h2 id={`bs-${i}`}>{s.title}</h2>
+                {s.lead ? <p>{s.lead}</p> : null}
+              </header>
+              <ul className="post-grid">
+                {s.cards.map((c, j) => (
+                  <li key={c.href} className="reveal" style={{ "--i": j % 3 } as React.CSSProperties}>
+                    <Link href={c.href} className="post-card">
+                      {c.cat ? <span className="post-cat">{c.cat}</span> : null}
+                      <h3 className="post-title">{c.title}</h3>
+                      {c.excerpt ? <p className="post-excerpt">{c.excerpt}</p> : null}
+                      {c.meta ? <span className="post-meta">{c.meta}</span> : null}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        ))}
+      </main>
+      <SiteFooter columns={FOOT_EN} rights="All rights reserved" en />
+    </>
+  );
+}

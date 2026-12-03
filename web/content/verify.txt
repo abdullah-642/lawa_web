@@ -1,0 +1,5 @@
+routes checked: 216
+metadata mismatches: 0
+
+legacy paths checked: 216
+redirect failures: 0

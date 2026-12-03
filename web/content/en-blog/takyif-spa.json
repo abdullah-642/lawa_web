@@ -1,0 +1,133 @@
+{
+  "slug": "takyif-spa",
+  "title": "Air Conditioning and Mechanical Ventilation in a Spa",
+  "description": "A practical guide to spa air conditioning and mechanical ventilation: pressure zones, make-up air, duct condensation, noise, sensors and door testing.",
+  "keywords": "air conditioning and mechanical ventilation in a spa, spa air conditioning, spa air conditioning installation, spa air conditioning design, spa design Riyadh, spa fit-out Riyadh, spa operation and maintenance",
+  "h1": "Air Conditioning and Mechanical Ventilation in the Spa",
+  "cat": "Spa",
+  "excerpt": "A practical guide to air conditioning and mechanical ventilation in a spa.",
+  "intro": [
+    "Comfort in a spa is the product of temperature, humidity, air speed and surface temperature, not a number on the room thermostat. The air can be cold while the wall drips, or the temperature can be right while a draught strikes the couch and breaks the sense of relaxation.",
+    "This guide separates the wet areas from the dry ones through pressure and the path of the air, then reviews make-up air, ductwork, sensors and noise. The testing is carried out at the doors, the couches and the access hatches, not at the outlet alone."
+  ],
+  "sections": [
+    {
+      "title": "Comfort is not temperature alone",
+      "paras": [
+        "Humidity, air speed and surface temperature determine the sensation. Strong cooling with weak extract produces a cold room that is still damp.",
+        "Set out a measurement grid covering the centre of the room, near the floor, at ceiling level and beside the door, then read temperature and humidity once operation has settled. A large difference reveals stratification or a stagnant pocket. Ask about the temperature of the cold surface too, because condensation begins when a surface drops below the dew point even if the air reading in the middle of the room is acceptable."
+      ],
+      "items": []
+    },
+    {
+      "title": "Zones at different pressures",
+      "paras": [
+        "The wet rooms are held at a pressure that stops moisture being pushed into the dry ones, while reception keeps its own air. The direction is tested at the doors.",
+        "Measure the direction of pressure at every door with a light strip, then run the extract fans in sequence. The air should move from dry to wet without a strong pull that opens the odour trap. If the direction changes when another door is closed, the paths are linked and need the replacement air balanced rather than a random increase in extract."
+      ],
+      "items": [
+        "Test the direction of the air under each door, then close the adjacent doors in sequence and record any reversal that pushes moisture from the wet room towards the dry corridor.",
+        "Test the direction of the air at the bottom of each door across the operating modes, and record any room that pushes its moisture into the dry area.",
+        "Repeat the measurement with the extract running at full capacity."
+      ]
+    },
+    {
+      "title": "Make-up air",
+      "paras": [
+        "Extracting air without make-up pulls odours from the drains and makes doors hard to open. The replacement air enters from a considered position and in a considered quantity.",
+        "Every quantity of extracted air needs a known make-up path. If the make-up comes from an unsuitable void, it may draw a drain odour or gym air into the spa. Test the door with a light strip and run the room fans one after another. The correct pressure holds the direction from dry to wet without whistling or an awkward resistance on opening."
+      ],
+      "items": []
+    },
+    {
+      "title": "Distributing the outlets",
+      "paras": [
+        "The air is not directed at the massage couch or the relaxation seat. An outlet close to the extract point can short-circuit the cycle and leave the corner stagnant."
+      ],
+      "items": []
+    },
+    {
+      "title": "Condensation inside the ductwork",
+      "paras": [
+        "Cold ductwork in a humid void needs well-sealed insulation and a vapour barrier. An open joint turns its surface into a source of droplets above the ceiling.",
+        "Cold ductwork inside a humid void needs insulation with sealed joints and a continuous vapour barrier. Inspect the connections, the bends and the hanger supports, because compression of the insulation at a hanger creates a cold spot. Once the system is running, open an inspection point and look for droplets on the outer casing or water in the tray; a ceiling that is dry from below does not prove the void above it is dry."
+      ],
+      "items": []
+    },
+    {
+      "title": "Mechanical noise",
+      "paras": [
+        "Raising the air speed to make up for a shortfall in capacity increases whistling. The duct size, the fan and the attenuators are settled before the grille pattern is chosen.",
+        "Whistling comes from a high velocity at the grille or a restriction in the duct, while a low hum may come from the fan base. Listen close to the outlet and then close to the plant room, and change the damper position gradually. Do not treat the noise by closing the grille down until it disappears, because that reduces the ventilation and alters the pressure in the other rooms."
+      ],
+      "items": [
+        "Compare the whistling at the grille with the hum at the fan base, and record the position at which each sound increases before changing the air quantity.",
+        "Listen to the grille at the highest speed required, and compare the whistling with the fan noise to establish whether the fault lies in the duct or in the base.",
+        "Move the damper and record how the noise changes."
+      ]
+    },
+    {
+      "title": "Control and maintenance",
+      "paras": [
+        "The humidity sensor goes where it reads the room, not the stream from the outlet. The filter, the condensate tray and the fan need access and cleaning.",
+        "Put the humidity sensor away from the discharge of the outlet, from direct shower steam and from the door. Compare its reading against an independent instrument at the point of use, then watch how the system responds as the load rises. The filter and the condensate tray must be withdrawn through an opening that allows room for movement and for a tool. Maintenance that cannot be carried out will change performance gradually even where the design is correct."
+      ],
+      "items": []
+    },
+    {
+      "title": "Testing the direction of air at the doors",
+      "paras": [
+        "Pressure balance can be verified with a light strip or safe test smoke at the bottom and the edge of the door. The air should move in the planned direction between the dry and wet areas, rather than switching violently when another fan starts. A door that is hard to open or whistles around the seal indicates an uncontrolled pressure difference.",
+        "Repeat the check on all the doors in the usual operating modes, then run the extract in the furthest room and watch its effect on reception and the drains. If an odour appears as the extract increases, the problem may be a shortfall in make-up air rather than weak fragrancing. Ask for the air quantities at the outlets to be commissioned and documented, because the pattern of a grille does not prove that a room is receiving its share."
+      ],
+      "items": []
+    },
+    {
+      "title": "Why Liwa Concept Design for your project",
+      "paras": [
+        "At <strong>Liwa Concept Design</strong>, since 2017, we have designed, built and supervised on site the spa, salon, commercial and residential projects we take on in Riyadh and other cities, from the first idea through to turnkey handover. Take a look at <a href=\"/services/spa-riyadh\">spa design and fit-out in Riyadh</a> and <a href=\"/services/spa\">spa design and fit-out</a>, and at <a href=\"/services/areas\">the areas we serve</a>.",
+        "For more, read <a href=\"/blog/rutuba-spa-moshkila\">moisture problems in spas and their root causes</a> and <a href=\"/blog/sawt-3azl-spa\">acoustic insulation in spas and relaxation areas</a>."
+      ],
+      "items": []
+    },
+    {
+      "title": "Pricing and consultation",
+      "paras": [],
+      "items": []
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does the spa stay damp even though the air is cold?",
+      "a": "Lowering the temperature does not guarantee that water vapour is removed if the dehumidification or extract capacity is insufficient. Check the humidity, the direction of the air and the condensate tray rather than simply increasing the cooling."
+    },
+    {
+      "q": "What does it mean for a wet room to be at the right pressure?",
+      "a": "It means the air movement at the door runs into the wet room, so it does not push its vapour out into the corridor. The difference must not be so great that the door becomes hard to open or a whistle appears."
+    },
+    {
+      "q": "Where should the humidity sensor go inside a spa?",
+      "a": "It goes in an area that represents the air of the room, away from the discharge of the outlet, from direct steam and from the door. The wrong position makes the system respond to a local reading rather than to the condition of the space."
+    },
+    {
+      "q": "What data is needed to review a spa's air conditioning?",
+      "a": "Send the room areas and their uses, the positions of the supply and extract outlets and the heat-producing equipment on WhatsApp at 966544668836, along with any humidity readings or photographs of condensation."
+    }
+  ],
+  "tags": [
+    "air conditioning and mechanical ventilation in a spa",
+    "spa air conditioning",
+    "spa air conditioning installation",
+    "spa air conditioning design",
+    "spa design Riyadh"
+  ],
+  "cta": {
+    "title": "A free consultation for your next project",
+    "paras": [
+      "Message us on WhatsApp now to discuss the details of your project with the experts at Liwa Concept Design."
+    ]
+  },
+  "notice": [
+    "<strong>Pricing enquiries:</strong> our project prices are set precisely once we have studied your project's actual requirements. <a href=\"https://wa.me/966544668836\" target=\"_blank\" rel=\"noopener\">Message us on WhatsApp</a> for a free, tailored quotation."
+  ]
+}
