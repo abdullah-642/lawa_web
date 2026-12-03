@@ -427,7 +427,7 @@ function build({ type, city, slug }) {
       title: `${h1} — Liwa Concept Design`,
       description,
       url,
-      image: `${SITE}/assets/logo.svg`,
+      image: `${SITE}/brand/logo-liwa.png`,
       locale: "en_US",
     },
     twitter: { card: "", title: "", description: "", image: "" },

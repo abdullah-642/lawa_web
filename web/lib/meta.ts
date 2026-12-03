@@ -13,8 +13,11 @@ import { hreflangOf, type Page } from "./pages";
    فيسبوك. أي أنّ كلّ صفحة في الموقع كانت تُشارَك بلا صورة: رابط
    عارٍ لا يُنقر. البديل ملفّ واحد 1200×630 بصيغة JPEG. */
 const OG_IMAGE = "/brand/og-liwa.jpg";
+/* والشعار يُستثنى بدوره: صار /brand/logo-liwa.png لأن JSON-LD يحتاج
+   شعاراً راستر يقرأه جوجل، لكنّ الشعار ليس صورةَ مشاركة — بطاقة
+   بعرض 1200 تحمل كلمةً على فراغ ليست دعوةً لنقرة. */
 const ogImage = (u?: string | null) =>
-  !u || /logo\.svg($|[?#])/i.test(u) ? OG_IMAGE : u;
+  !u || /logo(\.svg|-liwa\.png)($|[?#])/i.test(u) ? OG_IMAGE : u;
 
 export function metaFrom(p: Page): Metadata {
   const abs = (u: string | null | undefined) =>
