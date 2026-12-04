@@ -5,6 +5,8 @@ import { SiteFooter } from "@/components/site-footer";
 import SaudChat from "@/components/saud/saud-chat";
 import { NAV_EN, FOOT_EN } from "@/lib/nav";
 import { BRAND } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { pageLd, crumbLd } from "@/lib/ld";
 
 /* A new page: its own title and description. No existing title,
    description, canonical, hreflang or JSON-LD was touched. */
@@ -37,6 +39,21 @@ export const metadata: Metadata = {
 export default function SaudPageEn() {
   return (
     <>
+      <JsonLd
+        blocks={[
+          pageLd({
+            path: "/en/saud",
+            name: "Chat with Saud — the Liwa Concept interior design assistant",
+            description:
+              "Ask Saud, Liwa Concept's assistant, about a spa, salon, restaurant or office project. Start the conversation straight away and leave with a clearer brief before you reach the team.",
+            lang: "en",
+          }),
+          crumbLd([
+            { path: "/en", name: "Home" },
+            { path: "/en/saud", name: "Chat with Saud" },
+          ]),
+        ]}
+      />
       <SiteHeader
         nav={NAV_EN}
         en

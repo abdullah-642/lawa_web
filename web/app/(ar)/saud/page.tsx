@@ -5,6 +5,8 @@ import { SiteFooter } from "@/components/site-footer";
 import SaudChat from "@/components/saud/saud-chat";
 import { NAV_AR, FOOT_AR } from "@/lib/nav";
 import { BRAND } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { pageLd, crumbLd } from "@/lib/ld";
 
 /* صفحة جديدة: عناوينها ووصفها خاصّان بها، ولم يُمسّ أي عنوان أو وصف
    أو canonical أو hreflang أو JSON-LD لصفحة قائمة. */
@@ -37,6 +39,21 @@ export const metadata: Metadata = {
 export default function SaudPage() {
   return (
     <>
+      <JsonLd
+        blocks={[
+          pageLd({
+            path: "/saud",
+            name: "تحدّث مع سعود — مساعد لواء كونسبت للتصميم الداخلي",
+            description:
+              "اسأل سعود، مساعد لواء كونسبت، عن مشروع سبا أو صالون أو مطعم أو مكتب: ابدأ المحادثة في الحال واخرج بتصوّر أوضح لمشروعك قبل أن تتواصل مع الفريق.",
+            lang: "ar",
+          }),
+          crumbLd([
+            { path: "/", name: "الرئيسية" },
+            { path: "/saud", name: "تحدّث مع سعود" },
+          ]),
+        ]}
+      />
       <SiteHeader
         nav={NAV_AR}
         cta={{ href: "/#contact", label: "احجز استشارتك" }}

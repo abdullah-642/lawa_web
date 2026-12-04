@@ -24,7 +24,11 @@ export function Portfolio({ shots, title }: { shots: Shot[]; title?: string }) {
                   width={1200}
                   height={1600}
                   sizes="(max-width: 48rem) 92vw, (max-width: 64rem) 46vw, 31vw"
-                  loading="lazy"
+                  /* الأولى وحدها: قياساً على 1440×844 أعلاها 707px،
+                     أي داخل الطيّة على شاشة محمولة. وبقيّة الشبكة
+                     تحتها فتبقى مؤجَّلة. */
+                  loading={i === 0 ? "eager" : "lazy"}
+                  {...(i === 0 ? { fetchPriority: "high" as const } : null)}
                 />
               </figure>
             </li>

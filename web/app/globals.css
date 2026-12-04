@@ -297,6 +297,11 @@ img, svg, video { display: block; max-width: 100%; }
   block-size: var(--ctl);
 }
 .mast-nav a {
+  /* «سبا» أقصر عنوان في الشريط، وقياسه كان 22×39 — دون حدّ
+     WCAG 2.5.8 لهدف اللمس. والروابط المستثناة هي التي داخل
+     الجُمل، لا عناوين شريط. */
+  min-inline-size: 24px;
+  text-align: center;
   font-size: 0.88rem;
   white-space: nowrap;
   padding: 0.4rem 0;

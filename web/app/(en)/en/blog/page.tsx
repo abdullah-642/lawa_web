@@ -6,6 +6,8 @@ import indexJson from "@/content/en-blog.index.json";
 import { enArticlePaths } from "@/lib/pages";
 import { NAV_EN, FOOT_EN } from "@/lib/nav";
 import { BRAND } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { pageLd, crumbLd } from "@/lib/ld";
 
 type Card = { href: string; title: string; cat: string; excerpt: string; meta: string };
 type Section = { title: string; lead: string; cards: Card[] };
@@ -35,6 +37,22 @@ export const metadata: Metadata = {
 export default function EnBlogIndex() {
   return (
     <>
+      <JsonLd
+        blocks={[
+          pageLd({
+            path: "/en/blog",
+            name: "Journal | Liwa Concept Design",
+            description:
+              "Guides on designing and delivering spa, salon, restaurant and office projects in Saudi Arabia, written by the Liwa Concept Design team.",
+            lang: "en",
+            type: "Blog",
+          }),
+          crumbLd([
+            { path: "/en", name: "Home" },
+            { path: "/en/blog", name: "Journal" },
+          ]),
+        ]}
+      />
       <SiteHeader
         nav={NAV_EN}
         en

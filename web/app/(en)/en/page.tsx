@@ -7,6 +7,8 @@ import { Hero } from "@/components/hero";
 import { NAV_EN, FOOT_EN } from "@/lib/nav";
 import { BRAND } from "@/lib/site";
 import { GALLERY, REGISTER } from "@/lib/content";
+import { JsonLd } from "@/components/json-ld";
+import { siteLd, pageLd, crumbLd } from "@/lib/ld";
 
 /* English is a translation of the Arabic page's own copy. Nothing is added:
    the register below is the same 12 delivered projects, no more. */
@@ -38,6 +40,19 @@ const DISCIPLINES = [
 export default function EnHome() {
   return (
     <>
+      <JsonLd
+        blocks={[
+          siteLd("en"),
+          pageLd({
+            path: "/en",
+            name: "Liwa Concept Design | Interior design and fit-out in Riyadh, Saudi Arabia",
+            description:
+              "Liwa Concept Design is a specialist interior design and fit-out studio within Green Zone Group, delivering commercial and residential projects in Saudi Arabia since 2017.",
+            lang: "en",
+          }),
+          crumbLd([{ path: "/en", name: "Home" }]),
+        ]}
+      />
       <SiteHeader
         nav={NAV_EN}
         en

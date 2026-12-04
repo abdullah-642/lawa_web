@@ -26,7 +26,11 @@ export function OfficeBanner({ slug }: { slug: string }) {
           alt={shot.alt}
           width={1600}
           height={905}
-          loading="lazy"
+          /* قياساً على 390×844 و1440×844: أعلى هذه الصورة 257px
+             و318px — فوق الطيّة في كل مقالة من 186، وهي أكبر عنصر
+             فيها، أي عنصر LCP. التأجيل كان يؤخّره بلا مقابل. */
+          loading="eager"
+          fetchPriority="high"
           decoding="async"
         />
       </picture>
