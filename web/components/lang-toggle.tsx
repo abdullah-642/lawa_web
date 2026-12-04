@@ -31,7 +31,6 @@ export function twinOf(path: string): { href: string; to: "en" | "ar" } {
     const s = /^\/en\/services\/([^/]+)$/.exec(p);
     if (s) return { href: PAIRED_SERVICES.has(s[1]) ? `/services/${s[1]}` : "/", to: "ar" };
     if (p === "/en/blog") return { href: "/blog", to: "ar" };
-    if (p === "/en/liwa-study") return { href: "/liwa-study", to: "ar" };
     if (p === "/en/saud") return { href: "/saud", to: "ar" };
     const a = /^\/en\/blog\/([^/]+)$/.exec(p);
     if (a) return { href: PAIRED_ARTICLES.has(a[1]) ? `/blog/${a[1]}` : "/blog", to: "ar" };
@@ -41,7 +40,6 @@ export function twinOf(path: string): { href: string; to: "en" | "ar" } {
   const s = /^\/services\/([^/]+)$/.exec(p);
   if (s) return { href: PAIRED_SERVICES.has(s[1]) ? `/en/services/${s[1]}` : "/en", to: "en" };
   if (p === "/blog") return { href: "/en/blog", to: "en" };
-  if (p === "/liwa-study") return { href: "/en/liwa-study", to: "en" };
   if (p === "/saud") return { href: "/en/saud", to: "en" };
   const a = /^\/blog\/([^/]+)$/.exec(p);
   if (a) return { href: PAIRED_ARTICLES.has(a[1]) ? `/en/blog/${a[1]}` : "/en/blog", to: "en" };

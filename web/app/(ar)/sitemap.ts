@@ -32,15 +32,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   });
 
   /* السطران الوحيدان المضافان إلى الخريطة المنشورة، بإذن صريح:
-     صفحة «دراسة لواء الفورية» بنسختيها. لم يُمسّ أي سطر قائم. */
-  for (const path of ["/liwa-study", "/en/liwa-study"]) {
+     صفحة «تحدّث مع سعود» بنسختيها. حلّت مكان سطري «دراسة لواء
+     الفورية» حين حُذفت الأداة، فلا تُعلن الخريطة مساراً لا يوجد.
+     لم يُمسّ أي سطر قائم. */
+  for (const path of ["/saud", "/en/saud"]) {
     rows.push({
       url: `${SITE}${path}`,
       lastModified: new Date().toISOString().slice(0, 10),
       changeFrequency: "monthly",
       priority: 0.8,
       alternates: {
-        languages: { ar: `${SITE}/liwa-study`, en: `${SITE}/en/liwa-study` },
+        languages: { ar: `${SITE}/saud`, en: `${SITE}/en/saud` },
       },
     });
   }

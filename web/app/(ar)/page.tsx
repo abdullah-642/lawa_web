@@ -37,10 +37,10 @@ export default function Home() {
           sub="مساحات تُصمَّم لتُرى، وتُنفَّذ لتبقى."
           primary={{ href: "#contact", label: "احجز استشارتك" }}
           secondary={{
-            href: "/liwa-study",
+            href: "/saud",
             label: (
               <>
-                دراسة لواء الفورية <bdi>Ai</bdi>
+                تحدّث مع سعود <bdi>Ai</bdi>
               </>
             ),
           }}

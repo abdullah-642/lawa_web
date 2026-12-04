@@ -8,6 +8,11 @@
  */
 export async function redirects() {
   return [
+    /* «دراسة لواء الفورية» حُذفت. مسارها كان مفهرساً ومربوطاً من
+       الشريط والتذييل والرئيسية، فيُحوَّل إلى «تحدّث مع سعود» بدل أن
+       يصير 404: الزائر يصل إلى أقرب شيء يطلبه، والرابط لا يُهدر. */
+    { source: "/liwa-study", destination: "/saud", permanent: true },
+    { source: "/en/liwa-study", destination: "/en/saud", permanent: true },
     {
       source: "/:path((?!googlef15c60a37abf000f).*)\.html",
       destination: "/:path",

@@ -40,7 +40,7 @@ export default function SaudPageEn() {
       <SiteHeader
         nav={NAV_EN}
         en
-        cta={{ href: "/en/liwa-study", label: "Instant study" }}
+        cta={{ href: "/en#contact", label: "Book a consultation" }}
         home="/en"
         wordmarkAlt={BRAND.nameEn}
         menuLabel="Menu"

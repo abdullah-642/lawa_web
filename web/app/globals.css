@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "./study.css";   /* دراسة لواء الفورية — أنماطها وحدها، وطباعة A4 */
 @import "./saud.css";   /* شاشة «تحدّث مع سعود» */
 
 /* ──────────────────────────────────────────────────────────────
@@ -931,6 +930,14 @@ img, svg, video { display: block; max-width: 100%; }
 .page-title {
   font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 300;
   max-inline-size: 22ch;
+}
+/* كانت هذه القاعدة في study.css وحده، فلما حُذفت الأداة فقدت صفحة
+   «تحدّث مع سعود» وصفحة 404 تنسيق سطرهما الفرعي. مكانها الصحيح هنا
+   مع بقيّة ترويسة الصفحة. */
+.page-sub {
+  margin: 0.9rem 0 0;
+  max-inline-size: var(--measure);
+  color: var(--text-muted);
 }
 
 .crumbs { margin-block-end: 1.25rem; }

@@ -39,7 +39,7 @@ export default function SaudPage() {
     <>
       <SiteHeader
         nav={NAV_AR}
-        cta={{ href: "/liwa-study", label: "دراسة فورية" }}
+        cta={{ href: "/#contact", label: "احجز استشارتك" }}
         wordmarkAlt={BRAND.nameAr}
       />
       <main id="main">

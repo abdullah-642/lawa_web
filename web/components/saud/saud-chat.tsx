@@ -20,7 +20,6 @@ const COPY = {
     placeholder: "اكتب رسالتك…",
     send: "إرسال",
     wa: "أكمل على واتساب",
-    study: "جرّب دراسة لواء الفورية",
     typing: "سعود يكتب",
     disclaimer: "سعود مساعد ذكاء اصطناعي، والعرض النهائي يصدر من فريق لواء.",
     capped: "انتهت هذه المحادثة. أكمل معنا على واتساب.",
@@ -37,7 +36,6 @@ const COPY = {
     placeholder: "Write your message…",
     send: "Send",
     wa: "Continue on WhatsApp",
-    study: "Try the instant study",
     typing: "Saud is typing",
     disclaimer: "Saud is an AI assistant. The final proposal comes from the Liwa team.",
     capped: "This conversation has reached its end. Continue with us on WhatsApp.",
@@ -230,9 +228,6 @@ export default function SaudChat({ lang }: { lang: Lang }) {
         <a className="btn btn-accent" href={waHref()} target="_blank" rel="noopener">
           {t.wa}
         </a>
-        <Link className="btn btn-ghost" href={lang === "ar" ? "/liwa-study" : "/en/liwa-study"}>
-          {t.study}
-        </Link>
       </div>
 
       <p className="saudx-fine">{t.disclaimer}</p>
