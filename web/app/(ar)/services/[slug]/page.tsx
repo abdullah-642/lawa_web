@@ -38,7 +38,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       ]}
     >
       <Portfolio shots={shots} />
-      <ServiceBody b={b} />
+      <ServiceBody b={b} subject={p.h1} />
     </PageShell>
   );
 }

@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import entries from "@/content/sitemap.json";
 import { SITE } from "@/lib/site";
+import arNewPages from "@/content/ar-new.pages.json";
+import enNewPages from "@/content/en-new.pages.json";
 
 type Entry = {
   loc: string;
@@ -44,6 +46,50 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: {
         languages: { ar: `${SITE}/saud`, en: `${SITE}/en/saud` },
       },
+    });
+  }
+
+  /* ── المقالات الجديدة ─────────────────────────────────────────
+     الخريطة المنشورة ملفّ ساكن، فلا تعرف شيئاً عن ٥٠٠ مقالة وُلدت
+     بعدها. وبلا هذه الحلقة تبقى كلّها خارج الخريطة: مبنيّةً ومربوطةً
+     من الفهرس، لكن لا تُعلنها الخريطة ولا تاريخَ تعديلها.
+
+     ويُقرأ تاريخ كلٍّ منها من بيانات الصفحة نفسها لا من يوم البناء،
+     فإعادة نشر الموقع لا تدّعي أنّ كل مقالة تغيّرت اليوم. والاقتران
+     يُعلن للمائتَين اللتين لهما توأم إنجليزي، والمائة الباقية عربية
+     وحدها فلا تدّعي اقتراناً لا وجود له. */
+  const enSlugs = new Set(
+    (enNewPages as { route: string }[]).map((p) => p.route.replace("/en/blog/", ""))
+  );
+  const dateOf = (p: { jsonld: string[] }) =>
+    (p.jsonld[0]?.match(/"datePublished":"(\d{4}-\d{2}-\d{2})"/) ?? [])[1];
+
+  for (const p of arNewPages as unknown as { route: string; jsonld: string[] }[]) {
+    const slug = p.route.replace("/blog/", "");
+    const twin = enSlugs.has(slug);
+    rows.push({
+      url: `${SITE}${p.route}`,
+      ...(dateOf(p) ? { lastModified: dateOf(p)! } : {}),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      ...(twin
+        ? {
+            alternates: {
+              languages: { ar: `${SITE}/blog/${slug}`, en: `${SITE}/en/blog/${slug}` },
+            },
+          }
+        : {}),
+    });
+  }
+
+  for (const p of enNewPages as unknown as { route: string; jsonld: string[] }[]) {
+    const slug = p.route.replace("/en/blog/", "");
+    rows.push({
+      url: `${SITE}${p.route}`,
+      ...(dateOf(p) ? { lastModified: dateOf(p)! } : {}),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+      alternates: { languages: { ar: `${SITE}/blog/${slug}`, en: `${SITE}/en/blog/${slug}` } },
     });
   }
 

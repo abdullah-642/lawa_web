@@ -1,3 +1,4 @@
+import { waLink } from "./site";
 /* Every string here was moved from the live site. Nothing is invented:
    no metric, no testimonial, no award, no staff name, no project that
    is not already published on liwa1.com. */
@@ -169,7 +170,7 @@ export const CONTACT = {
   title: "احجز استشارتك المجانية الآن",
   lead: "شاركنا تفاصيل مشروعك، ويتواصل معك الفريق لدراستها.",
   channels: [
-    { k: "واتساب", v: "0544668836", latin: true, href: "https://wa.me/966544668836" },
+    { k: "واتساب", v: "0544668836", latin: true, href: waLink("ar") },
     { k: "البريد الإلكتروني", v: "info@liwa1.com", latin: true, href: "mailto:info@liwa1.com" },
     { k: "إنستقرام", v: "@liwa.ksa", latin: true, href: "https://instagram.com/liwa.ksa" },
     { k: "الموقع", v: "الرياض، السعودية" },

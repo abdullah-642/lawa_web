@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import indexJson from "@/content/en-blog.index.json";
+import newIndexJson from "@/content/en-new.index.json";
 import { enArticlePaths } from "@/lib/pages";
 import { NAV_EN, FOOT_EN } from "@/lib/nav";
 import { BRAND } from "@/lib/site";
@@ -15,7 +16,12 @@ type Section = { title: string; lead: string; cards: Card[] };
 /* The English journal is the Arabic one translated, grouped the same way.
    `content/en-blog.index.json` is written by tools/gen-en-blog.mjs from the
    translated pages, so the index can never list an article that was not built. */
-const SECTIONS = indexJson as unknown as Section[];
+const SECTIONS = [
+  ...(indexJson as unknown as Section[]),
+  /* The new articles, written by tools/gen-en-articles.mjs into their own
+     file, appended after the translated ones. No existing line is touched. */
+  ...(newIndexJson as unknown as Section[]),
+];
 
 export const metadata: Metadata = {
   title: "Journal | Liwa Concept Design",

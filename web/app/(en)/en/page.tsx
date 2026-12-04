@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Hero } from "@/components/hero";
 import { NAV_EN, FOOT_EN } from "@/lib/nav";
-import { BRAND } from "@/lib/site";
+import { BRAND, waLink } from "@/lib/site";
 import { GALLERY, REGISTER } from "@/lib/content";
 import { JsonLd } from "@/components/json-ld";
 import { siteLd, pageLd, crumbLd } from "@/lib/ld";
@@ -197,7 +197,7 @@ export default function EnHome() {
               <p>Send the details and the team will reply, or reach us directly.</p>
             </header>
             <dl className="channels reveal">
-              <div className="channel"><dt>WhatsApp</dt><dd><a href="https://wa.me/966544668836" rel="noopener">0544668836</a></dd></div>
+              <div className="channel"><dt>WhatsApp</dt><dd><a href={waLink("en")} rel="noopener">0544668836</a></dd></div>
               <div className="channel"><dt>Email</dt><dd><a href="mailto:info@liwa1.com">info@liwa1.com</a></dd></div>
               <div className="channel"><dt>Instagram</dt><dd><a href="https://instagram.com/liwa.ksa" rel="noopener">@liwa.ksa</a></dd></div>
               <div className="channel"><dt>Based in</dt><dd>Riyadh, Saudi Arabia</dd></div>

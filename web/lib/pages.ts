@@ -5,6 +5,10 @@ import enServicePagesJson from "@/content/en-services.pages.json";
 import enServiceBodiesJson from "@/content/en-services.bodies.json";
 import enBlogPagesJson from "@/content/en-blog.pages.json";
 import enBlogBodiesJson from "@/content/en-blog.bodies.json";
+import arNewPagesJson from "@/content/ar-new.pages.json";
+import arNewBodiesJson from "@/content/ar-new.bodies.json";
+import enNewPagesJson from "@/content/en-new.pages.json";
+import enNewBodiesJson from "@/content/en-new.bodies.json";
 
 export type Page = {
   path: string;
@@ -54,11 +58,17 @@ export const PAGES = [
   ...(pagesJson as unknown as Page[]),
   ...(enServicePagesJson as unknown as Page[]),
   ...(enBlogPagesJson as unknown as Page[]),
+  /* المقالات الجديدة، مولَّدة بـ tools/gen-ar-articles.mjs في ملفّ
+     مستقلّ: إعادة توليدها لا تمسّ المنقول من الموقع القديم. */
+  ...(arNewPagesJson as unknown as Page[]),
+  ...(enNewPagesJson as unknown as Page[]),
 ];
 export const BODIES = {
   ...(bodiesJson as unknown as Record<string, Body>),
   ...(enServiceBodiesJson as unknown as Record<string, Body>),
   ...(enBlogBodiesJson as unknown as Record<string, Body>),
+  ...(arNewBodiesJson as unknown as Record<string, Body>),
+  ...(enNewBodiesJson as unknown as Record<string, Body>),
 };
 
 const BY_PATH = new Map(PAGES.map((p) => [p.path, p]));

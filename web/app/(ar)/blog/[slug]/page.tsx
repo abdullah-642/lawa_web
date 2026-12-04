@@ -33,7 +33,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       ]}
     >
       <OfficeBanner slug={slug} />
-      <ArticleBody b={b} />
+      <ArticleBody b={b} subject={p.h1} />
     </PageShell>
   );
 }

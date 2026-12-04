@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Rich } from "./rich";
 import { clean } from "@/lib/pages";
+import { ConsultCta } from "./consult-cta";
 import type { Body, RelatedGroup, ArticleRelated, Faq } from "@/lib/pages";
 
 function FaqList({ items, title, en = false }: { items: Faq[]; title?: string; en?: boolean }) {
@@ -25,8 +26,7 @@ function FaqList({ items, title, en = false }: { items: Faq[]; title?: string; e
   );
 }
 
-export function ServiceBody({ b, en = false }: { b: Body; en?: boolean }) {
-  const wa = en ? "Chat on WhatsApp" : "تواصل على واتساب";
+export function ServiceBody({ b, en = false, subject }: { b: Body; en?: boolean; subject?: string }) {
   const related = (b.related ?? []) as RelatedGroup[];
   return (
     <>
@@ -96,9 +96,9 @@ export function ServiceBody({ b, en = false }: { b: Body; en?: boolean }) {
             {b.cta.paras.map((p, i) => (
               <Rich key={i} html={p} className="reveal" />
             ))}
-            <a className="btn btn-accent btn-lg reveal" href="https://wa.me/966544668836" rel="noopener">
-              {wa}
-            </a>
+            <div className="reveal">
+              <ConsultCta subject={subject} lang={en ? "en" : "ar"} />
+            </div>
           </div>
         </section>
       ) : null}
@@ -125,8 +125,7 @@ export function ServiceBody({ b, en = false }: { b: Body; en?: boolean }) {
   );
 }
 
-export function ArticleBody({ b, en = false }: { b: Body; en?: boolean }) {
-  const wa = en ? "Chat on WhatsApp" : "تواصل على واتساب";
+export function ArticleBody({ b, en = false, subject }: { b: Body; en?: boolean; subject?: string }) {
   const related = (b.related ?? []) as ArticleRelated[];
   return (
     <>
@@ -182,9 +181,9 @@ export function ArticleBody({ b, en = false }: { b: Body; en?: boolean }) {
             {b.cta.paras.map((p, i) => (
               <Rich key={i} html={p} className="reveal" />
             ))}
-            <a className="btn btn-accent btn-lg reveal" href="https://wa.me/966544668836" rel="noopener">
-              {wa}
-            </a>
+            <div className="reveal">
+              <ConsultCta subject={subject} lang={en ? "en" : "ar"} />
+            </div>
           </div>
         </section>
       ) : null}

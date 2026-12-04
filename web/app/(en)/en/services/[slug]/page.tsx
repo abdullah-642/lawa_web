@@ -54,7 +54,7 @@ export default async function EnServicePage({ params }: { params: Promise<{ slug
             <h1 className="page-title">{p.h1}</h1>
           </div>
         </header>
-        <ServiceBody b={b} en />
+        <ServiceBody b={b} en subject={p.h1} />
       </main>
       <SiteFooter columns={FOOT_EN} rights="All rights reserved" en />
     </>

@@ -1,0 +1,1438 @@
+[
+ {
+  "title": "Spa, sauna, steam and salt",
+  "lead": "Fit-out and operating guides for wet and thermal rooms across Saudi Arabia.",
+  "cards": [
+   {
+    "href": "/en/blog/execution-spa-riyadh",
+    "title": "Fitting out a spa in Riyadh",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out a spa in Riyadh: the order of the stages, decisions about the steam room and the sauna, the checks before anything is covered.",
+    "meta": "2026-08-31"
+   },
+   {
+    "href": "/en/blog/materials-salt-cave-dammam",
+    "title": "Materials and finishes for a salt cave in Dammam",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a salt cave in Dammam: Himalayan salt block and granular salt, how to compare them, the fixing system, and what goes in the.",
+    "meta": "2026-09-01"
+   },
+   {
+    "href": "/en/blog/hvac-ice-room-dammam",
+    "title": "Ventilation and cooling in an ice room in Dammam",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for an ice room in Dammam: air renewal, room pressure, the flake ice machine, and preventing condensation outside the.",
+    "meta": "2026-09-02"
+   },
+   {
+    "href": "/en/blog/lighting-sauna-dammam",
+    "title": "Power and lighting in a sauna in Dammam",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a sauna in Dammam: loads, circuit separation, lighting the tiered benches, colour temperature and rendering, and the.",
+    "meta": "2026-09-02"
+   },
+   {
+    "href": "/en/blog/plumbing-steam-room-dammam",
+    "title": "Plumbing and waterproofing in a steam room in Dammam",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a steam room in Dammam: falls, drain positions, membrane continuity, and the pre-finish tests that prevent droplets.",
+    "meta": "2026-09-02"
+   },
+   {
+    "href": "/en/blog/permits-jacuzzi-khobar",
+    "title": "Approvals and authorities for a jacuzzi in Khobar",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a jacuzzi in Khobar: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-09-03"
+   },
+   {
+    "href": "/en/blog/cost-spa-jeddah",
+    "title": "What drives the cost of a spa in Jeddah",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of a spa in Jeddah: the condition of the space, the grade of glass mosaic, the work around the steam generator, and the items.",
+    "meta": "2026-09-07"
+   },
+   {
+    "href": "/en/blog/hvac-salt-cave-taif",
+    "title": "Ventilation and cooling in a salt cave in Taif",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a salt cave in Taif: air renewal, room pressure, the halogenerator, and preventing humidity dissolving the block.",
+    "meta": "2026-09-08"
+   },
+   {
+    "href": "/en/blog/lighting-ice-room-abha",
+    "title": "Power and lighting in an ice room in Abha",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for an ice room in Abha: loads, circuit separation, lighting the crushed-ice well, colour temperature and rendering, and the.",
+    "meta": "2026-09-09"
+   },
+   {
+    "href": "/en/blog/plumbing-sauna-khamis-mushait",
+    "title": "Plumbing and waterproofing in a sauna in Khamis Mushait",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a sauna in Khamis Mushait: falls, drain positions, membrane continuity, and the pre-finish tests that prevent exposed.",
+    "meta": "2026-09-09"
+   },
+   {
+    "href": "/en/blog/permits-steam-room-tabuk",
+    "title": "Approvals and authorities for a steam room in Tabuk",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a steam room in Tabuk: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval.",
+    "meta": "2026-09-09"
+   },
+   {
+    "href": "/en/blog/timeline-jacuzzi-buraidah",
+    "title": "Stages and programme for a jacuzzi in Buraidah",
+    "cat": "Programme",
+    "excerpt": "How the stages of a jacuzzi in Buraidah are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-09-09"
+   },
+   {
+    "href": "/en/blog/contractor-spa-riyadh",
+    "title": "Choosing a contractor for a spa in Riyadh",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a spa in Riyadh: what to ask for before signing, how to read the quote, and the questions that reveal real experience of the.",
+    "meta": "2026-09-14"
+   },
+   {
+    "href": "/en/blog/lighting-salt-cave-dammam",
+    "title": "Power and lighting in a salt cave in Dammam",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a salt cave in Dammam: loads, circuit separation, lighting the backlit salt wall, colour temperature and rendering, and the.",
+    "meta": "2026-09-15"
+   },
+   {
+    "href": "/en/blog/plumbing-ice-room-dammam",
+    "title": "Plumbing and waterproofing in an ice room in Dammam",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in an ice room in Dammam: falls, drain positions, membrane continuity, and the pre-finish tests that prevent ice forming.",
+    "meta": "2026-09-16"
+   },
+   {
+    "href": "/en/blog/permits-sauna-dammam",
+    "title": "Approvals and authorities for a sauna in Dammam",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a sauna in Dammam: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-09-16"
+   },
+   {
+    "href": "/en/blog/timeline-steam-room-dammam",
+    "title": "Stages and programme for a steam room in Dammam",
+    "cat": "Programme",
+    "excerpt": "How the stages of a steam room in Dammam are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-09-16"
+   },
+   {
+    "href": "/en/blog/maintenance-jacuzzi-khobar",
+    "title": "Operating and maintaining a jacuzzi in Khobar",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a jacuzzi in Khobar: what to check daily, weekly and annually, servicing the jet pumps, and how to stop drainage that.",
+    "meta": "2026-09-16"
+   },
+   {
+    "href": "/en/blog/mistakes-spa-jeddah",
+    "title": "Common mistakes in a spa in Jeddah",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a spa in Jeddah: water escaping around the tile perimeter, errors around the steam room, and what gets forgotten about the steam.",
+    "meta": "2026-09-21"
+   },
+   {
+    "href": "/en/blog/plumbing-salt-cave-taif",
+    "title": "Plumbing and waterproofing in a salt cave in Taif",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a salt cave in Taif: falls, drain positions, membrane continuity, and the pre-finish tests that prevent salt.",
+    "meta": "2026-09-22"
+   },
+   {
+    "href": "/en/blog/permits-ice-room-abha",
+    "title": "Approvals and authorities for an ice room in Abha",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out an ice room in Abha: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-09-22"
+   },
+   {
+    "href": "/en/blog/timeline-sauna-khamis-mushait",
+    "title": "Stages and programme for a sauna in Khamis Mushait",
+    "cat": "Programme",
+    "excerpt": "How the stages of a sauna in Khamis Mushait are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-09-23"
+   },
+   {
+    "href": "/en/blog/maintenance-steam-room-tabuk",
+    "title": "Operating and maintaining a steam room in Tabuk",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a steam room in Tabuk: what to check daily, weekly and annually, servicing the steam generator, and how to stop a.",
+    "meta": "2026-09-23"
+   },
+   {
+    "href": "/en/blog/handover-jacuzzi-buraidah",
+    "title": "Taking handover of a jacuzzi in Buraidah",
+    "cat": "Handover",
+    "excerpt": "How a jacuzzi in Buraidah is accepted: what to inspect in the tub and the slip-resistant surround, what to run, and what paperwork to demand before signing.",
+    "meta": "2026-09-23"
+   },
+   {
+    "href": "/en/blog/materials-spa-riyadh",
+    "title": "Materials and finishes for a spa in Riyadh",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a spa in Riyadh: glass mosaic and treated natural stone, how to compare them, the fixing system, and what goes in the specification so.",
+    "meta": "2026-09-28"
+   },
+   {
+    "href": "/en/blog/permits-salt-cave-dammam",
+    "title": "Approvals and authorities for a salt cave in Dammam",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a salt cave in Dammam: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval.",
+    "meta": "2026-09-29"
+   },
+   {
+    "href": "/en/blog/timeline-ice-room-dammam",
+    "title": "Stages and programme for an ice room in Dammam",
+    "cat": "Programme",
+    "excerpt": "How the stages of an ice room in Dammam are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-09-29"
+   },
+   {
+    "href": "/en/blog/maintenance-sauna-dammam",
+    "title": "Operating and maintaining a sauna in Dammam",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a sauna in Dammam: what to check daily, weekly and annually, servicing the sauna heater, and how to stop ventilation.",
+    "meta": "2026-09-30"
+   },
+   {
+    "href": "/en/blog/handover-steam-room-dammam",
+    "title": "Taking handover of a steam room in Dammam",
+    "cat": "Handover",
+    "excerpt": "How a steam room in Dammam is accepted: what to inspect in the steam bench and the sloped ceiling that sheds droplets, what to run, and what paperwork to.",
+    "meta": "2026-09-30"
+   },
+   {
+    "href": "/en/blog/design-jacuzzi-khobar",
+    "title": "Designing a jacuzzi in Khobar",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a jacuzzi in Khobar is built: arranging the spaces, the visitor's movement, identity through acrylic and light, and what to settle early.",
+    "meta": "2026-09-30"
+   },
+   {
+    "href": "/en/blog/hvac-spa-jeddah",
+    "title": "Ventilation and cooling in a spa in Jeddah",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a spa in Jeddah: air renewal, room pressure, the steam generator, and preventing condensation on cold surfaces.",
+    "meta": "2026-10-05"
+   },
+   {
+    "href": "/en/blog/timeline-salt-cave-taif",
+    "title": "Stages and programme for a salt cave in Taif",
+    "cat": "Programme",
+    "excerpt": "How the stages of a salt cave in Taif are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-10-06"
+   },
+   {
+    "href": "/en/blog/maintenance-ice-room-abha",
+    "title": "Operating and maintaining an ice room in Abha",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for an ice room in Abha: what to check daily, weekly and annually, servicing the flake ice machine, and how to stop a door.",
+    "meta": "2026-10-06"
+   },
+   {
+    "href": "/en/blog/handover-sauna-khamis-mushait",
+    "title": "Taking handover of a sauna in Khamis Mushait",
+    "cat": "Handover",
+    "excerpt": "How a sauna in Khamis Mushait is accepted: what to inspect in the tiered benches and the heater position, what to run, and what paperwork to demand before.",
+    "meta": "2026-10-07"
+   },
+   {
+    "href": "/en/blog/design-steam-room-tabuk",
+    "title": "Designing a steam room in Tabuk",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a steam room in Tabuk is built: arranging the spaces, the visitor's movement, identity through glass mosaic and light, and what to settle.",
+    "meta": "2026-10-07"
+   },
+   {
+    "href": "/en/blog/checklist-jacuzzi-buraidah",
+    "title": "A checklist for a jacuzzi in Buraidah",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for a jacuzzi in Buraidah: what to review before signing, during the works, before anything is covered, and at handover — item by item.",
+    "meta": "2026-10-07"
+   },
+   {
+    "href": "/en/blog/lighting-spa-riyadh",
+    "title": "Power and lighting in a spa in Riyadh",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a spa in Riyadh: loads, circuit separation, lighting the steam room, colour temperature and rendering, and the operating.",
+    "meta": "2026-10-12"
+   },
+   {
+    "href": "/en/blog/maintenance-salt-cave-dammam",
+    "title": "Operating and maintaining a salt cave in Dammam",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a salt cave in Dammam: what to check daily, weekly and annually, servicing the halogenerator, and how to stop the wall.",
+    "meta": "2026-10-13"
+   },
+   {
+    "href": "/en/blog/handover-ice-room-dammam",
+    "title": "Taking handover of an ice room in Dammam",
+    "cat": "Handover",
+    "excerpt": "How an ice room in Dammam is accepted: what to inspect in the crushed-ice well and the chilled bench, what to run, and what paperwork to demand before.",
+    "meta": "2026-10-13"
+   },
+   {
+    "href": "/en/blog/design-sauna-dammam",
+    "title": "Designing a sauna in Dammam",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a sauna in Dammam is built: arranging the spaces, the visitor's movement, identity through aspen and light, and what to settle early versus.",
+    "meta": "2026-10-14"
+   },
+   {
+    "href": "/en/blog/checklist-steam-room-dammam",
+    "title": "A checklist for a steam room in Dammam",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for a steam room in Dammam: what to review before signing, during the works, before anything is covered, and at handover — item by item.",
+    "meta": "2026-10-14"
+   },
+   {
+    "href": "/en/blog/small-jacuzzi-khobar",
+    "title": "Fitting out a jacuzzi in a small space in Khobar",
+    "cat": "Small spaces",
+    "excerpt": "How a jacuzzi is fitted out in a small space in Khobar: arranging the tub and the slip-resistant surround, what to combine and what never to, and what widens.",
+    "meta": "2026-10-14"
+   },
+   {
+    "href": "/en/blog/plumbing-spa-jeddah",
+    "title": "Plumbing and waterproofing in a spa in Jeddah",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a spa in Jeddah: falls, drain positions, membrane continuity, and the pre-finish tests that prevent water escaping.",
+    "meta": "2026-10-19"
+   },
+   {
+    "href": "/en/blog/handover-salt-cave-taif",
+    "title": "Taking handover of a salt cave in Taif",
+    "cat": "Handover",
+    "excerpt": "How a salt cave in Taif is accepted: what to inspect in the backlit salt wall and the granular salt floor, what to run, and what paperwork to demand before.",
+    "meta": "2026-10-20"
+   },
+   {
+    "href": "/en/blog/design-ice-room-abha",
+    "title": "Designing an ice room in Abha",
+    "cat": "Design and identity",
+    "excerpt": "How the design of an ice room in Abha is built: arranging the spaces, the visitor's movement, identity through insulated sandwich panel and light, and what.",
+    "meta": "2026-10-20"
+   },
+   {
+    "href": "/en/blog/checklist-sauna-khamis-mushait",
+    "title": "A checklist for a sauna in Khamis Mushait",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for a sauna in Khamis Mushait: what to review before signing, during the works, before anything is covered, and at handover — item by.",
+    "meta": "2026-10-21"
+   },
+   {
+    "href": "/en/blog/small-steam-room-tabuk",
+    "title": "Fitting out a steam room in a small space in Tabuk",
+    "cat": "Small spaces",
+    "excerpt": "How a steam room is fitted out in a small space in Tabuk: arranging the steam bench and the sloped ceiling that sheds droplets, what to combine and what.",
+    "meta": "2026-10-21"
+   },
+   {
+    "href": "/en/blog/acoustics-jacuzzi-buraidah",
+    "title": "Sound and acoustic separation in a jacuzzi in Buraidah",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in a jacuzzi in Buraidah: insulation versus absorption, reverberation in the slip-resistant surround, noise from the jet pumps, and what.",
+    "meta": "2026-10-21"
+   },
+   {
+    "href": "/en/blog/permits-spa-riyadh",
+    "title": "Approvals and authorities for a spa in Riyadh",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a spa in Riyadh: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-10-26"
+   },
+   {
+    "href": "/en/blog/design-salt-cave-dammam",
+    "title": "Designing a salt cave in Dammam",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a salt cave in Dammam is built: arranging the spaces, the visitor's movement, identity through Himalayan salt block and light, and what to.",
+    "meta": "2026-10-27"
+   },
+   {
+    "href": "/en/blog/checklist-ice-room-dammam",
+    "title": "A checklist for an ice room in Dammam",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for an ice room in Dammam: what to review before signing, during the works, before anything is covered, and at handover — item by item.",
+    "meta": "2026-10-27"
+   },
+   {
+    "href": "/en/blog/small-sauna-dammam",
+    "title": "Fitting out a sauna in a small space in Dammam",
+    "cat": "Small spaces",
+    "excerpt": "How a sauna is fitted out in a small space in Dammam: arranging the tiered benches and the heater position, what to combine and what never to, and what.",
+    "meta": "2026-10-28"
+   },
+   {
+    "href": "/en/blog/acoustics-steam-room-dammam",
+    "title": "Sound and acoustic separation in a steam room in Dammam",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in a steam room in Dammam: insulation versus absorption, reverberation in the sloped ceiling that sheds droplets, noise from the steam.",
+    "meta": "2026-10-28"
+   },
+   {
+    "href": "/en/blog/execution-jacuzzi-khobar",
+    "title": "Fitting out a jacuzzi in Khobar",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out a jacuzzi in Khobar: the order of the stages, decisions about the tub and the slip-resistant surround, the checks before.",
+    "meta": "2026-10-28"
+   },
+   {
+    "href": "/en/blog/timeline-spa-jeddah",
+    "title": "Stages and programme for a spa in Jeddah",
+    "cat": "Programme",
+    "excerpt": "How the stages of a spa in Jeddah are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision halting.",
+    "meta": "2026-11-02"
+   }
+  ]
+ },
+ {
+  "title": "Salons and nail spas",
+  "lead": "What separates a salon that runs for years from one refitted after one.",
+  "cards": [
+   {
+    "href": "/en/blog/cost-nail-spa-riyadh",
+    "title": "What drives the cost of a nail spa in Riyadh",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of a nail spa in Riyadh: the condition of the space, the grade of quartz worktops, the work around local extract at every.",
+    "meta": "2026-08-31"
+   },
+   {
+    "href": "/en/blog/contractor-ladies-salon-riyadh",
+    "title": "Choosing a contractor for a ladies salon in Riyadh",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a ladies salon in Riyadh: what to ask for before signing, how to read the quote, and the questions that reveal real experience.",
+    "meta": "2026-09-01"
+   },
+   {
+    "href": "/en/blog/mistakes-barber-riyadh",
+    "title": "Common mistakes in a barber shop in Riyadh",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a barber shop in Riyadh: hair clogging the drain, errors around the barber chairs, and what gets forgotten about the wash basins —.",
+    "meta": "2026-09-01"
+   },
+   {
+    "href": "/en/blog/contractor-nail-spa-jeddah",
+    "title": "Choosing a contractor for a nail spa in Jeddah",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a nail spa in Jeddah: what to ask for before signing, how to read the quote, and the questions that reveal real experience of.",
+    "meta": "2026-09-07"
+   },
+   {
+    "href": "/en/blog/mistakes-ladies-salon-makkah",
+    "title": "Common mistakes in a ladies salon in Makkah",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a ladies salon in Makkah: lighting that shifts the colour of a tint, errors around the styling chairs, and what gets forgotten.",
+    "meta": "2026-09-08"
+   },
+   {
+    "href": "/en/blog/materials-barber-madinah",
+    "title": "Materials and finishes for a barber shop in Madinah",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a barber shop in Madinah: tanned leather and coated steel, how to compare them, the fixing system, and what goes in the specification.",
+    "meta": "2026-09-08"
+   },
+   {
+    "href": "/en/blog/mistakes-nail-spa-riyadh",
+    "title": "Common mistakes in a nail spa in Riyadh",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a nail spa in Riyadh: chemical vapour building up, errors around the pedicure chair run, and what gets forgotten about local.",
+    "meta": "2026-09-14"
+   },
+   {
+    "href": "/en/blog/materials-ladies-salon-riyadh",
+    "title": "Materials and finishes for a ladies salon in Riyadh",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a ladies salon in Riyadh: large mirrors and pale marble, how to compare them, the fixing system, and what goes in the specification so.",
+    "meta": "2026-09-15"
+   },
+   {
+    "href": "/en/blog/hvac-barber-riyadh",
+    "title": "Ventilation and cooling in a barber shop in Riyadh",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a barber shop in Riyadh: air renewal, room pressure, the wash basins, and preventing lighting that throws a shadow.",
+    "meta": "2026-09-15"
+   },
+   {
+    "href": "/en/blog/materials-nail-spa-jeddah",
+    "title": "Materials and finishes for a nail spa in Jeddah",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a nail spa in Jeddah: quartz worktops and veneered timber, how to compare them, the fixing system, and what goes in the specification.",
+    "meta": "2026-09-21"
+   },
+   {
+    "href": "/en/blog/hvac-ladies-salon-makkah",
+    "title": "Ventilation and cooling in a ladies salon in Makkah",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a ladies salon in Makkah: air renewal, room pressure, the backwash units, and preventing backwash drainage before.",
+    "meta": "2026-09-22"
+   },
+   {
+    "href": "/en/blog/lighting-barber-madinah",
+    "title": "Power and lighting in a barber shop in Madinah",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a barber shop in Madinah: loads, circuit separation, lighting the barber chairs, colour temperature and rendering, and the.",
+    "meta": "2026-09-22"
+   },
+   {
+    "href": "/en/blog/hvac-nail-spa-riyadh",
+    "title": "Ventilation and cooling in a nail spa in Riyadh",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a nail spa in Riyadh: air renewal, room pressure, local extract at every station, and preventing surfaces scratched.",
+    "meta": "2026-09-28"
+   },
+   {
+    "href": "/en/blog/lighting-ladies-salon-riyadh",
+    "title": "Power and lighting in a ladies salon in Riyadh",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a ladies salon in Riyadh: loads, circuit separation, lighting the styling chairs, colour temperature and rendering, and the.",
+    "meta": "2026-09-28"
+   },
+   {
+    "href": "/en/blog/plumbing-barber-riyadh",
+    "title": "Plumbing and waterproofing in a barber shop in Riyadh",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a barber shop in Riyadh: falls, drain positions, membrane continuity, and the pre-finish tests that prevent hair.",
+    "meta": "2026-09-29"
+   },
+   {
+    "href": "/en/blog/lighting-nail-spa-jeddah",
+    "title": "Power and lighting in a nail spa in Jeddah",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a nail spa in Jeddah: loads, circuit separation, lighting the pedicure chair run, colour temperature and rendering, and the.",
+    "meta": "2026-10-05"
+   },
+   {
+    "href": "/en/blog/plumbing-ladies-salon-makkah",
+    "title": "Plumbing and waterproofing in a ladies salon in Makkah",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a ladies salon in Makkah: falls, drain positions, membrane continuity, and the pre-finish tests that prevent lighting.",
+    "meta": "2026-10-05"
+   },
+   {
+    "href": "/en/blog/permits-barber-madinah",
+    "title": "Approvals and authorities for a barber shop in Madinah",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a barber shop in Madinah: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval.",
+    "meta": "2026-10-06"
+   },
+   {
+    "href": "/en/blog/plumbing-nail-spa-riyadh",
+    "title": "Plumbing and waterproofing in a nail spa in Riyadh",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a nail spa in Riyadh: falls, drain positions, membrane continuity, and the pre-finish tests that prevent chemical.",
+    "meta": "2026-10-12"
+   },
+   {
+    "href": "/en/blog/permits-ladies-salon-riyadh",
+    "title": "Approvals and authorities for a ladies salon in Riyadh",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a ladies salon in Riyadh: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval.",
+    "meta": "2026-10-12"
+   },
+   {
+    "href": "/en/blog/timeline-barber-riyadh",
+    "title": "Stages and programme for a barber shop in Riyadh",
+    "cat": "Programme",
+    "excerpt": "How the stages of a barber shop in Riyadh are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-10-13"
+   },
+   {
+    "href": "/en/blog/permits-nail-spa-jeddah",
+    "title": "Approvals and authorities for a nail spa in Jeddah",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a nail spa in Jeddah: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-10-19"
+   },
+   {
+    "href": "/en/blog/timeline-ladies-salon-makkah",
+    "title": "Stages and programme for a ladies salon in Makkah",
+    "cat": "Programme",
+    "excerpt": "How the stages of a ladies salon in Makkah are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-10-19"
+   },
+   {
+    "href": "/en/blog/maintenance-barber-madinah",
+    "title": "Operating and maintaining a barber shop in Madinah",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a barber shop in Madinah: what to check daily, weekly and annually, servicing the wash basins, and how to stop waiting.",
+    "meta": "2026-10-20"
+   },
+   {
+    "href": "/en/blog/timeline-nail-spa-riyadh",
+    "title": "Stages and programme for a nail spa in Riyadh",
+    "cat": "Programme",
+    "excerpt": "How the stages of a nail spa in Riyadh are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-10-26"
+   },
+   {
+    "href": "/en/blog/maintenance-ladies-salon-riyadh",
+    "title": "Operating and maintaining a ladies salon in Riyadh",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a ladies salon in Riyadh: what to check daily, weekly and annually, servicing the backwash units, and how to stop noise.",
+    "meta": "2026-10-26"
+   },
+   {
+    "href": "/en/blog/handover-barber-riyadh",
+    "title": "Taking handover of a barber shop in Riyadh",
+    "cat": "Handover",
+    "excerpt": "How a barber shop in Riyadh is accepted: what to inspect in the barber chairs and the straight-razor station, what to run, and what paperwork to demand.",
+    "meta": "2026-10-27"
+   },
+   {
+    "href": "/en/blog/maintenance-nail-spa-jeddah",
+    "title": "Operating and maintaining a nail spa in Jeddah",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a nail spa in Jeddah: what to check daily, weekly and annually, servicing local extract at every station, and how to.",
+    "meta": "2026-11-02"
+   }
+  ]
+ },
+ {
+  "title": "Offices, clinics and pharmacies",
+  "lead": "Acoustic and visual focus, routes that never cross, finishes that can be maintained.",
+  "cards": [
+   {
+    "href": "/en/blog/timeline-office-khobar",
+    "title": "Stages and programme for an office in Khobar",
+    "cat": "Programme",
+    "excerpt": "How the stages of an office in Khobar are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-09-03"
+   },
+   {
+    "href": "/en/blog/maintenance-clinic-khobar",
+    "title": "Operating and maintaining a clinic in Khobar",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a clinic in Khobar: what to check daily, weekly and annually, servicing the sterilisers, and how to stop light too weak.",
+    "meta": "2026-09-03"
+   },
+   {
+    "href": "/en/blog/hvac-pharmacy-jeddah",
+    "title": "Ventilation and cooling in a pharmacy in Jeddah",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a pharmacy in Jeddah: air renewal, room pressure, the pharmaceutical fridges, and preventing a shelf above easy.",
+    "meta": "2026-09-07"
+   },
+   {
+    "href": "/en/blog/maintenance-office-unaizah",
+    "title": "Operating and maintaining an office in Unaizah",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for an office in Unaizah: what to check daily, weekly and annually, servicing the data network, and how to stop light.",
+    "meta": "2026-09-10"
+   },
+   {
+    "href": "/en/blog/handover-clinic-hail",
+    "title": "Taking handover of a clinic in Hail",
+    "cat": "Handover",
+    "excerpt": "How a clinic in Hail is accepted: what to inspect in the treatment room and the waiting area, what to run, and what paperwork to demand before signing.",
+    "meta": "2026-09-10"
+   },
+   {
+    "href": "/en/blog/lighting-pharmacy-baha",
+    "title": "Power and lighting in a pharmacy in Al Baha",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a pharmacy in Al Baha: loads, circuit separation, lighting the dispensing counter, colour temperature and rendering, and the.",
+    "meta": "2026-09-14"
+   },
+   {
+    "href": "/en/blog/handover-office-khobar",
+    "title": "Taking handover of an office in Khobar",
+    "cat": "Handover",
+    "excerpt": "How an office in Khobar is accepted: what to inspect in the open floor and the meeting rooms, what to run, and what paperwork to demand before signing.",
+    "meta": "2026-09-17"
+   },
+   {
+    "href": "/en/blog/design-clinic-khobar",
+    "title": "Designing a clinic in Khobar",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a clinic in Khobar is built: arranging the spaces, the visitor's movement, identity through non-porous surfaces and light, and what to.",
+    "meta": "2026-09-17"
+   },
+   {
+    "href": "/en/blog/plumbing-pharmacy-jeddah",
+    "title": "Plumbing and waterproofing in a pharmacy in Jeddah",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a pharmacy in Jeddah: falls, drain positions, membrane continuity, and the pre-finish tests that prevent light.",
+    "meta": "2026-09-21"
+   },
+   {
+    "href": "/en/blog/design-office-unaizah",
+    "title": "Designing an office in Unaizah",
+    "cat": "Design and identity",
+    "excerpt": "How the design of an office in Unaizah is built: arranging the spaces, the visitor's movement, identity through glazed partitions and light, and what to.",
+    "meta": "2026-09-24"
+   },
+   {
+    "href": "/en/blog/checklist-clinic-hail",
+    "title": "A checklist for a clinic in Hail",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for a clinic in Hail: what to review before signing, during the works, before anything is covered, and at handover — item by item.",
+    "meta": "2026-09-24"
+   },
+   {
+    "href": "/en/blog/permits-pharmacy-baha",
+    "title": "Approvals and authorities for a pharmacy in Al Baha",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a pharmacy in Al Baha: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval.",
+    "meta": "2026-09-28"
+   },
+   {
+    "href": "/en/blog/checklist-office-khobar",
+    "title": "A checklist for an office in Khobar",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for an office in Khobar: what to review before signing, during the works, before anything is covered, and at handover — item by item.",
+    "meta": "2026-10-01"
+   },
+   {
+    "href": "/en/blog/small-clinic-khobar",
+    "title": "Fitting out a clinic in a small space in Khobar",
+    "cat": "Small spaces",
+    "excerpt": "How a clinic is fitted out in a small space in Khobar: arranging the treatment room and the waiting area, what to combine and what never to, and what widens.",
+    "meta": "2026-10-01"
+   },
+   {
+    "href": "/en/blog/timeline-pharmacy-jeddah",
+    "title": "Stages and programme for a pharmacy in Jeddah",
+    "cat": "Programme",
+    "excerpt": "How the stages of a pharmacy in Jeddah are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-10-05"
+   },
+   {
+    "href": "/en/blog/small-office-unaizah",
+    "title": "Fitting out an office in a small space in Unaizah",
+    "cat": "Small spaces",
+    "excerpt": "How an office is fitted out in a small space in Unaizah: arranging the open floor and the meeting rooms, what to combine and what never to, and what widens.",
+    "meta": "2026-10-08"
+   },
+   {
+    "href": "/en/blog/acoustics-clinic-hail",
+    "title": "Sound and acoustic separation in a clinic in Hail",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in a clinic in Hail: insulation versus absorption, reverberation in the waiting area, noise from the sterilisers, and what must be built.",
+    "meta": "2026-10-08"
+   },
+   {
+    "href": "/en/blog/maintenance-pharmacy-baha",
+    "title": "Operating and maintaining a pharmacy in Al Baha",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a pharmacy in Al Baha: what to check daily, weekly and annually, servicing the pharmaceutical fridges, and how to stop.",
+    "meta": "2026-10-11"
+   },
+   {
+    "href": "/en/blog/acoustics-office-khobar",
+    "title": "Sound and acoustic separation in an office in Khobar",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in an office in Khobar: insulation versus absorption, reverberation in the meeting rooms, noise from the data network, and what must be.",
+    "meta": "2026-10-15"
+   },
+   {
+    "href": "/en/blog/execution-clinic-khobar",
+    "title": "Fitting out a clinic in Khobar",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out a clinic in Khobar: the order of the stages, decisions about the treatment room and the waiting area, the checks before.",
+    "meta": "2026-10-15"
+   },
+   {
+    "href": "/en/blog/handover-pharmacy-jeddah",
+    "title": "Taking handover of a pharmacy in Jeddah",
+    "cat": "Handover",
+    "excerpt": "How a pharmacy in Jeddah is accepted: what to inspect in the dispensing counter and the display shelving, what to run, and what paperwork to demand before.",
+    "meta": "2026-10-18"
+   },
+   {
+    "href": "/en/blog/execution-office-unaizah",
+    "title": "Fitting out an office in Unaizah",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out an office in Unaizah: the order of the stages, decisions about the open floor and the meeting rooms, the checks before.",
+    "meta": "2026-10-22"
+   },
+   {
+    "href": "/en/blog/cost-clinic-hail",
+    "title": "What drives the cost of a clinic in Hail",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of a clinic in Hail: the condition of the space, the grade of non-porous surfaces, the work around the sterilisers, and the.",
+    "meta": "2026-10-22"
+   },
+   {
+    "href": "/en/blog/design-pharmacy-baha",
+    "title": "Designing a pharmacy in Al Baha",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a pharmacy in Al Baha is built: arranging the spaces, the visitor's movement, identity through coated metal shelving and light, and what to.",
+    "meta": "2026-10-25"
+   },
+   {
+    "href": "/en/blog/cost-office-khobar",
+    "title": "What drives the cost of an office in Khobar",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of an office in Khobar: the condition of the space, the grade of glazed partitions, the work around the data network, and the.",
+    "meta": "2026-10-29"
+   },
+   {
+    "href": "/en/blog/contractor-clinic-khobar",
+    "title": "Choosing a contractor for a clinic in Khobar",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a clinic in Khobar: what to ask for before signing, how to read the quote, and the questions that reveal real experience of.",
+    "meta": "2026-10-29"
+   },
+   {
+    "href": "/en/blog/checklist-pharmacy-jeddah",
+    "title": "A checklist for a pharmacy in Jeddah",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for a pharmacy in Jeddah: what to review before signing, during the works, before anything is covered, and at handover — item by item.",
+    "meta": "2026-11-01"
+   }
+  ]
+ },
+ {
+  "title": "Restaurants, cafes and hospitality",
+  "lead": "A hot kitchen next to a quiet room, and one unit built many times over.",
+  "cards": [
+   {
+    "href": "/en/blog/handover-restaurant-khobar",
+    "title": "Taking handover of a restaurant in Khobar",
+    "cat": "Handover",
+    "excerpt": "How a restaurant in Khobar is accepted: what to inspect in the dining room and the hot kitchen, what to run, and what paperwork to demand before signing.",
+    "meta": "2026-09-03"
+   },
+   {
+    "href": "/en/blog/design-cafe-jubail",
+    "title": "Designing a cafe in Jubail",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a cafe in Jubail is built: arranging the spaces, the visitor's movement, identity through raw timber and light, and what to settle early.",
+    "meta": "2026-09-04"
+   },
+   {
+    "href": "/en/blog/checklist-hotel-apartments-jubail",
+    "title": "A checklist for hotel apartments in Jubail",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for hotel apartments in Jubail: what to review before signing, during the works, before anything is covered, and at handover — item by.",
+    "meta": "2026-09-04"
+   },
+   {
+    "href": "/en/blog/design-restaurant-najran",
+    "title": "Designing a restaurant in Najran",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a restaurant in Najran is built: arranging the spaces, the visitor's movement, identity through stainless steel and light, and what to.",
+    "meta": "2026-09-10"
+   },
+   {
+    "href": "/en/blog/checklist-cafe-jazan",
+    "title": "A checklist for a cafe in Jazan",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for a cafe in Jazan: what to review before signing, during the works, before anything is covered, and at handover — item by item.",
+    "meta": "2026-09-11"
+   },
+   {
+    "href": "/en/blog/small-hotel-apartments-yanbu",
+    "title": "Fitting out hotel apartments in a small space in Yanbu",
+    "cat": "Small spaces",
+    "excerpt": "How hotel apartments is fitted out in a small space in Yanbu: arranging the model unit and the lobby, what to combine and what never to, and what widens the.",
+    "meta": "2026-09-11"
+   },
+   {
+    "href": "/en/blog/checklist-restaurant-khobar",
+    "title": "A checklist for a restaurant in Khobar",
+    "cat": "Checklist",
+    "excerpt": "A working checklist for a restaurant in Khobar: what to review before signing, during the works, before anything is covered, and at handover — item by item.",
+    "meta": "2026-09-17"
+   },
+   {
+    "href": "/en/blog/small-cafe-jubail",
+    "title": "Fitting out a cafe in a small space in Jubail",
+    "cat": "Small spaces",
+    "excerpt": "How a cafe is fitted out in a small space in Jubail: arranging the bar and the order queue, what to combine and what never to, and what widens the feel of a.",
+    "meta": "2026-09-18"
+   },
+   {
+    "href": "/en/blog/acoustics-hotel-apartments-jubail",
+    "title": "Sound and acoustic separation in hotel apartments in Jubail",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in hotel apartments in Jubail: insulation versus absorption, reverberation in the lobby, noise from housekeeping, and what must be built.",
+    "meta": "2026-09-18"
+   },
+   {
+    "href": "/en/blog/small-restaurant-najran",
+    "title": "Fitting out a restaurant in a small space in Najran",
+    "cat": "Small spaces",
+    "excerpt": "How a restaurant is fitted out in a small space in Najran: arranging the dining room and the hot kitchen, what to combine and what never to, and what widens.",
+    "meta": "2026-09-24"
+   },
+   {
+    "href": "/en/blog/acoustics-cafe-jazan",
+    "title": "Sound and acoustic separation in a cafe in Jazan",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in a cafe in Jazan: insulation versus absorption, reverberation in the order queue, noise from the espresso machine, and what must be.",
+    "meta": "2026-09-25"
+   },
+   {
+    "href": "/en/blog/execution-hotel-apartments-yanbu",
+    "title": "Fitting out hotel apartments in Yanbu",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out hotel apartments in Yanbu: the order of the stages, decisions about the model unit and the lobby, the checks before anything.",
+    "meta": "2026-09-25"
+   },
+   {
+    "href": "/en/blog/acoustics-restaurant-khobar",
+    "title": "Sound and acoustic separation in a restaurant in Khobar",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in a restaurant in Khobar: insulation versus absorption, reverberation in the hot kitchen, noise from the extract hood, and what must be.",
+    "meta": "2026-10-01"
+   },
+   {
+    "href": "/en/blog/execution-cafe-jubail",
+    "title": "Fitting out a cafe in Jubail",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out a cafe in Jubail: the order of the stages, decisions about the bar and the order queue, the checks before anything is covered.",
+    "meta": "2026-10-02"
+   },
+   {
+    "href": "/en/blog/cost-hotel-apartments-jubail",
+    "title": "What drives the cost of hotel apartments in Jubail",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of hotel apartments in Jubail: the condition of the space, the grade of contract carpet, the work around housekeeping, and the.",
+    "meta": "2026-10-02"
+   },
+   {
+    "href": "/en/blog/execution-restaurant-najran",
+    "title": "Fitting out a restaurant in Najran",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out a restaurant in Najran: the order of the stages, decisions about the dining room and the hot kitchen, the checks before.",
+    "meta": "2026-10-08"
+   },
+   {
+    "href": "/en/blog/cost-cafe-jazan",
+    "title": "What drives the cost of a cafe in Jazan",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of a cafe in Jazan: the condition of the space, the grade of raw timber, the work around the espresso machine, and the items.",
+    "meta": "2026-10-09"
+   },
+   {
+    "href": "/en/blog/contractor-hotel-apartments-yanbu",
+    "title": "Choosing a contractor for hotel apartments in Yanbu",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for hotel apartments in Yanbu: what to ask for before signing, how to read the quote, and the questions that reveal real.",
+    "meta": "2026-10-09"
+   },
+   {
+    "href": "/en/blog/cost-restaurant-khobar",
+    "title": "What drives the cost of a restaurant in Khobar",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of a restaurant in Khobar: the condition of the space, the grade of stainless steel, the work around the extract hood, and the.",
+    "meta": "2026-10-15"
+   },
+   {
+    "href": "/en/blog/contractor-cafe-jubail",
+    "title": "Choosing a contractor for a cafe in Jubail",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a cafe in Jubail: what to ask for before signing, how to read the quote, and the questions that reveal real experience of the.",
+    "meta": "2026-10-16"
+   },
+   {
+    "href": "/en/blog/mistakes-hotel-apartments-jubail",
+    "title": "Common mistakes in hotel apartments in Jubail",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in hotel apartments in Jubail: sound carrying between two units, errors around the model unit, and what gets forgotten about.",
+    "meta": "2026-10-16"
+   },
+   {
+    "href": "/en/blog/contractor-restaurant-najran",
+    "title": "Choosing a contractor for a restaurant in Najran",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a restaurant in Najran: what to ask for before signing, how to read the quote, and the questions that reveal real experience.",
+    "meta": "2026-10-22"
+   },
+   {
+    "href": "/en/blog/mistakes-cafe-jazan",
+    "title": "Common mistakes in a cafe in Jazan",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a cafe in Jazan: a queue blocking the entrance, errors around the bar, and what gets forgotten about the espresso machine — with.",
+    "meta": "2026-10-23"
+   },
+   {
+    "href": "/en/blog/materials-hotel-apartments-yanbu",
+    "title": "Materials and finishes for hotel apartments in Yanbu",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for hotel apartments in Yanbu: contract carpet and treated engineered board, how to compare them, the fixing system, and what goes in the.",
+    "meta": "2026-10-23"
+   },
+   {
+    "href": "/en/blog/mistakes-restaurant-khobar",
+    "title": "Common mistakes in a restaurant in Khobar",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a restaurant in Khobar: grease carrying into the dining room, errors around the dining room, and what gets forgotten about the.",
+    "meta": "2026-10-29"
+   },
+   {
+    "href": "/en/blog/materials-cafe-jubail",
+    "title": "Materials and finishes for a cafe in Jubail",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a cafe in Jubail: raw timber and polished concrete, how to compare them, the fixing system, and what goes in the specification so a.",
+    "meta": "2026-10-30"
+   },
+   {
+    "href": "/en/blog/hvac-hotel-apartments-jubail",
+    "title": "Ventilation and cooling in hotel apartments in Jubail",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for hotel apartments in Jubail: air renewal, room pressure, housekeeping, and preventing finishes that cannot take fast.",
+    "meta": "2026-10-30"
+   }
+  ]
+ },
+ {
+  "title": "Retail, gyms and laundries",
+  "lead": "Every square metre measured by what it produces, and finishes that take the turnover.",
+  "cards": [
+   {
+    "href": "/en/blog/small-retail-jubail",
+    "title": "Fitting out a retail showroom in a small space in Jubail",
+    "cat": "Small spaces",
+    "excerpt": "How a retail showroom is fitted out in a small space in Jubail: arranging the window display and the sales aisle, what to combine and what never to, and what.",
+    "meta": "2026-09-04"
+   },
+   {
+    "href": "/en/blog/acoustics-gym-jubail",
+    "title": "Sound and acoustic separation in a gym in Jubail",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in a gym in Jubail: insulation versus absorption, reverberation in the cardio zone, noise from air renewal, and what must be built.",
+    "meta": "2026-09-05"
+   },
+   {
+    "href": "/en/blog/materials-laundry-jeddah",
+    "title": "Materials and finishes for a laundry in Jeddah",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a laundry in Jeddah: porcelain tile and stainless steel, how to compare them, the fixing system, and what goes in the specification so.",
+    "meta": "2026-09-06"
+   },
+   {
+    "href": "/en/blog/acoustics-retail-dhahran",
+    "title": "Sound and acoustic separation in a retail showroom in Dhahran",
+    "cat": "Acoustics",
+    "excerpt": "How sound is handled in a retail showroom in Dhahran: insulation versus absorption, reverberation in the sales aisle, noise from track lighting, and what.",
+    "meta": "2026-09-11"
+   },
+   {
+    "href": "/en/blog/execution-gym-qatif",
+    "title": "Fitting out a gym in Qatif",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out a gym in Qatif: the order of the stages, decisions about the weights floor and the cardio zone, the checks before anything is.",
+    "meta": "2026-09-12"
+   },
+   {
+    "href": "/en/blog/hvac-laundry-arar",
+    "title": "Ventilation and cooling in a laundry in Arar",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a laundry in Arar: air renewal, room pressure, the washers and dryers, and preventing drainage that cannot take the.",
+    "meta": "2026-09-13"
+   },
+   {
+    "href": "/en/blog/execution-retail-jubail",
+    "title": "Fitting out a retail showroom in Jubail",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out a retail showroom in Jubail: the order of the stages, decisions about the window display and the sales aisle, the checks.",
+    "meta": "2026-09-18"
+   },
+   {
+    "href": "/en/blog/cost-gym-jubail",
+    "title": "What drives the cost of a gym in Jubail",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of a gym in Jubail: the condition of the space, the grade of recycled rubber flooring, the work around air renewal, and the.",
+    "meta": "2026-09-19"
+   },
+   {
+    "href": "/en/blog/lighting-laundry-jeddah",
+    "title": "Power and lighting in a laundry in Jeddah",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a laundry in Jeddah: loads, circuit separation, lighting the drop-off counter, colour temperature and rendering, and the.",
+    "meta": "2026-09-20"
+   },
+   {
+    "href": "/en/blog/cost-retail-dhahran",
+    "title": "What drives the cost of a retail showroom in Dhahran",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of a retail showroom in Dhahran: the condition of the space, the grade of large glazing, the work around track lighting, and.",
+    "meta": "2026-09-25"
+   },
+   {
+    "href": "/en/blog/contractor-gym-qatif",
+    "title": "Choosing a contractor for a gym in Qatif",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a gym in Qatif: what to ask for before signing, how to read the quote, and the questions that reveal real experience of the.",
+    "meta": "2026-09-26"
+   },
+   {
+    "href": "/en/blog/plumbing-laundry-arar",
+    "title": "Plumbing and waterproofing in a laundry in Arar",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a laundry in Arar: falls, drain positions, membrane continuity, and the pre-finish tests that prevent steam reaching.",
+    "meta": "2026-09-27"
+   },
+   {
+    "href": "/en/blog/contractor-retail-jubail",
+    "title": "Choosing a contractor for a retail showroom in Jubail",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a retail showroom in Jubail: what to ask for before signing, how to read the quote, and the questions that reveal real.",
+    "meta": "2026-10-02"
+   },
+   {
+    "href": "/en/blog/mistakes-gym-jubail",
+    "title": "Common mistakes in a gym in Jubail",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a gym in Jubail: dropped-weight noise reaching the neighbours, errors around the weights floor, and what gets forgotten about air.",
+    "meta": "2026-10-03"
+   },
+   {
+    "href": "/en/blog/permits-laundry-jeddah",
+    "title": "Approvals and authorities for a laundry in Jeddah",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a laundry in Jeddah: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-10-04"
+   },
+   {
+    "href": "/en/blog/mistakes-retail-dhahran",
+    "title": "Common mistakes in a retail showroom in Dhahran",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a retail showroom in Dhahran: light shifting the colour of the goods, errors around the window display, and what gets forgotten.",
+    "meta": "2026-10-09"
+   },
+   {
+    "href": "/en/blog/materials-gym-qatif",
+    "title": "Materials and finishes for a gym in Qatif",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a gym in Qatif: recycled rubber flooring and large mirrors, how to compare them, the fixing system, and what goes in the specification.",
+    "meta": "2026-10-10"
+   },
+   {
+    "href": "/en/blog/timeline-laundry-arar",
+    "title": "Stages and programme for a laundry in Arar",
+    "cat": "Programme",
+    "excerpt": "How the stages of a laundry in Arar are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision halting.",
+    "meta": "2026-10-11"
+   },
+   {
+    "href": "/en/blog/materials-retail-jubail",
+    "title": "Materials and finishes for a retail showroom in Jubail",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a retail showroom in Jubail: large glazing and coated metal, how to compare them, the fixing system, and what goes in the.",
+    "meta": "2026-10-16"
+   },
+   {
+    "href": "/en/blog/hvac-gym-jubail",
+    "title": "Ventilation and cooling in a gym in Jubail",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a gym in Jubail: air renewal, room pressure, air renewal, and preventing a floor that cannot take the impact before.",
+    "meta": "2026-10-17"
+   },
+   {
+    "href": "/en/blog/maintenance-laundry-jeddah",
+    "title": "Operating and maintaining a laundry in Jeddah",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a laundry in Jeddah: what to check daily, weekly and annually, servicing the washers and dryers, and how to stop heat.",
+    "meta": "2026-10-18"
+   },
+   {
+    "href": "/en/blog/hvac-retail-dhahran",
+    "title": "Ventilation and cooling in a retail showroom in Dhahran",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a retail showroom in Dhahran: air renewal, room pressure, track lighting, and preventing an aisle narrower than a.",
+    "meta": "2026-10-23"
+   },
+   {
+    "href": "/en/blog/lighting-gym-qatif",
+    "title": "Power and lighting in a gym in Qatif",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a gym in Qatif: loads, circuit separation, lighting the weights floor, colour temperature and rendering, and the operating.",
+    "meta": "2026-10-24"
+   },
+   {
+    "href": "/en/blog/handover-laundry-arar",
+    "title": "Taking handover of a laundry in Arar",
+    "cat": "Handover",
+    "excerpt": "How a laundry in Arar is accepted: what to inspect in the drop-off counter and the wash area, what to run, and what paperwork to demand before signing.",
+    "meta": "2026-10-25"
+   },
+   {
+    "href": "/en/blog/lighting-retail-jubail",
+    "title": "Power and lighting in a retail showroom in Jubail",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a retail showroom in Jubail: loads, circuit separation, lighting the window display, colour temperature and rendering, and.",
+    "meta": "2026-10-30"
+   },
+   {
+    "href": "/en/blog/plumbing-gym-jubail",
+    "title": "Plumbing and waterproofing in a gym in Jubail",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a gym in Jubail: falls, drain positions, membrane continuity, and the pre-finish tests that prevent dropped-weight.",
+    "meta": "2026-10-30"
+   },
+   {
+    "href": "/en/blog/design-laundry-jeddah",
+    "title": "Designing a laundry in Jeddah",
+    "cat": "Design and identity",
+    "excerpt": "How the design of a laundry in Jeddah is built: arranging the spaces, the visitor's movement, identity through porcelain tile and light, and what to settle.",
+    "meta": "2026-11-01"
+   }
+  ]
+ },
+ {
+  "title": "Homes, majlis rooms and event halls",
+  "lead": "A home lived in daily, a room where guests are received, a hall filled once.",
+  "cards": [
+   {
+    "href": "/en/blog/execution-nursery-ahsa",
+    "title": "Fitting out a nursery in Al Ahsa",
+    "cat": "Fit-out guide",
+    "excerpt": "A working guide to fitting out a nursery in Al Ahsa: the order of the stages, decisions about the activity rooms and the nap room, the checks before anything.",
+    "meta": "2026-09-05"
+   },
+   {
+    "href": "/en/blog/cost-event-hall-ahsa",
+    "title": "What drives the cost of an event hall in Al Ahsa",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of an event hall in Al Ahsa: the condition of the space, the grade of moulded plaster, the work around sound and lighting, and.",
+    "meta": "2026-09-05"
+   },
+   {
+    "href": "/en/blog/contractor-majlis-ahsa",
+    "title": "Choosing a contractor for a majlis in Al Ahsa",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a majlis in Al Ahsa: what to ask for before signing, how to read the quote, and the questions that reveal real experience of.",
+    "meta": "2026-09-06"
+   },
+   {
+    "href": "/en/blog/mistakes-villa-ahsa",
+    "title": "Common mistakes in a villa in Al Ahsa",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a villa in Al Ahsa: a service route passing through the guest area, errors around the main living room, and what gets forgotten.",
+    "meta": "2026-09-06"
+   },
+   {
+    "href": "/en/blog/cost-nursery-hafr-albatin",
+    "title": "What drives the cost of a nursery in Hafar Al Batin",
+    "cat": "Cost",
+    "excerpt": "The factors that move the cost of a nursery in Hafar Al Batin: the condition of the space, the grade of rounded-edge surfaces, the work around constant line.",
+    "meta": "2026-09-12"
+   },
+   {
+    "href": "/en/blog/contractor-event-hall-kharj",
+    "title": "Choosing a contractor for an event hall in Al Kharj",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for an event hall in Al Kharj: what to ask for before signing, how to read the quote, and the questions that reveal real.",
+    "meta": "2026-09-12"
+   },
+   {
+    "href": "/en/blog/mistakes-majlis-dawadmi",
+    "title": "Common mistakes in a majlis in Dawadmi",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a majlis in Dawadmi: harsh light on faces, errors around the seating, and what gets forgotten about quiet cooling — with the check.",
+    "meta": "2026-09-13"
+   },
+   {
+    "href": "/en/blog/materials-villa-sakaka",
+    "title": "Materials and finishes for a villa in Sakaka",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a villa in Sakaka: natural marble and parquet, how to compare them, the fixing system, and what goes in the specification so a cheaper.",
+    "meta": "2026-09-13"
+   },
+   {
+    "href": "/en/blog/contractor-nursery-ahsa",
+    "title": "Choosing a contractor for a nursery in Al Ahsa",
+    "cat": "Choosing a contractor",
+    "excerpt": "How to choose a contractor for a nursery in Al Ahsa: what to ask for before signing, how to read the quote, and the questions that reveal real experience of.",
+    "meta": "2026-09-19"
+   },
+   {
+    "href": "/en/blog/mistakes-event-hall-ahsa",
+    "title": "Common mistakes in an event hall in Al Ahsa",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in an event hall in Al Ahsa: reverberation swallowing speech, errors around the guest floor, and what gets forgotten about sound and.",
+    "meta": "2026-09-19"
+   },
+   {
+    "href": "/en/blog/materials-majlis-ahsa",
+    "title": "Materials and finishes for a majlis in Al Ahsa",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a majlis in Al Ahsa: moulded plaster and upholstered fabric, how to compare them, the fixing system, and what goes in the.",
+    "meta": "2026-09-20"
+   },
+   {
+    "href": "/en/blog/hvac-villa-ahsa",
+    "title": "Ventilation and cooling in a villa in Al Ahsa",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a villa in Al Ahsa: air renewal, room pressure, central cooling, and preventing storage nobody counted before it.",
+    "meta": "2026-09-20"
+   },
+   {
+    "href": "/en/blog/mistakes-nursery-hafr-albatin",
+    "title": "Common mistakes in a nursery in Hafar Al Batin",
+    "cat": "Common mistakes",
+    "excerpt": "The recurring mistakes in a nursery in Hafar Al Batin: a sharp edge at a child's height, errors around the activity rooms, and what gets forgotten about.",
+    "meta": "2026-09-26"
+   },
+   {
+    "href": "/en/blog/materials-event-hall-kharj",
+    "title": "Materials and finishes for an event hall in Al Kharj",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for an event hall in Al Kharj: moulded plaster and large chandeliers, how to compare them, the fixing system, and what goes in the.",
+    "meta": "2026-09-26"
+   },
+   {
+    "href": "/en/blog/hvac-majlis-dawadmi",
+    "title": "Ventilation and cooling in a majlis in Dawadmi",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a majlis in Dawadmi: air renewal, room pressure, quiet cooling, and preventing a seating distance that stops.",
+    "meta": "2026-09-27"
+   },
+   {
+    "href": "/en/blog/lighting-villa-sakaka",
+    "title": "Power and lighting in a villa in Sakaka",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a villa in Sakaka: loads, circuit separation, lighting the main living room, colour temperature and rendering, and the.",
+    "meta": "2026-09-27"
+   },
+   {
+    "href": "/en/blog/materials-nursery-ahsa",
+    "title": "Materials and finishes for a nursery in Al Ahsa",
+    "cat": "Materials and finishes",
+    "excerpt": "Choosing materials for a nursery in Al Ahsa: rounded-edge surfaces and washable paint, how to compare them, the fixing system, and what goes in the.",
+    "meta": "2026-10-03"
+   },
+   {
+    "href": "/en/blog/hvac-event-hall-ahsa",
+    "title": "Ventilation and cooling in an event hall in Al Ahsa",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for an event hall in Al Ahsa: air renewal, room pressure, sound and lighting, and preventing an exit blocked by.",
+    "meta": "2026-10-03"
+   },
+   {
+    "href": "/en/blog/lighting-majlis-ahsa",
+    "title": "Power and lighting in a majlis in Al Ahsa",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a majlis in Al Ahsa: loads, circuit separation, lighting the seating, colour temperature and rendering, and the operating.",
+    "meta": "2026-10-04"
+   },
+   {
+    "href": "/en/blog/plumbing-villa-ahsa",
+    "title": "Plumbing and waterproofing in a villa in Al Ahsa",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a villa in Al Ahsa: falls, drain positions, membrane continuity, and the pre-finish tests that prevent a service.",
+    "meta": "2026-10-04"
+   },
+   {
+    "href": "/en/blog/hvac-nursery-hafr-albatin",
+    "title": "Ventilation and cooling in a nursery in Hafar Al Batin",
+    "cat": "Ventilation and cooling",
+    "excerpt": "How ventilation and cooling are sized for a nursery in Hafar Al Batin: air renewal, room pressure, constant line of sight, and preventing a handle within a.",
+    "meta": "2026-10-10"
+   },
+   {
+    "href": "/en/blog/lighting-event-hall-kharj",
+    "title": "Power and lighting in an event hall in Al Kharj",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for an event hall in Al Kharj: loads, circuit separation, lighting the guest floor, colour temperature and rendering, and the.",
+    "meta": "2026-10-10"
+   },
+   {
+    "href": "/en/blog/plumbing-majlis-dawadmi",
+    "title": "Plumbing and waterproofing in a majlis in Dawadmi",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a majlis in Dawadmi: falls, drain positions, membrane continuity, and the pre-finish tests that prevent harsh light.",
+    "meta": "2026-10-11"
+   },
+   {
+    "href": "/en/blog/permits-villa-sakaka",
+    "title": "Approvals and authorities for a villa in Sakaka",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a villa in Sakaka: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-10-11"
+   },
+   {
+    "href": "/en/blog/lighting-nursery-ahsa",
+    "title": "Power and lighting in a nursery in Al Ahsa",
+    "cat": "Power and lighting",
+    "excerpt": "Planning power and lighting for a nursery in Al Ahsa: loads, circuit separation, lighting the activity rooms, colour temperature and rendering, and the.",
+    "meta": "2026-10-17"
+   },
+   {
+    "href": "/en/blog/plumbing-event-hall-ahsa",
+    "title": "Plumbing and waterproofing in an event hall in Al Ahsa",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in an event hall in Al Ahsa: falls, drain positions, membrane continuity, and the pre-finish tests that prevent.",
+    "meta": "2026-10-17"
+   },
+   {
+    "href": "/en/blog/permits-majlis-ahsa",
+    "title": "Approvals and authorities for a majlis in Al Ahsa",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a majlis in Al Ahsa: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-10-17"
+   },
+   {
+    "href": "/en/blog/timeline-villa-ahsa",
+    "title": "Stages and programme for a villa in Al Ahsa",
+    "cat": "Programme",
+    "excerpt": "How the stages of a villa in Al Ahsa are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision halting.",
+    "meta": "2026-10-18"
+   },
+   {
+    "href": "/en/blog/plumbing-nursery-hafr-albatin",
+    "title": "Plumbing and waterproofing in a nursery in Hafar Al Batin",
+    "cat": "Plumbing and waterproofing",
+    "excerpt": "Plumbing and waterproofing decisions in a nursery in Hafar Al Batin: falls, drain positions, membrane continuity, and the pre-finish tests that prevent a.",
+    "meta": "2026-10-24"
+   },
+   {
+    "href": "/en/blog/permits-event-hall-kharj",
+    "title": "Approvals and authorities for an event hall in Al Kharj",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out an event hall in Al Kharj: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval.",
+    "meta": "2026-10-24"
+   },
+   {
+    "href": "/en/blog/timeline-majlis-dawadmi",
+    "title": "Stages and programme for a majlis in Dawadmi",
+    "cat": "Programme",
+    "excerpt": "How the stages of a majlis in Dawadmi are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-10-24"
+   },
+   {
+    "href": "/en/blog/maintenance-villa-sakaka",
+    "title": "Operating and maintaining a villa in Sakaka",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a villa in Sakaka: what to check daily, weekly and annually, servicing central cooling, and how to stop weak window.",
+    "meta": "2026-10-25"
+   },
+   {
+    "href": "/en/blog/permits-nursery-ahsa",
+    "title": "Approvals and authorities for a nursery in Al Ahsa",
+    "cat": "Approvals",
+    "excerpt": "What to check before fitting out a nursery in Al Ahsa: safety, exits and ventilation requirements, the documents to prepare, and how to keep an approval from.",
+    "meta": "2026-10-31"
+   },
+   {
+    "href": "/en/blog/timeline-event-hall-ahsa",
+    "title": "Stages and programme for an event hall in Al Ahsa",
+    "cat": "Programme",
+    "excerpt": "How the stages of an event hall in Al Ahsa are sequenced from survey to commissioning, what really moves the duration, and how to stop one pending decision.",
+    "meta": "2026-10-31"
+   },
+   {
+    "href": "/en/blog/maintenance-majlis-ahsa",
+    "title": "Operating and maintaining a majlis in Al Ahsa",
+    "cat": "Operation and maintenance",
+    "excerpt": "An operation and maintenance plan for a majlis in Al Ahsa: what to check daily, weekly and annually, servicing quiet cooling, and how to stop the sound of.",
+    "meta": "2026-10-31"
+   },
+   {
+    "href": "/en/blog/handover-villa-ahsa",
+    "title": "Taking handover of a villa in Al Ahsa",
+    "cat": "Handover",
+    "excerpt": "How a villa in Al Ahsa is accepted: what to inspect in the main living room and the kitchen, what to run, and what paperwork to demand before signing.",
+    "meta": "2026-11-01"
+   }
+  ]
+ }
+]

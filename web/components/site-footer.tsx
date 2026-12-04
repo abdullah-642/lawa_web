@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Wordmark } from "./wordmark";
-import { BRAND, SOCIAL } from "@/lib/site";
+import { BRAND, SOCIAL, waLink } from "@/lib/site";
 import { ABOUT } from "@/lib/content";
 import { InstagramMark, WhatsAppMark, PinMark, PhoneMark, DocMark } from "./icons";
 
@@ -83,7 +83,7 @@ export function SiteFooter({
                     {/* the accessible name has to contain the visible handle,
                         or voice control cannot address the link by what it reads */}
                     <a
-                      href={s.href}
+                      href={s.href ?? waLink(en ? "en" : "ar")}
                       target="_blank"
                       rel="noopener"
                       aria-label={`${en ? s.labelEn : s.label} ${s.handle}`}

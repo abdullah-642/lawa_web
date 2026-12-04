@@ -60,7 +60,7 @@ export default async function EnArticlePage({ params }: { params: Promise<{ slug
         </header>
         {/* the same banner the Arabic article carries: the slug is shared */}
         <OfficeBanner slug={slug} />
-        <ArticleBody b={b} en />
+        <ArticleBody b={b} en subject={p.h1} />
       </main>
       <SiteFooter columns={FOOT_EN} rights="All rights reserved" en />
     </>

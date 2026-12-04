@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { WHATSAPP } from "@/lib/site";
+import { waLink } from "@/lib/site";
 import { BorderBeam } from "@/components/ui/border-beam";
 
 type Msg = { role: "user" | "assistant"; content: string };
@@ -126,9 +126,9 @@ export default function SaudChat({ lang }: { lang: Lang }) {
   /* لا يُنقل إلى واتساب إلا ما قاله الزائر فعلاً. */
   function waHref() {
     const said = msgs.filter((m) => m.role === "user").map((m) => m.content.trim()).filter(Boolean);
-    if (!said.length) return `https://wa.me/${WHATSAPP}`;
+    if (!said.length) return waLink(lang);
     const head = lang === "ar" ? "محادثة من موقع لواء كونسبت:" : "From the Liwa Concept site:";
-    return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent([head, ...said].join("\n"))}`;
+    return waLink(lang, [head, ...said]);
   }
 
   return (

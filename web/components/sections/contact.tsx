@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { CONTACT } from "@/lib/content";
-import { WHATSAPP } from "@/lib/site";
+import { waLink } from "@/lib/site";
 
 /**
  * The form posts nowhere. It composes a WhatsApp message and opens it, so
@@ -27,8 +27,7 @@ export function Contact() {
 
     if (!parts.length) return;
 
-    const text = ["طلب من موقع لواء كونسبت", ...parts.map(([k, v]) => `${k}: ${v}`)].join("\n");
-    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    window.open(waLink("ar", parts.map(([k, v]) => `${k}: ${v}`)), "_blank", "noopener");
     setSent(true);
   }
 

@@ -237,6 +237,22 @@ img, svg, video { display: block; max-width: 100%; }
 .btn-accent::before { background: var(--on-accent); }
 .btn-accent:hover, .btn-accent:focus-visible { color: var(--accent); }
 
+/* ── زرّ الواتساب ───────────────────────────────────────────
+   «استشارة مجانية» بأخضر الواتساب وعلامته، لا بالبرونز: الزائر
+   يعرف من اللون أين يفتح الزرّ قبل أن يقرأ عليه. والأخضر هو
+   `--wa` المقيس — الرمز الأبيض عليه 5.02 — لا #25D366 الذي
+   يقيس الأبيض عليه 1.98 ولا يجوز لرمز ذي معنى.
+   وعند التمرير يُعكس إلى أخضر على أبيض: الحدّ نفسه محفوظاً. */
+.btn-wa {
+  background: var(--wa);
+  color: var(--wa-on);
+  border-color: transparent;
+  gap: 0.55rem;
+}
+.btn-wa::before { background: var(--wa-on); }
+.btn-wa:hover, .btn-wa:focus-visible { color: var(--wa); border-color: var(--wa); }
+.btn-wa svg { flex-shrink: 0; }
+
 .btn-ghost-media {
   color: var(--on-media);
   border-color: var(--on-media);

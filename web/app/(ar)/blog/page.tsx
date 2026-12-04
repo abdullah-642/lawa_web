@@ -1,12 +1,18 @@
 import Link from "next/link";
 import blogJson from "@/content/blog.json";
+import newBlogJson from "@/content/ar-new.index.json";
 import { PageShell } from "@/components/page-shell";
 import { articlePaths, page, clean } from "@/lib/pages";
 import { metaFrom } from "@/lib/meta";
 
 type Card = { href: string; title: string; cat: string; excerpt: string; meta: string };
 type Section = { title: string; lead: string; cards: Card[] };
-const SECTIONS = blogJson as unknown as Section[];
+/* أقسام المدوّنة المنقولة كما هي، ثمّ أقسام المقالات الجديدة
+   بعدها: لا سطر من الأقسام القائمة يُمسّ، والجديد يُضاف في ذيلها. */
+const SECTIONS = [
+  ...(blogJson as unknown as Section[]),
+  ...(newBlogJson as unknown as Section[]),
+];
 
 export async function generateMetadata() {
   const p = page("blog.html");

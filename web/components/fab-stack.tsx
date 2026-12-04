@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { WhatsAppMark } from "./icons";
-import { WHATSAPP } from "@/lib/site";
+import { waLink } from "@/lib/site";
 import { FabNudge, useNudge } from "./fab-nudge";
 
 /**
@@ -49,7 +49,7 @@ export function FabStack() {
         <div className="fab-slot">
           <a
             className="fab fab-wa"
-            href={`https://wa.me/${WHATSAPP}`}
+            href={waLink(lang)}
             target="_blank"
             rel="noopener"
             tabIndex={shown ? 0 : -1}
