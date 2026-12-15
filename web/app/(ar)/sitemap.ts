@@ -37,6 +37,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
      صفحة «تحدّث مع سعود» بنسختيها. حلّت مكان سطري «دراسة لواء
      الفورية» حين حُذفت الأداة، فلا تُعلن الخريطة مساراً لا يوجد.
      لم يُمسّ أي سطر قائم. */
+  /* صفحة الأسئلة الشائعة الجامعة بنسختيها، وهي جديدة. */
+  for (const path of ["/faq", "/en/faq"]) {
+    rows.push({
+      url: `${SITE}${path}`,
+      lastModified: new Date().toISOString().slice(0, 10),
+      changeFrequency: "monthly",
+      priority: 0.8,
+      alternates: {
+        languages: { ar: `${SITE}/faq`, en: `${SITE}/en/faq` },
+      },
+    });
+  }
+
   for (const path of ["/saud", "/en/saud"]) {
     rows.push({
       url: `${SITE}${path}`,

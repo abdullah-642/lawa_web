@@ -26,6 +26,7 @@ export const FOOT_AR = [
       { href: "/saud", label: "تحدّث مع سعود" },
       { href: "/services/areas", label: "مناطق الخدمة" },
       { href: "/blog", label: "المدونة" },
+      { href: "/faq", label: "الأسئلة الشائعة" },
       { href: "/en", label: "English" },
     ],
   },
@@ -54,6 +55,7 @@ export const FOOT_EN = [
     links: [
       { href: "/", label: "العربية" },
       { href: "/en/blog", label: "Journal" },
+      { href: "/en/faq", label: "FAQ" },
       { href: "/en/saud", label: "Chat with Saud" },
     ],
   },
