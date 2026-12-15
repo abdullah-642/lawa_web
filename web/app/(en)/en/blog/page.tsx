@@ -4,6 +4,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import indexJson from "@/content/en-blog.index.json";
 import newIndexJson from "@/content/en-new.index.json";
+import deepIndexJson from "@/content/deep.en.index.json";
 import { enArticlePaths } from "@/lib/pages";
 import { NAV_EN, FOOT_EN } from "@/lib/nav";
 import { BRAND } from "@/lib/site";
@@ -21,6 +22,7 @@ const SECTIONS = [
   /* The new articles, written by tools/gen-en-articles.mjs into their own
      file, appended after the translated ones. No existing line is touched. */
   ...(newIndexJson as unknown as Section[]),
+  ...(deepIndexJson as unknown as Section[]),
 ];
 
 export const metadata: Metadata = {

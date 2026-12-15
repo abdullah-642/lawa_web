@@ -1,0 +1,78 @@
+[
+ {
+  "title": "Before you sign",
+  "lead": "Ten written guides on the decisions taken before contract and during the build.",
+  "cards": [
+   {
+    "href": "/en/blog/read-fitout-quote",
+    "title": "What a fit-out quote has to specify before you sign it",
+    "cat": "Before contract",
+    "excerpt": "How to read an interior fit-out quotation so two bids become comparable: measured quantities, specifications by performance, a written exclusions list, and payments tied to completed stages.",
+    "meta": "2026-12-08"
+   },
+   {
+    "href": "/en/blog/design-and-build-vs-consultant",
+    "title": "Design-and-build or a separate consultant: which suits a hotel spa",
+    "cat": "Before contract",
+    "excerpt": "How the two procurement routes behave on a wellness fit-out: where single-point responsibility pays, where an independent designer protects the brand standard, and what to write into the contract either way.",
+    "meta": "2026-12-09"
+   },
+   {
+    "href": "/en/blog/wellness-permits-saudi",
+    "title": "Approvals for wellness facilities: what is actually asked for",
+    "cat": "Approvals",
+    "excerpt": "What spa, salon and beauty-centre projects get asked about: the categories of requirement, which decisions are fixed at design stage, and how a space is prepared so an inspection reads it as drawn.",
+    "meta": "2026-12-09"
+   },
+   {
+    "href": "/en/blog/steam-room-ventilation",
+    "title": "Steam room ventilation: the failure nobody designs for",
+    "cat": "Services",
+    "excerpt": "What ventilation does in a steam room that nothing else does: the dry-down cycle after a session, air path, its relationship with the vapour barrier and the falls, and the early signs of under-drying.",
+    "meta": "2026-12-10"
+   },
+   {
+    "href": "/en/blog/salt-cave-service-life",
+    "title": "Salt rooms: what determines service life",
+    "cat": "Operation",
+    "excerpt": "What actually determines a salt room's service life: how the salt is fixed and to what substrate, humidity control, protecting nearby metalwork, and the signs that separate renewal from rebuild.",
+    "meta": "2026-12-10"
+   },
+   {
+    "href": "/en/blog/salon-acoustics",
+    "title": "Acoustic separation for salons and beauty centres in mixed-use buildings",
+    "cat": "Acoustics",
+    "excerpt": "How a salon is separated acoustically from its neighbours: airborne against structure-borne sound, the leak paths that get missed, and why the whole volume is treated rather than the party wall alone.",
+    "meta": "2026-12-11"
+   },
+   {
+    "href": "/en/blog/spa-in-existing-villa",
+    "title": "Retrofitting a spa into an existing building",
+    "cat": "Spaces",
+    "excerpt": "What an existing building imposes on a spa retrofit: drainage, clear height and electrical capacity, why the services choose the room's position, and what gets surveyed before any decision.",
+    "meta": "2026-12-11"
+   },
+   {
+    "href": "/en/blog/wet-area-drainage",
+    "title": "Drainage and waterproofing for wet treatment areas",
+    "cat": "Services",
+    "excerpt": "How wet areas are actually drained: falls, drain type and position, the water seal, the membrane termination at the drain, and the flood test that has to happen before any tiling.",
+    "meta": "2026-12-12"
+   },
+   {
+    "href": "/en/blog/fitout-handover-checklist",
+    "title": "What you receive at fit-out handover",
+    "cat": "Handover",
+    "excerpt": "The checklist for a fit-out handover: the space in operating condition, as-built records, equipment manuals and data, a snagging list closed item by item, and what gets demonstrated in front of you.",
+    "meta": "2026-12-12"
+   },
+   {
+    "href": "/en/blog/coastal-humidity-materials",
+    "title": "Coastal humidity and material selection in Dammam, Khobar and Jeddah",
+    "cat": "Materials",
+    "excerpt": "What changes in a specification on the coast: airborne salinity, why metalwork suffers first, what happens to timber and boards, and which items get substituted inside the building rather than on the facade.",
+    "meta": "2026-12-13"
+   }
+  ]
+ }
+]

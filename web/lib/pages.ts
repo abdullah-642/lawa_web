@@ -9,6 +9,9 @@ import arNewPagesJson from "@/content/ar-new.pages.json";
 import arNewBodiesJson from "@/content/ar-new.bodies.json";
 import enNewPagesJson from "@/content/en-new.pages.json";
 import enNewBodiesJson from "@/content/en-new.bodies.json";
+/* عشرون مقالاً مكتوباً يدوياً، في ملفّ مستقلّ كذلك. */
+import deepPagesJson from "@/content/deep.pages.json";
+import deepBodiesJson from "@/content/deep.bodies.json";
 
 export type Page = {
   path: string;
@@ -62,6 +65,7 @@ export const PAGES = [
      مستقلّ: إعادة توليدها لا تمسّ المنقول من الموقع القديم. */
   ...(arNewPagesJson as unknown as Page[]),
   ...(enNewPagesJson as unknown as Page[]),
+  ...(deepPagesJson as unknown as Page[]),
 ];
 export const BODIES = {
   ...(bodiesJson as unknown as Record<string, Body>),
@@ -69,6 +73,7 @@ export const BODIES = {
   ...(enBlogBodiesJson as unknown as Record<string, Body>),
   ...(arNewBodiesJson as unknown as Record<string, Body>),
   ...(enNewBodiesJson as unknown as Record<string, Body>),
+  ...(deepBodiesJson as unknown as Record<string, Body>),
 };
 
 const BY_PATH = new Map(PAGES.map((p) => [p.path, p]));

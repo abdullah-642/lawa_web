@@ -3,6 +3,7 @@ import entries from "@/content/sitemap.json";
 import { SITE } from "@/lib/site";
 import arNewPages from "@/content/ar-new.pages.json";
 import enNewPages from "@/content/en-new.pages.json";
+import deepPages from "@/content/deep.pages.json";
 
 type Entry = {
   loc: string;
@@ -103,6 +104,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.7,
       alternates: { languages: { ar: `${SITE}/blog/${slug}`, en: `${SITE}/en/blog/${slug}` } },
+    });
+  }
+
+  /* العشرون المكتوبة يدوياً. الاقتران يُعلن لمن له توأم فقط، وهو
+     مقروء من hreflang الصفحة نفسها لا مفترَض. */
+  for (const p of deepPages as unknown as { route: string; jsonld: string[]; hreflang: [string, string][] }[]) {
+    const langs = Object.fromEntries(p.hreflang.filter(([k]) => k !== "x-default"));
+    rows.push({
+      url: `${SITE}${p.route}`,
+      ...(dateOf(p) ? { lastModified: dateOf(p)! } : {}),
+      changeFrequency: "monthly" as const,
+      priority: 0.75,
+      ...(Object.keys(langs).length ? { alternates: { languages: langs } } : {}),
     });
   }
 

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import blogJson from "@/content/blog.json";
 import newBlogJson from "@/content/ar-new.index.json";
+import deepBlogJson from "@/content/deep.index.json";
 import { PageShell } from "@/components/page-shell";
 import { articlePaths, page, clean } from "@/lib/pages";
 import { metaFrom } from "@/lib/meta";
@@ -12,6 +13,7 @@ type Section = { title: string; lead: string; cards: Card[] };
 const SECTIONS = [
   ...(blogJson as unknown as Section[]),
   ...(newBlogJson as unknown as Section[]),
+  ...(deepBlogJson as unknown as Section[]),
 ];
 
 export async function generateMetadata() {
