@@ -3,7 +3,6 @@
 
 User-agent: *
 Allow: /
-Allow: /assets/
 
 # Allow Googlebot full access to CSS/JS so it can render the page correctly
 User-agent: Googlebot
@@ -17,8 +16,7 @@ Allow: /*.webp
 
 # Allow Google Image Search
 User-agent: Googlebot-Image
-Allow: /assets/
-Allow: /assets/clients/
+Allow: /
 
 # Bing
 User-agent: Bingbot
@@ -54,11 +52,13 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# AI guide
+# AI guide (Arabic and English)
 LLM: https://www.liwa1.com/llms.txt
+LLM: https://www.liwa1.com/en/llms.txt
 
 # Sitemaps
 Sitemap: https://www.liwa1.com/sitemap.xml
+Sitemap: https://www.liwa1.com/sitemap-images.xml
 
 # Host (helps clarify the canonical domain to Yandex)
 Host: https://www.liwa1.com
