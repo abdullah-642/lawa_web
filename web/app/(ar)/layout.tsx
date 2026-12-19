@@ -5,6 +5,8 @@ import { Motion } from "@/components/motion";
 import { JsFlag } from "@/components/js-flag";
 import { FabStack } from "@/components/fab-stack";
 import { SITE } from "@/lib/site";
+import { JsonLd } from "@/components/json-ld";
+import { entityLd } from "@/lib/ld";
 import "../globals.css";
 
 /* ─────────────────────────────────────────────────────────────
@@ -63,6 +65,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${alexandria.variable} ${cormorant.variable}`}
     >
       <body>
+        {/* تأريض الكيان: كتلة واحدة في كل صفحة، تندمج بمعرّف المنشأة
+            القائم ولا تحلّ محلّه. */}
+        <JsonLd blocks={[entityLd()]} />
         <JsFlag />
         <ThemeProvider>
           <a className="skip-link" href="#main">

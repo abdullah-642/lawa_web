@@ -71,3 +71,37 @@ export function siteLd(lang: "ar" | "en") {
     publisher: { "@id": BUSINESS },
   });
 }
+
+/* ══════════════════════════════════════════════════════════════════
+   تأريض الكيان (entity grounding).
+
+   محرّكات الذكاء الاصطناعي، وجوجل معها، لا تكتفي بما يقوله الموقع عن
+   نفسه: تتحقّق منه بمطابقته على حسابات ومواقع أخرى تعود إليه. الخاصّية
+   التي تصل بينها هي sameAs، ولم تكن على الموقع أصلاً.
+
+   والكتلة لا تُعيد تعريف المنشأة: تحمل معرّفها نفسه «#business»، فتندمج
+   بها في الرسم البياني بدل أن تنافسها — ولذلك لم يُمسّ أيّ JSON-LD قائم.
+
+   ولا يُذكر هنا إلا ما هو مكتوب على الموقع: حساب إنستقرام المنشور،
+   وموقع المجموعة الذي أكّده صاحب الموقع، ورئيسها التنفيذي. لا حسابات
+   أخرى ولا أرقام ولا تقييمات.
+   ══════════════════════════════════════════════════════════════════ */
+export function entityLd() {
+  return JSON.stringify({
+    "@context": "https://schema.org",
+    "@id": BUSINESS,
+    url: `${SITE}/`,
+    sameAs: [
+      "https://www.instagram.com/liwa.ksa",
+      "https://green-zone1.com",
+    ],
+    parentOrganization: {
+      "@type": "Organization",
+      name: "Green Zone Group",
+      alternateName: "مجموعة غرين زون",
+      url: "https://green-zone1.com",
+    },
+    employee: { "@id": `${SITE}/#ceo` },
+    knowsLanguage: ["ar", "en"],
+  });
+}
