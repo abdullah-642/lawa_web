@@ -12,17 +12,21 @@ export function PageShell({
   crumbs,
   kicker,
   action,
+  extraLd,
   children,
 }: {
   p: Page;
   crumbs: { href: string; label: string }[];
   kicker?: string;
   action?: React.ReactNode;
+  /* كتل بيانات منظَّمة تُضاف إلى كتل الصفحة، ولا تحلّ محلّها:
+     لم يُمسّ أيّ JSON-LD قائم. */
+  extraLd?: string[];
   children: React.ReactNode;
 }) {
   return (
     <>
-      <JsonLd blocks={jsonLd(p)} />
+      <JsonLd blocks={[...jsonLd(p), ...(extraLd ?? [])]} />
       <SiteHeader nav={NAV_AR} cta={{ href: "#contact", label: "احجز استشارتك" }} wordmarkAlt={BRAND.nameAr} />
 
       <main id="main">

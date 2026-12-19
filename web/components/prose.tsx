@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Rich } from "./rich";
 import { clean } from "@/lib/pages";
 import { ConsultCta } from "./consult-cta";
+import { CeoByline } from "./ceo-byline";
 import type { Body, RelatedGroup, ArticleRelated, Faq } from "@/lib/pages";
 
 function FaqList({ items, title, en = false }: { items: Faq[]; title?: string; en?: boolean }) {
@@ -170,6 +171,9 @@ export function ArticleBody({ b, en = false, subject }: { b: Body; en?: boolean;
             ))}
           </ul>
         ) : null}
+
+        {/* من يقف خلف ما تقرأ. يظهر في كل مقالة، في اللغتين. */}
+        <CeoByline en={en} />
       </div>
 
       <FaqList items={b.faq ?? []} en={en} />

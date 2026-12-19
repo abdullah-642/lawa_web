@@ -51,6 +51,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
+  /* صفحة الرئيس التنفيذي بنسختيها، وهي جديدة كذلك. */
+  for (const path of ["/about/ceo", "/en/about/ceo"]) {
+    rows.push({
+      url: `${SITE}${path}`,
+      lastModified: new Date().toISOString().slice(0, 10),
+      changeFrequency: "monthly",
+      priority: 0.7,
+      alternates: {
+        languages: { ar: `${SITE}/about/ceo`, en: `${SITE}/en/about/ceo` },
+      },
+    });
+  }
+
   for (const path of ["/saud", "/en/saud"]) {
     rows.push({
       url: `${SITE}${path}`,

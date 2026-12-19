@@ -1366,3 +1366,65 @@ img, svg, video { display: block; max-width: 100%; }
   border-radius: var(--radius);
   border: 1px solid var(--line);
 }
+
+/* ── سطر الإشراف التحريري ─────────────────────────────────── */
+
+/* يقع بعد نصّ المقالة وقبل الأسئلة. صورةٌ ثابتة المقاس واسمٌ
+   يقود إلى صفحة الرئيس التنفيذي — لا بطاقة داخل بطاقة، بل سطر
+   مفصول بخطّ واحد فوقه. */
+.byline {
+  display: flex; align-items: center; gap: 1rem;
+  margin-block-start: 2.5rem; padding-block-start: 1.5rem;
+  border-block-start: 1px solid var(--line);
+}
+.byline-face {
+  flex: 0 0 auto; display: block;
+  inline-size: 64px; block-size: 64px;
+  border-radius: 50%; overflow: hidden;
+  border: 1px solid var(--line); background: var(--surface);
+}
+.byline-face picture { display: block; block-size: 100%; }
+.byline-face img {
+  inline-size: 100%; block-size: 100%;
+  object-fit: cover; object-position: 50% 18%;   /* الوجه في أعلى الكادر */
+}
+.byline-txt { min-inline-size: 0; }
+.byline-label {
+  font-size: 0.78rem; color: var(--text-muted);
+  margin: 0 0 0.15rem;
+}
+.byline-name { margin: 0; font-weight: 600; font-size: 1rem; }
+.byline-name a { color: var(--text); text-decoration: none; }
+.byline-name a:hover { text-decoration: underline; }
+.byline-role {
+  margin: 0.15rem 0 0; font-size: 0.86rem; color: var(--text-muted);
+  overflow-wrap: break-word;
+}
+
+/* ── صفحة الرئيس التنفيذي ─────────────────────────────────── */
+
+.leader {
+  display: grid; gap: 2rem;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+@media (min-width: 52rem) {
+  .leader { grid-template-columns: 320px minmax(0, 1fr); gap: 3rem; }
+}
+.leader-portrait {
+  margin: 0; inline-size: 100%;
+  border-radius: var(--radius); overflow: hidden;
+  border: 1px solid var(--line); background: var(--surface);
+}
+.leader-portrait picture { display: block; }
+.leader-portrait img {
+  inline-size: 100%; block-size: auto;
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%;
+}
+.leader-portrait figcaption {
+  padding: 0.75rem 1rem; font-size: 0.83rem; color: var(--text-muted);
+}
+
+/* اسم المجموعة في سطر الحقوق رابطٌ خارجيّ، فيجب أن يُرى كذلك. */
+.foot-rights a { color: var(--text); text-decoration: underline; text-underline-offset: 0.2em; }
+.foot-rights a:hover { color: var(--accent); }

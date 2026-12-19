@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Wordmark } from "./wordmark";
 import { BRAND, SOCIAL, waLink } from "@/lib/site";
 import { ABOUT } from "@/lib/content";
+import { GREEN_ZONE_URL } from "@/lib/people";
 import { InstagramMark, WhatsAppMark, PinMark, PhoneMark, DocMark } from "./icons";
 
 const MARK = { instagram: InstagramMark, whatsapp: WhatsAppMark } as const;
@@ -98,8 +99,15 @@ export function SiteFooter({
           </div>
         </div>
 
+        {/* الحقوق لمجموعة غرين زون، واسمها يقود إلى موقعها.
+            خارجيّ فيحمل rel="noopener"، ولا يحمل nofollow: الجهتان
+            واحدة، والرابط إقرارُ ملكيّة لا إعلان. */}
         <p className="foot-rights">
-          {rights} · <bdi className="latin">{BRAND.nameEn}</bdi> · {en ? BRAND.groupEn : BRAND.groupAr}
+          {rights} {en ? "to" : "لدى"}{" "}
+          <a href={GREEN_ZONE_URL} target="_blank" rel="noopener">
+            {en ? BRAND.groupEn : BRAND.groupAr}
+          </a>{" "}
+          · <bdi className="latin">{BRAND.nameEn}</bdi>
         </p>
       </div>
     </footer>

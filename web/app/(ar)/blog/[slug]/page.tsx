@@ -4,6 +4,7 @@ import { ArticleBody } from "@/components/prose";
 import { OfficeBanner } from "@/components/office-banner";
 import { page, body, articlePaths } from "@/lib/pages";
 import { metaFrom } from "@/lib/meta";
+import { articleBylineLd, personLd } from "@/lib/people";
 
 export const dynamicParams = false;
 
@@ -31,6 +32,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         { href: "/blog", label: "المدونة" },
         { href: `/blog/${slug}`, label: p.h1 },
       ]}
+      /* يُضاف ولا يُبدّل: المقالة ككيان، ومن يُشرف عليها. */
+      extraLd={[articleBylineLd(`/blog/${slug}`, p.h1, "ar"), personLd("ar")]}
     >
       <OfficeBanner slug={slug} />
       <ArticleBody b={b} subject={p.h1} />

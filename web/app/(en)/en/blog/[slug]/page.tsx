@@ -9,6 +9,7 @@ import { page, body, enArticlePaths } from "@/lib/pages";
 import { metaFrom, jsonLd } from "@/lib/meta";
 import { NAV_EN, FOOT_EN } from "@/lib/nav";
 import { BRAND } from "@/lib/site";
+import { articleBylineLd, personLd } from "@/lib/people";
 
 export const dynamicParams = false;
 
@@ -30,7 +31,7 @@ export default async function EnArticlePage({ params }: { params: Promise<{ slug
 
   return (
     <>
-      <JsonLd blocks={jsonLd(p)} />
+      <JsonLd blocks={[...jsonLd(p), articleBylineLd(`/en/blog/${slug}`, p.h1, "en"), personLd("en")]} />
       <SiteHeader
         nav={NAV_EN}
         en

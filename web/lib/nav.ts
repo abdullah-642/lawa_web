@@ -24,6 +24,7 @@ export const FOOT_AR = [
     title: "الشركة",
     links: [
       { href: "/saud", label: "تحدّث مع سعود" },
+      { href: "/about/ceo", label: "الرئيس التنفيذي" },
       { href: "/services/areas", label: "مناطق الخدمة" },
       { href: "/blog", label: "المدونة" },
       { href: "/faq", label: "الأسئلة الشائعة" },
@@ -54,6 +55,7 @@ export const FOOT_EN = [
     title: "Company",
     links: [
       { href: "/", label: "العربية" },
+      { href: "/en/about/ceo", label: "Chief Executive" },
       { href: "/en/blog", label: "Journal" },
       { href: "/en/faq", label: "FAQ" },
       { href: "/en/saud", label: "Chat with Saud" },
